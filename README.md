@@ -67,6 +67,7 @@ run; `config.json` in a run records its settings but not every flag (e.g. `--dis
 | Wrong guidelines (VII-G) | `scripts/run_wrong_guidelines.sh` (`--guidelines-corrupt 0.5`) |
 | One-path reader (VII-E) | `scripts/run_reader.sh` (`python -m sslcs.workflow --mode skills`) |
 | Documents versus logs, coverage sweep (VII-H, Fig. 3) | `scripts/run_logs.sh` (`--mode paths`, `--unlogged 0.5`), `paper/analysis/*.py`, `scripts/run_mined_reader.sh` |
+| Path ranking with complete logs (VII-H) | `paper/analysis/path_ranking.py` |
 | Test split (VII-I) | `python -m sslcs.procedures --runs ... --split test` |
 | Official split, workflow discovery (VII-J) | `scripts/run_official.sh`, `python -m sslcs.workflow --mode hybrid\|guidelines` |
 | Statistics (Appendix C) | `paper/analysis/stats_main.py`, `paper/analysis/stats_logs.py` |
