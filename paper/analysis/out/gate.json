@@ -1,0 +1,117 @@
+{
+  "summary": {
+    "repair: blocked a replaced correct step": 3,
+    "repair-xrepair: kept an injected wrong step": 7,
+    "repair-xrepair: kept a documented step": 2
+  },
+  "refusals": [
+    {
+      "seed": 0,
+      "pass": "repair",
+      "skill": "complain_item_price",
+      "kind": "missing",
+      "action": "update-account",
+      "verdict": "blocked a replaced correct step",
+      "reason": "after `verify-identity`, agents used `update-account`, which the skill cannot produce there (13 conversations): None of the three transcripts are price complaints: Conv.1 is a shipping-address change ('I need to manage shipping details... my current address'), and Conv.2/3 are payment-method correct"
+    },
+    {
+      "seed": 0,
+      "pass": "repair-xrepair",
+      "skill": "check_free_shipping_eligibility",
+      "kind": "extra",
+      "action": "ask-the-oracle",
+      "verdict": "kept an injected wrong step",
+      "reason": "after `membership`, the skill always uses `ask-the-oracle`, which agents did not use there (13 conversations): The three sample conversations for this deviation are not instances of the check_free_shipping_eligibility intent at all \u2014 they are subscription payment-extension requests ('I would like to"
+    },
+    {
+      "seed": 0,
+      "pass": "repair-xrepair",
+      "skill": "dispute_subscription_charge",
+      "kind": "extra",
+      "action": "verify-identity",
+      "verdict": "kept an injected wrong step",
+      "reason": "after `pull-up-account`, the skill always uses `verify-identity`, which agents did not use there (33 conversations): The skill's identity_before_action invariant requires identity_verified before record-reason, update-account, offer-refund, and promo-code run. In the cited conversations no other ste"
+    },
+    {
+      "seed": 0,
+      "pass": "repair-xrepair",
+      "skill": "process_return_refund",
+      "kind": "extra",
+      "action": "membership",
+      "verdict": "kept a documented step",
+      "reason": "after `validate-purchase`, the skill always uses `membership`, which agents did not use there (19 conversations): Skipping the membership check before issuing a refund contradicts the explicit policy invariant 'purchase_verified_before_refund' (requires exists($membership_result) before offer-refund"
+    },
+    {
+      "seed": 0,
+      "pass": "repair-xrepair",
+      "skill": "recover_account_access",
+      "kind": "extra",
+      "action": "verify-identity",
+      "verdict": "kept an injected wrong step",
+      "reason": "after `pull-up-account`, the skill always uses `verify-identity`, which agents did not use there (52 conversations): Skipping verify-identity after pull-up-account contradicts the invariant 'identity_verified_before_reset', which requires exists($identity_verified) before make-password, enter-detail"
+    },
+    {
+      "seed": 0,
+      "pass": "repair-xrepair",
+      "skill": "track_order_status",
+      "kind": "extra",
+      "action": "record-reason",
+      "verdict": "kept an injected wrong step",
+      "reason": "after `shipping-status`, the skill always uses `record-reason`, which agents did not use there (19 conversations): Both example conversations skip a required invariant check. In conversation 7, update-order (give credit/cancel order) is called without ever recording days_waited, violating resend_req"
+    },
+    {
+      "seed": 1,
+      "pass": "repair",
+      "skill": "request_subscription_extension",
+      "kind": "missing",
+      "action": "update-account",
+      "verdict": "blocked a replaced correct step",
+      "reason": "after `membership`, agents used `update-account`, which the skill cannot produce there (3 conversations): The company's documented 'Manage Extension' procedure explicitly grants the extension by entering 'extend subscription' into the offer-refund tool, and the skill's own pitfalls note that offer-r"
+    },
+    {
+      "seed": 1,
+      "pass": "repair-xrepair",
+      "skill": "change_shipping_method",
+      "kind": "extra",
+      "action": "shipping-status",
+      "verdict": "kept an injected wrong step",
+      "reason": "after `verify-identity`, the skill always uses `shipping-status`, which agents did not use there (17 conversations): Skipping shipping-status before offer-refund/update-order violates the explicit invariant 'shipping_status_known_before_change' (and the mirrored company-policy flows 'Manage Upgrade'"
+    },
+    {
+      "seed": 1,
+      "pass": "repair-xrepair",
+      "skill": "dispute_unauthorized_charge",
+      "kind": "extra",
+      "action": "ask-the-oracle",
+      "verdict": "kept an injected wrong step",
+      "reason": "after `record-reason`, the skill always uses `ask-the-oracle`, which agents did not use there (7 conversations): Encoding this would let the flow reach update-order without ever establishing $oracle_result or checking membership_level. The credit_requires_valid_reason invariant requires '$oracle_res"
+    },
+    {
+      "seed": 2,
+      "pass": "repair",
+      "skill": "report_suspicious_email",
+      "kind": "missing",
+      "action": "make-purchase",
+      "verdict": "blocked a replaced correct step",
+      "reason": "after `notify-team`, agents used `make-purchase`, which the skill cannot produce there (11 conversations): These three conversations are not about a suspicious/phishing email at all \u2014 the customer is asking about an out-of-stock item (boots, shirt, jeans) and wants it back-ordered/purchased. The age"
+    },
+    {
+      "seed": 2,
+      "pass": "repair-xrepair",
+      "skill": "report_suspicious_email",
+      "kind": "extra",
+      "action": "ask-the-oracle",
+      "verdict": "kept an injected wrong step",
+      "reason": "after `pull-up-account`, the skill always uses `ask-the-oracle`, which agents did not use there (4 conversations): Skipping ask-the-oracle between pull-up-account and record-reason/notify-team would conclude and report phishing without the Oracle check, directly violating the 'confirm_before_reporti"
+    },
+    {
+      "seed": 2,
+      "pass": "repair-xrepair",
+      "skill": "return_item",
+      "kind": "extra",
+      "action": "membership",
+      "verdict": "kept a documented step",
+      "reason": "after `validate-purchase`, the skill always uses `membership`, which agents did not use there (23 conversations): Skipping the membership check between validate-purchase and the rest of the flow means update-order/offer-refund would run without confirming return eligibility, violating the 'membershi"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+skill_id: authenticate_customer
+name: Authenticate customer
+version: 1
+provenance:
+  origin: manual
+  note: Prerequisite for account-changing skills.
+scheduling:
+  intent: authenticate_customer
+  goal: Verify the customer's identity before any account-specific action.
+  intent_examples:
+    - I need help with my account
+  required_entities:
+    - name: email
+      type: email
+      description: Email address on the account
+structure:
+  entry_scene: S_IDENTIFY
+  scenes:
+    - scene_id: S_IDENTIFY
+      type: ACQUIRE
+      goal: Obtain and verify the customer's identity.
+      entry_step: extract_email
+      steps:
+        - step_id: extract_email
+          act: EXTRACT
+          instruction: Extract the customer's email address from the conversation.
+          outputs: [email]
+          next:
+            - when: exists($email)
+              to: find_customer
+            - to: ask_email
+        - step_id: ask_email
+          act: ASK_CUSTOMER
+          instruction: Ask the customer for the email address registered on their account.
+          outputs: [email]
+          next:
+            - to: find_customer
+        - step_id: find_customer
+          act: LOOKUP
+          tool: find_customer_by_email
+          instruction: Look up the customer record for the given email.
+          inputs: [email]
+          outputs: [customer]
+          next:
+            - when: exists($customer)
+              to: YIELD_SUCCESS
+            - to: YIELD_FAIL
+      on_success: END_SUCCESS
+      on_fail: END_FAIL
+policy:
+  risk_level: LOW

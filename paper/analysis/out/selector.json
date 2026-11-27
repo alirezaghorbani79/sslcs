@@ -1,0 +1,240 @@
+{
+  "full logs, tau=0.0": {
+    "all": [
+      0.757,
+      0.638,
+      1.0
+    ],
+    "unlogged types": [
+      0.759,
+      0.646,
+      1.0
+    ],
+    "logged types": [
+      0.756,
+      0.63,
+      1.0
+    ]
+  },
+  "full logs, tau=0.3": {
+    "all": [
+      0.755,
+      0.636,
+      0.99
+    ],
+    "unlogged types": [
+      0.757,
+      0.645,
+      0.989
+    ],
+    "logged types": [
+      0.752,
+      0.627,
+      0.99
+    ]
+  },
+  "full logs, tau=0.35": {
+    "all": [
+      0.745,
+      0.628,
+      0.955
+    ],
+    "unlogged types": [
+      0.747,
+      0.635,
+      0.953
+    ],
+    "logged types": [
+      0.744,
+      0.62,
+      0.957
+    ]
+  },
+  "full logs, tau=0.4": {
+    "all": [
+      0.725,
+      0.608,
+      0.842
+    ],
+    "unlogged types": [
+      0.727,
+      0.615,
+      0.841
+    ],
+    "logged types": [
+      0.723,
+      0.6,
+      0.844
+    ]
+  },
+  "full logs, tau=0.45": {
+    "all": [
+      0.69,
+      0.564,
+      0.609
+    ],
+    "unlogged types": [
+      0.7,
+      0.578,
+      0.614
+    ],
+    "logged types": [
+      0.679,
+      0.55,
+      0.604
+    ]
+  },
+  "full logs, tau=0.5": {
+    "all": [
+      0.646,
+      0.514,
+      0.346
+    ],
+    "unlogged types": [
+      0.661,
+      0.532,
+      0.358
+    ],
+    "logged types": [
+      0.632,
+      0.496,
+      0.334
+    ]
+  },
+  "full logs, tau=1.01": {
+    "all": [
+      0.595,
+      0.45,
+      0.0
+    ],
+    "unlogged types": [
+      0.606,
+      0.459,
+      0.0
+    ],
+    "logged types": [
+      0.584,
+      0.442,
+      0.0
+    ]
+  },
+  "half the request types unlogged, tau=0.0": {
+    "all": [
+      0.515,
+      0.371,
+      1.0
+    ],
+    "unlogged types": [
+      0.298,
+      0.144,
+      1.0
+    ],
+    "logged types": [
+      0.735,
+      0.601,
+      1.0
+    ]
+  },
+  "half the request types unlogged, tau=0.3": {
+    "all": [
+      0.527,
+      0.384,
+      0.959
+    ],
+    "unlogged types": [
+      0.328,
+      0.174,
+      0.934
+    ],
+    "logged types": [
+      0.73,
+      0.597,
+      0.983
+    ]
+  },
+  "half the request types unlogged, tau=0.35": {
+    "all": [
+      0.549,
+      0.408,
+      0.865
+    ],
+    "unlogged types": [
+      0.378,
+      0.226,
+      0.795
+    ],
+    "logged types": [
+      0.723,
+      0.593,
+      0.937
+    ]
+  },
+  "half the request types unlogged, tau=0.4": {
+    "all": [
+      0.59,
+      0.453,
+      0.655
+    ],
+    "unlogged types": [
+      0.481,
+      0.336,
+      0.501
+    ],
+    "logged types": [
+      0.701,
+      0.572,
+      0.811
+    ]
+  },
+  "half the request types unlogged, tau=0.45": {
+    "all": [
+      0.617,
+      0.475,
+      0.398
+    ],
+    "unlogged types": [
+      0.571,
+      0.422,
+      0.227
+    ],
+    "logged types": [
+      0.665,
+      0.529,
+      0.573
+    ]
+  },
+  "half the request types unlogged, tau=0.5": {
+    "all": [
+      0.614,
+      0.471,
+      0.194
+    ],
+    "unlogged types": [
+      0.601,
+      0.452,
+      0.073
+    ],
+    "logged types": [
+      0.627,
+      0.49,
+      0.317
+    ]
+  },
+  "half the request types unlogged, tau=1.01": {
+    "all": [
+      0.595,
+      0.45,
+      0.0
+    ],
+    "unlogged types": [
+      0.606,
+      0.459,
+      0.0
+    ],
+    "logged types": [
+      0.584,
+      0.442,
+      0.0
+    ]
+  }
+}

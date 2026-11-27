@@ -1,0 +1,8 @@
+{
+  "groups": 36.666666666666664,
+  "paths": 600,
+  "paths_per_group": 16.520614035087718,
+  "walk_precision_dev": 0.6552915610129245,
+  "paths_never_on_dev": 0.3522374065132487,
+  "paths_seen_once": 0.7300106314647057
+}

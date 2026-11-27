@@ -1,0 +1,54 @@
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.hypothesis/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+
+# Data, experiment outputs, LLM call cache
+data/
+runs/
+.cache/
+
+# Model weights / adapters (LoRA, GGUF)
+*.gguf
+*.safetensors
+*.bin
+checkpoints/
+
+# Paper artifact: a copy made by paper/make_artifact.sh (the originals are tracked above)
+paper/artifact/
+
+# IEEE Access build copies and outputs (paper/make_access.sh); access.tex and the template files are tracked
+paper/access/sections/
+paper/access/figures/
+paper/access/refs.bib
+paper/access/*.aux
+paper/access/*.bbl
+paper/access/*.blg
+paper/access/*.log
+paper/access/*.out
+paper/access/*.fls
+paper/access/*.fdb_latexmk
+paper/access/*.spl

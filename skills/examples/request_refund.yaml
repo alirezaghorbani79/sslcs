@@ -1,0 +1,152 @@
+# Worked example: the "refund" skill.
+#   scheduling: intent "request refund", required entity order_id, prerequisite authentication
+#   structure:  extract order id -> check eligibility -> refund_api -> confirmation
+#   policy:     "amount > 500 -> finance specialist", editable without retraining
+skill_id: request_refund
+name: Request refund
+version: 1
+provenance:
+  origin: manual
+  note: Hand-written reference skill.
+scheduling:
+  intent: request_refund
+  goal: Refund an eligible order and confirm the refund to the customer.
+  intent_examples:
+    - I want my money back for order 1234
+    - Please refund my last purchase, the item arrived broken
+    - How do I get a refund?
+  trigger_keywords: [refund, money back, reimburse]
+  negative_keywords: [refund status, where is my refund]
+  required_entities:
+    - name: order_id
+      type: identifier
+      description: The order to refund
+  optional_entities:
+    - name: refund_reason
+      type: string
+      description: Why the customer wants a refund
+  prerequisites: [authenticate_customer]
+  tags: [billing, orders]
+structure:
+  entry_scene: S_ACQUIRE
+  scenes:
+    - scene_id: S_ACQUIRE
+      type: ACQUIRE
+      goal: Identify the order to refund.
+      entry_step: extract_order
+      steps:
+        - step_id: extract_order
+          act: EXTRACT
+          instruction: Extract the order number and, if given, the reason for the refund.
+          outputs: [order_id, refund_reason]
+          next:
+            - when: exists($order_id)
+              to: lookup_order
+            - to: ask_order
+        - step_id: ask_order
+          act: ASK_CUSTOMER
+          instruction: Ask the customer which order they want refunded.
+          outputs: [order_id]
+          next:
+            - to: extract_order
+        - step_id: lookup_order
+          act: LOOKUP
+          tool: get_order
+          instruction: Fetch the order details.
+          inputs: [order_id]
+          outputs: [order]
+          next:
+            - when: exists($order)
+              to: YIELD_SUCCESS
+            - to: YIELD_FAIL
+      on_success: S_VERIFY
+      on_fail: S_DECLINE
+    - scene_id: S_VERIFY
+      type: VERIFY
+      goal: Check the order is eligible for a refund.
+      entry_step: check_eligibility
+      steps:
+        - step_id: check_eligibility
+          act: DECIDE
+          instruction: Decide whether the order is eligible under the refund policy.
+          inputs: [order]
+          next:
+            - when: $order.status == "delivered" and $order.days_since_delivery <= 30
+              to: YIELD_SUCCESS
+            - to: YIELD_FAIL
+      on_success: S_REFUND
+      on_fail: S_DECLINE
+    - scene_id: S_REFUND
+      type: ACT
+      goal: Issue the refund.
+      entry_step: issue_refund
+      steps:
+        - step_id: issue_refund
+          act: CALL_TOOL
+          tool: refund_api
+          instruction: Refund the full order amount to the original payment method.
+          inputs: [order_id, order]
+          outputs: [refund_id]
+          next:
+            - when: exists($refund_id)
+              to: YIELD_SUCCESS
+            - to: YIELD_FAIL
+      on_success: S_CONFIRM
+      on_fail: S_RECOVER
+    - scene_id: S_RECOVER
+      type: RECOVER
+      goal: Hand over when the refund could not be issued.
+      entry_step: escalate_refund_failure
+      steps:
+        - step_id: escalate_refund_failure
+          act: ESCALATE
+          queue: billing
+          instruction: Summarize the order and the failed refund attempt for a billing agent.
+          inputs: [order]
+      on_success: END_FAIL
+    - scene_id: S_CONFIRM
+      type: FINALIZE
+      goal: Confirm the refund to the customer.
+      entry_step: confirm_refund
+      steps:
+        - step_id: confirm_refund
+          act: RESPOND
+          instruction: Confirm the refund, quoting the refund id and the expected 5-7 business days.
+          inputs: [refund_id]
+          next:
+            - to: YIELD_SUCCESS
+      on_success: END_SUCCESS
+    - scene_id: S_DECLINE
+      type: FINALIZE
+      goal: Explain why the refund cannot be issued.
+      entry_step: explain_decline
+      steps:
+        - step_id: explain_decline
+          act: RESPOND
+          instruction: Politely explain that the order was not found or is not eligible, and why.
+          next:
+            - to: YIELD_SUCCESS
+      on_success: END_SUCCESS
+policy:
+  risk_level: MEDIUM
+  side_effects:
+    - tool: refund_api
+      irreversible: true
+      requires_confirmation: true
+      description: Moves money back to the customer's payment method.
+  invariants:
+    - rule_id: refund_only_delivered
+      description: Only delivered orders can be refunded
+      must_hold: $order.status == "delivered"
+      guards: [refund_api]
+      queue: billing
+  escalation_rules:
+    - rule_id: large_refund
+      description: Refunds above 500 need a finance specialist
+      when: $order.total > 500
+      queue: finance
+    - rule_id: legal_threat
+      description: Legal threats always go to a human
+      when: nl("the customer threatens legal action")
+      queue: legal
+      source: teacher

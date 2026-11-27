@@ -1,0 +1,19 @@
+{
+  "dataset": "abcd",
+  "seed": 13,
+  "fractions": {
+    "build": 0.6,
+    "dev": 0.2,
+    "test": 0.2
+  },
+  "counts": {
+    "build": 6028,
+    "dev": 2007,
+    "test": 2007
+  },
+  "sha256": {
+    "build": "a40d2208e8e1617077cfca61d5fd15374db909119708c428e820a9ab3d451a04",
+    "dev": "73257939b113863a162e5b7c0d68384ee217590417b2e92e5fbc43299df51c3d",
+    "test": "cd501458c9eda341b2d964bf7de751d2fc4cb775cc65cb0140b18d1db22cf2e1"
+  }
+}

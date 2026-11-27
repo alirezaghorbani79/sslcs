@@ -1,0 +1,19 @@
+{
+  "dataset": "bitext",
+  "seed": 13,
+  "fractions": {
+    "build": 0.6,
+    "dev": 0.2,
+    "test": 0.2
+  },
+  "counts": {
+    "build": 16122,
+    "dev": 5375,
+    "test": 5375
+  },
+  "sha256": {
+    "build": "b798310c0e90997aad244a3e52733ef6da25784ed7efbf845c73ccd3ccfcdd51",
+    "dev": "be95d5be884e87e51f0a1c948e0c3dad8364b66ef7c9562faff8b1d15e2c812b",
+    "test": "84abe3ad3c10524ce2327680c4c08799a028a3180ec81272746a7bbe19bc04d6"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "dataset": "banking77",
+  "seed": 13,
+  "fractions": {
+    "build": 0.6,
+    "dev": 0.2,
+    "test": 0.2
+  },
+  "counts": {
+    "build": 7855,
+    "dev": 2614,
+    "test": 2614
+  },
+  "sha256": {
+    "build": "e632ed790fc0c08d05c020f746d6e6ab3b4da0b821ede21ebf5eb85db9eadb0a",
+    "dev": "81588d5705ec7444f95a6025347cf4b02462ecd88806eb23d0241ab95792f585",
+    "test": "27ed7c306c3c6f55105db7d512bdc18bc1b68ee3d322829a95ed441254811a6f"
+  }
+}

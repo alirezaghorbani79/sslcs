@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skill Rating Sheet</title>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script>
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1d1b;--muted:#6b6a65;--line:#dedbd2;--card:#fff;--accent:#2f5d8a;--done:#2e7d4f}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#171716;--fg:#ecebe6;
+--muted:#a3a29b;--line:#3a3935;--card:#1f1f1d;--accent:#8db4dc;--done:#7cc59a}}
+:root[data-theme="dark"]{--bg:#171716;--fg:#ecebe6;--muted:#a3a29b;--line:#3a3935;--card:#1f1f1d;
+--accent:#8db4dc;--done:#7cc59a}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 system-ui,sans-serif}
+main{max-width:980px;margin:0 auto;padding:24px 16px 80px}
+h1{font-size:1.6rem;margin:0 0 4px} .muted{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin:18px 0}
+.skill{overflow-x:auto} .skill table{border-collapse:collapse} .skill td,.skill th{border:1px solid var(--line);padding:3px 6px}
+.examples{background:var(--bg);border-left:3px solid var(--accent);padding:8px 12px;margin:10px 0}
+.grid{display:grid;grid-template-columns:150px repeat(5,1fr);gap:4px 6px;align-items:center;margin-top:12px}
+.grid label{text-align:center;font-size:.85rem} .crit{font-weight:600}
+textarea,input[type=text]{width:100%;box-sizing:border-box;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:6px}
+.bar{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0;z-index:2;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+button{background:var(--accent);color:#fff;border:0;border-radius:6px;padding:7px 14px;font-weight:600;cursor:pointer}
+.status.done{color:var(--done)} pre{white-space:pre-wrap}
+@media (max-width:640px){.grid{grid-template-columns:90px repeat(5,1fr)}}
+</style></head><body><main>
+<h1>Skill rating sheet</h1>
+<p class="muted">Each item is one customer-support procedure ("skill") that was written automatically from
+raw customer messages. Some of those messages are shown with each skill. Please judge each skill on its own,
+using the rubric below. Ratings are saved in this browser as you go; when you are finished, press
+<b>Download CSV</b> and send the file back. Do not discuss the items with the other rater before both of
+you are done.</p>
+<div class="card"><h2>Rubric (1 = unusable, 2 = major problems, 3 = usable with edits, 4 = good, 5 = excellent)</h2>
+__RUBRIC__
+<p><b>Deploy?</b> Would you put this skill into production after at most minor edits?</p></div>
+<div class="bar"><label>Your name <input type="text" id="rater" style="width:200px"></label>
+<span id="progress" class="status"></span><button id="download">Download CSV</button></div>
+<div id="items"></div>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const DATA = JSON.parse(document.getElementById('data').textContent);
+const KEY = 'skill-rating-v1';
+let state = {}; try { state = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { state = {}; }
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} progress(); }
+function esc(s){ const d=document.createElement('div'); d.textContent=s; return d.innerHTML; }
+function render(md){
+  if (window.marked) { return marked.parse(md.replace(/```mermaid\n([\s\S]*?)```/g,
+    (m, g) => '<pre class="mermaid">' + esc(g) + '</pre>')); }
+  return '<pre>' + esc(md) + '</pre>';
+}
+const root = document.getElementById('items');
+DATA.items.forEach(it => {
+  const s = state[it.item_id] || (state[it.item_id] = {scores:{}, deploy:null, comment:''});
+  const card = document.createElement('section'); card.className = 'card';
+  let grid = '<div class="grid"><div></div>' + [1,2,3,4,5].map(v => '<div class="muted" style="text-align:center">'+v+'</div>').join('');
+  DATA.criteria.forEach(c => {
+    grid += '<div class="crit">' + c + '</div>' + [1,2,3,4,5].map(v =>
+      '<label><input type="radio" name="'+it.item_id+'-'+c+'" value="'+v+'"'+(s.scores[c]==v?' checked':'')+'></label>').join('');
+  });
+  grid += '</div>';
+  card.innerHTML = '<h2>' + it.item_id + '</h2><div class="examples"><b>Example customer messages it was written from</b><br>'
+    + it.examples.map(esc).join('<br>') + '</div><div class="skill">' + render(it.markdown) + '</div>' + grid
+    + '<p><b>Deploy after minor edits?</b> <label><input type="radio" name="'+it.item_id+'-deploy" value="yes"'+(s.deploy===true?' checked':'')+'> yes</label> '
+    + '<label><input type="radio" name="'+it.item_id+'-deploy" value="no"'+(s.deploy===false?' checked':'')+'> no</label></p>'
+    + '<textarea rows="2" placeholder="Comment (optional): what is wrong or missing?">' + esc(s.comment) + '</textarea>';
+  card.addEventListener('change', e => {
+    const t = e.target; if (!t.name) return;
+    const field = t.name.slice(it.item_id.length + 1);
+    if (field === 'deploy') s.deploy = t.value === 'yes'; else s.scores[field] = Number(t.value);
+    save();
+  });
+  card.querySelector('textarea').addEventListener('input', e => { s.comment = e.target.value; save(); });
+  root.appendChild(card);
+});
+const rater = document.getElementById('rater');
+rater.value = state.__rater || ''; rater.addEventListener('input', () => { state.__rater = rater.value; save(); });
+function complete(it){ const s = state[it.item_id]; return s && DATA.criteria.every(c => s.scores[c]) && s.deploy !== null; }
+function progress(){ const n = DATA.items.filter(complete).length; const el = document.getElementById('progress');
+  el.textContent = n + ' of ' + DATA.items.length + ' items complete'; el.classList.toggle('done', n === DATA.items.length); }
+progress();
+function csvCell(v){ v = String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g,'""') + '"' : v; }
+document.getElementById('download').addEventListener('click', () => {
+  const name = (state.__rater || '').trim(); if (!name) { alert('Please enter your name first.'); return; }
+  const rows = [['rater','item', ...DATA.criteria, 'deploy', 'comment']];
+  DATA.items.forEach(it => { const s = state[it.item_id];
+    rows.push([name, it.item_id, ...DATA.criteria.map(c => s.scores[c] || ''), s.deploy === null ? '' : (s.deploy ? 'yes' : 'no'), s.comment || '']); });
+  const blob = new Blob([rows.map(r => r.map(csvCell).join(',')).join('\n') + '\n'], {type: 'text/csv'});
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+  a.download = 'ratings-' + name.replace(/[^A-Za-z0-9_-]+/g, '_') + '.csv'; a.click();
+});
+if (window.mermaid) { try { mermaid.initialize({startOnLoad: false}); mermaid.run(); } catch (e) {} }
+</script></body></html>

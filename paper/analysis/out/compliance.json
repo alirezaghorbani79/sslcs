@@ -1,0 +1,45 @@
+{
+  "dev_compliant_share": 0.8998505231689088,
+  "libraries": {
+    "ours, messages + guidelines": {
+      "exact": 0.33947849194485963,
+      "exact_compliant": 0.3187178209599734,
+      "exact_noncompliant": 0.02076067098488623,
+      "noncompliant_share_of_exact": 0.06106851000518773,
+      "tail_complete": 0.5071708936225066,
+      "tail_exact": 0.34655086848635236
+    },
+    "ours, repaired": {
+      "exact": 0.38913801694070754,
+      "exact_compliant": 0.3670486630127886,
+      "exact_noncompliant": 0.02208935392791895,
+      "noncompliant_share_of_exact": 0.056818700241552854,
+      "tail_complete": 0.5680601119310796,
+      "tail_exact": 0.37424833231284843
+    },
+    "ours, repaired + extra-step": {
+      "exact": 0.4504235176880917,
+      "exact_compliant": 0.42135857830925094,
+      "exact_noncompliant": 0.029064939378840724,
+      "noncompliant_share_of_exact": 0.06433305079990517,
+      "tail_complete": 0.5674999552418907,
+      "tail_exact": 0.4302503947665238
+    },
+    "trace mining, 8 paths per group": {
+      "exact": 0.5519016774622156,
+      "exact_compliant": 0.513702042850025,
+      "exact_noncompliant": 0.03819963461219067,
+      "noncompliant_share_of_exact": 0.069182591690198,
+      "tail_complete": 0.6496605903057516,
+      "tail_exact": 0.49825837245192084
+    },
+    "trace mining, all sequences": {
+      "exact": 0.6382660687593423,
+      "exact_compliant": 0.587942202291978,
+      "exact_noncompliant": 0.050323866467364226,
+      "noncompliant_share_of_exact": 0.07886219389019423,
+      "tail_complete": 0.7407100426455265,
+      "tail_exact": 0.5908920470210793
+    }
+  }
+}

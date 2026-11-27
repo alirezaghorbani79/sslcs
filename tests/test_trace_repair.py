@@ -1,0 +1,232 @@
+"""Trace-verified repair of saved runs (``sslcs.trace_repair``), on a fake corpus whose agents,
+when they cancel an order, also look up the refund: a step the induced skill does not have."""
+
+import json
+from collections.abc import Mapping
+from pathlib import Path
+
+import pytest
+
+from sslcs import induce, procedures, trace_repair
+from sslcs.adapters.datasets import abcd
+from sslcs.application.routing_setup import RoutingSetup
+from sslcs.application.teacher import Teacher
+from sslcs.config import Settings
+from sslcs.eval.data import LabeledTicket
+from sslcs.procedures import RunProcedures
+from tests import test_induce_abcd
+from tests.application.induction.world import VOCABULARY, labeled_items
+from tests.fakes import FunctionTeacherBackend, KeywordEmbedder
+from tests.test_induce_abcd import ACTIONS, COMMON, EMBED
+
+backend = test_induce_abcd.backend
+"""The fake ABCD catalog, guidelines and scripted teacher of the induction tests."""
+
+PRACTICE = {
+    **ACTIONS,
+    "SECRET_INTENT_CANCEL": ("lookup_cancel_order", "lookup_track_refund"),
+}
+TICKETS = ["--catalog", "--name", "abcd-t-n9-s0"]
+REPAIR = ["--run", "abcd-t-n9-s0", "--setup", "emb", "--traces", "40"]
+
+
+def practice_items(practice: Mapping[str, tuple[str, ...]]) -> list[LabeledTicket]:
+    return [
+        item.model_copy(
+            update={
+                "dialogue": f"Customer: {item.ticket.text}\nAgent: one moment",
+                "actions": practice[item.intent],
+            }
+        )
+        for item in labeled_items()
+    ]
+
+
+@pytest.fixture
+def practice() -> dict[str, tuple[str, ...]]:
+    return dict(PRACTICE)
+
+
+@pytest.fixture
+def world(
+    backend: FunctionTeacherBackend,
+    monkeypatch: pytest.MonkeyPatch,
+    practice: dict[str, tuple[str, ...]],
+) -> None:
+    def load(directory: Path) -> list[LabeledTicket]:
+        return practice_items(practice)
+
+    def teacher(settings: Settings) -> Teacher:
+        return Teacher(backend)
+
+    def embedder(setup: RoutingSetup) -> KeywordEmbedder:
+        return KeywordEmbedder(VOCABULARY)
+
+    monkeypatch.setattr(abcd, "load", load)
+    monkeypatch.setattr(trace_repair, "build_teacher", teacher)
+    monkeypatch.setattr(trace_repair, "build_route_embedder", embedder)
+    monkeypatch.setattr(trace_repair, "EMBEDDING_SETUPS", {"emb": EMBED})
+    assert induce.main([*COMMON, *TICKETS]) == 0
+
+
+def _run(tmp_path: Path, name: str) -> Path:
+    return tmp_path / "runs_dir" / "induction" / name
+
+
+def _report(tmp_path: Path, name: str) -> trace_repair.RepairReport:
+    path = _run(tmp_path, name) / "repair.json"
+    return trace_repair.RepairReport.model_validate_json(path.read_text())
+
+
+def _complete(tmp_path: Path, name: str) -> float:
+    path = _run(tmp_path, name) / "procedures-emb.json"
+    return RunProcedures.model_validate_json(path.read_text()).library.complete
+
+
+@pytest.mark.usefixtures("world")
+def test_a_verified_repair_learns_the_agents_step_and_the_check_sees_it(
+    tmp_path: Path, backend: FunctionTeacherBackend, capsys: pytest.CaptureFixture[str]
+) -> None:
+    assert trace_repair.main(REPAIR) == 0
+    report = _report(tmp_path, "abcd-t-repair-n9-s0")
+    assert (report.mode, report.traces, report.route_fix) == ("verified", 40, True)
+    assert sum(report.kinds.values()) == 40
+    assert report.kinds["procedure"] > 0
+    ((group,),) = report.groups.values()
+    assert (group.skill_id, group.missing, group.after) == (
+        "cancel_order",
+        "lookup_track_refund",
+        "lookup_cancel_order",
+    )
+    (outcome,) = report.outcomes
+    assert outcome.accepted
+    assert len(outcome.gained) == len(group.traces)
+    assert len(outcome.shown) == 3
+    repaired = _run(tmp_path, "abcd-t-repair-n9-s0")
+    assert "lookup_track_refund" in (repaired / "skills" / "cancel_order.yaml").read_text()
+    config = json.loads((repaired / "config.json").read_text())
+    assert (config["repaired"], config["repair_traces"], config["base_run"]) == (
+        "verified",
+        40,
+        "abcd-t-n9-s0",
+    )
+    induction = json.loads((repaired / "induction.json").read_text())
+    assert set(outcome.gained) <= set(induction["used_tickets"])  # their texts can be routed
+    assert any(k.startswith("repair/trace_repair") for k in induction["teacher_usage"])
+    prompts = [r.prompt for r in backend.requests if r.task == "trace_repair"]
+    assert "Agent's actions, in order: lookup_cancel_order -> lookup_track_refund" in prompts[0]
+    for request in backend.requests:
+        assert "SECRET" not in request.system + request.prompt  # never a label
+    assert "repairs accepted: 1 of 1" in capsys.readouterr().out
+    assert procedures.main(["--runs", "abcd-t-*", "--setup", "emb"]) == 0
+    assert _complete(tmp_path, "abcd-t-n9-s0") < 1.0  # the cancellations fail before
+    assert _complete(tmp_path, "abcd-t-repair-n9-s0") == 1.0
+    assert trace_repair.main(REPAIR) == 0
+    assert "done already" in capsys.readouterr().out
+    assert trace_repair.main([*REPAIR, "--force", "--no-route-fix"]) == 0
+    assert not _report(tmp_path, "abcd-t-prepair-n9-s0").route_fix
+
+
+@pytest.mark.usefixtures("world")
+def test_the_unverified_baseline_matches_the_verified_budget(tmp_path: Path) -> None:
+    with pytest.raises(ValueError, match="needs a verified run"):
+        trace_repair.main([*REPAIR, "--mode", "unverified"])
+    assert trace_repair.main(REPAIR) == 0
+    assert trace_repair.main([*REPAIR, "--mode", "unverified"]) == 0
+    verified = _report(tmp_path, "abcd-t-repair-n9-s0")
+    blind = _report(tmp_path, "abcd-t-urepair-n9-s0")
+    assert (blind.mode, blind.kinds, blind.moved, blind.route_fix) == ("unverified", {}, 0, False)
+    assert [(o.skill_id, len(o.shown)) for o in blind.outcomes] == [
+        (o.skill_id, len(o.shown)) for o in verified.outcomes
+    ]
+    summary = (_run(tmp_path, "abcd-t-urepair-n9-s0") / "summary.md").read_text()
+    assert "skills revised without the check: 1" in summary
+
+
+@pytest.mark.usefixtures("world")
+def test_runs_that_cannot_be_repaired_are_refused(tmp_path: Path) -> None:
+    with pytest.raises(ValueError, match="pass --name"):
+        trace_repair.default_name("odd", "verified", True)
+    with pytest.raises(ValueError, match="not an induction run"):
+        trace_repair.main(["--run", "abcd-x-n9-s0", "--setup", "emb"])
+    plain = ["--dataset", "bitext", "--n", "6", "--gap-rounds", "0", "--name", "b-n6-s0"]
+    assert induce.main(plain) == 0
+    with pytest.raises(ValueError, match="records no agent actions"):
+        trace_repair.main(["--run", "b-n6-s0", "--setup", "emb"])
+
+
+@pytest.mark.parametrize(
+    "practice",
+    [{**PRACTICE, "SECRET_INTENT_PASSWORD": ("lookup_track_refund",)}],
+)
+@pytest.mark.usefixtures("world")
+def test_a_message_whose_trace_another_skill_reproduces_moves_there(tmp_path: Path) -> None:
+    assert trace_repair.main(REPAIR) == 0
+    report = _report(tmp_path, "abcd-t-repair-n9-s0")
+    assert report.kinds["routing"] == report.moved > 0
+    skills = _run(tmp_path, "abcd-t-repair-n9-s0") / "skills"
+    refund = (skills / "track_refund.yaml").read_text()
+    password = (skills / "reset_password.yaml").read_text()
+    moved = [line for line in refund.splitlines() if "password-" in line]
+    assert len(moved) == report.moved  # the password messages now route to the refund skill
+    assert all(line.strip() not in password for line in moved)
+
+
+@pytest.mark.usefixtures("world")
+def test_an_extra_repair_lets_agents_skip_a_step_the_skill_forced(
+    tmp_path: Path,
+    practice: dict[str, tuple[str, ...]],
+    backend: FunctionTeacherBackend,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    assert trace_repair.main(REPAIR) == 0  # cancel_order now always looks up the refund
+    practice["SECRET_INTENT_CANCEL"] = ("lookup_cancel_order",)  # which these agents never do
+    extra = ["--run", "abcd-t-repair-n9-s0", "--setup", "emb", "--traces", "40", "--mode", "extra"]
+    assert trace_repair.main(extra) == 0
+    report = _report(tmp_path, "abcd-t-repair-xrepair-n9-s0")
+    assert (report.mode, report.moved, report.route_fix) == ("extra", 0, False)
+    ((group,),) = report.groups.values()
+    assert (group.kind, group.missing, group.after) == (
+        "extra",
+        "lookup_track_refund",
+        "lookup_cancel_order",
+    )
+    (outcome,) = report.outcomes
+    assert outcome.accepted
+    assert report.kinds["exact after"] == report.kinds["exact before"] + len(group.traces)
+    assert any(r.task == "extra_repair" for r in backend.requests)
+    assert "forced extra steps: 1 supported groups in 1 skills" in capsys.readouterr().out
+    assert procedures.main(["--runs", "abcd-t-repair*", "--setup", "emb"]) == 0
+    assert _complete(tmp_path, "abcd-t-repair-xrepair-n9-s0") == 1.0
+
+
+@pytest.mark.usefixtures("world")
+def test_mined_paths_are_integrated_and_withheld_logs_shrink_the_traces(
+    tmp_path: Path,
+    practice: dict[str, tuple[str, ...]],
+    backend: FunctionTeacherBackend,
+    capsys: pytest.CaptureFixture[str],
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    def withheld_types(directory: Path, fraction: float, seed: int) -> frozenset[str]:
+        return frozenset({"SECRET_INTENT_REFUND", "SECRET_INTENT_PASSWORD"})
+
+    monkeypatch.setattr(abcd, "held_out", withheld_types)
+    assert trace_repair.main(REPAIR) == 0  # cancel_order now always looks up the refund
+    practice["SECRET_INTENT_CANCEL"] = ("lookup_cancel_order",)  # which these agents never do
+    paths = ["--run", "abcd-t-repair-n9-s0", "--setup", "emb", "--traces", "40", "--mode", "paths"]
+    assert trace_repair.main(paths) == 0
+    report = _report(tmp_path, "abcd-t-repair-mrepair-n9-s0")
+    assert (report.mode, report.min_share, report.unlogged) == ("paths", 0.05, 0.0)
+    ((group,),) = report.groups.values()
+    assert (group.kind, group.missing) == ("path", "lookup_cancel_order")
+    (outcome,) = report.outcomes
+    assert outcome.accepted
+    assert any(r.task == "path_repair" for r in backend.requests)
+    assert "mined paths to integrate: 1 supported groups in 1 skills" in capsys.readouterr().out
+    assert procedures.main(["--runs", "abcd-t-repair-mrepair*", "--setup", "emb"]) == 0
+    assert _complete(tmp_path, "abcd-t-repair-mrepair-n9-s0") == 1.0
+    assert trace_repair.main([*REPAIR, "--unlogged", "0.5"]) == 0
+    withheld = _report(tmp_path, "abcd-t-u50-repair-n9-s0")
+    assert withheld.unlogged == 0.5
+    assert withheld.traces < 40  # the conversations of two of the three request types are gone
