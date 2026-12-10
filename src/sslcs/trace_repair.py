@@ -70,6 +70,21 @@ type Mode = Literal["verified", "unverified", "extra", "paths"]
 
 TRACE_SALT: Final = 31
 """The trace sample is drawn with ``seed + TRACE_SALT`` (unrelated to the run's own sample)."""
+DRIFT_SALT: Final = 7919
+"""Drifted request types are drawn with ``seed + DRIFT_SALT`` (unrelated to the withheld ones)."""
+DRIFT_CHECKS: Final = frozenset({"verify-identity", "validate-purchase"})
+"""Checks the drifted agents skip."""
+DRIFT_CONSEQUENTIAL: Final = frozenset(
+    {
+        "offer-refund",
+        "make-purchase",
+        "update-order",
+        "update-account",
+        "make-password",
+        "promo-code",
+    }
+)
+"""Actions before which a skipped check violates the guidelines."""
 USAGE_PREFIX: Final = "repair/"
 TAIL: Final = re.compile(r"^(?P<family>.+)-(?P<tail>n\d+-s\d+)$")
 
@@ -83,6 +98,12 @@ class RepairReport(Frozen):
     min_share: float
     unlogged: float = 0.0
     """The seeded share of request types whose recorded conversations were withheld."""
+    drift: float = 0.0
+    """The seeded share of request types whose agents skip checks before consequential actions."""
+    drifted: int = 0
+    """Traces whose actions the drift changed."""
+    per_group: int = 3
+    """Conversations shown to the teacher per deviation group."""
     kinds: dict[str, int]
     """Verified mode: traces that conform / are routing / procedure deviations."""
     moved: int
@@ -102,14 +123,17 @@ def suffix(mode: Mode, route_fix: bool) -> str:
     return "repair" if route_fix else "prepair"
 
 
-def default_name(run: str, mode: Mode, route_fix: bool, unlogged: float = 0.0) -> str:
+def default_name(
+    run: str, mode: Mode, route_fix: bool, unlogged: float = 0.0, drift: float = 0.0
+) -> str:
     match = TAIL.match(run)
     if match is None:
         raise ValueError(f"cannot derive a name from {run!r}: pass --name")
     family = match["family"]
-    tag = f"-u{round(unlogged * 100)}"
-    if unlogged and tag not in family:
-        family += tag
+    for share, letter in ((unlogged, "u"), (drift, "d")):
+        tag = f"-{letter}{round(share * 100)}"
+        if share and tag not in family:
+            family += tag
     return f"{family}-{suffix(mode, route_fix)}-{match['tail']}"
 
 
@@ -117,6 +141,12 @@ def load_traces(corpus: Corpus, k: int, seed: int) -> list[Trace]:
     """``k`` build conversations with their recorded actions, seeded (never dev or test)."""
     items = sample(corpus.splits.build, min(k, len(corpus.splits.build)), seed + TRACE_SALT)
     return [Trace(ticket=i.ticket, actions=i.actions, transcript=i.dialogue) for i in items]
+
+
+def skip_checks(actions: tuple[str, ...]) -> tuple[str, ...]:
+    """The actions without the checks (``DRIFT_CHECKS``) that precede a consequential action."""
+    last = max((i for i, a in enumerate(actions) if a in DRIFT_CONSEQUENTIAL), default=-1)
+    return tuple(a for i, a in enumerate(actions) if not (a in DRIFT_CHECKS and i < last))
 
 
 def move_evidence(skills: dict[str, Skill], ticket_id: TicketId, target: str) -> None:
@@ -149,6 +179,7 @@ class Repairer:
         *,
         traces: int,
         unlogged: float = 0.0,
+        drift: float = 0.0,
     ) -> None:
         self.run_dir = run_dir
         self.config = RunConfig.model_validate_json((run_dir / "config.json").read_text("utf-8"))
@@ -179,6 +210,24 @@ class Repairer:
             withheld = registry.held_out_intents(corpus.name, settings, unlogged, self.config.seed)
             intent = {item.ticket.ticket_id: item.intent for item in corpus.items}
             self.traces = [t for t in self.traces if intent[t.ticket.ticket_id] not in withheld]
+        # simulate practice drift: in some request types every agent skips the same checks
+        self.drifted = 0
+        if drift:
+            drifting = registry.held_out_intents(
+                corpus.name, settings, drift, self.config.seed + DRIFT_SALT
+            )
+            intent = {item.ticket.ticket_id: item.intent for item in corpus.items}
+            changed: list[Trace] = []
+            for trace in self.traces:
+                actions = skip_checks(trace.actions)
+                if intent[trace.ticket.ticket_id] in drifting and actions != trace.actions:
+                    changed.append(
+                        Trace(ticket=trace.ticket, actions=actions, transcript=trace.transcript)
+                    )
+                    self.drifted += 1
+                else:
+                    changed.append(trace)
+            self.traces = changed
         self.by_id = {t.ticket.ticket_id: t for t in self.traces}
         self.teacher: Teacher = build_teacher(
             settings.model_copy(update={"teacher_model": self.config.teacher_model})
@@ -197,7 +246,13 @@ class Repairer:
         return frozenset(self.skills)
 
     def verified(
-        self, *, route_fix: bool, min_traces: int, min_share: float, workers: int
+        self,
+        *,
+        route_fix: bool,
+        min_traces: int,
+        min_share: float,
+        workers: int,
+        per_group: int = 3,
     ) -> tuple[list[Verdict], dict[str, list[DeviationGroup]], list[RepairOutcome], int]:
         verdicts = classify(self.traces, self.routes, graphs_of(list(self.skills.values())))
         moved = 0
@@ -222,6 +277,7 @@ class Repairer:
                 catalog=self.catalog,
                 policy=self.policy,
                 known_skills=known,
+                per_group=per_group,
             )
 
         results = _parallel([job(sid) for sid in sorted(groups)], workers)
@@ -230,7 +286,7 @@ class Repairer:
         return verdicts, groups, [outcome for _, outcome in results], moved
 
     def extra(
-        self, *, min_traces: int, min_share: float, workers: int
+        self, *, min_traces: int, min_share: float, workers: int, per_group: int = 3
     ) -> tuple[dict[str, int], dict[str, list[DeviationGroup]], list[RepairOutcome]]:
         """Repair forced extra steps: skills that reproduce traces only with actions the agents
         did not take (``extra_groups``); accepted revisions reproduce more of them exactly."""
@@ -254,6 +310,7 @@ class Repairer:
                 catalog=self.catalog,
                 policy=self.policy,
                 known_skills=known,
+                per_group=per_group,
             )
 
         before = sum(len(exactly(self.skills[sid], ts)) for sid, ts in assigned.items())
@@ -380,6 +437,11 @@ def summary(config: RunConfig, report: RepairReport) -> str:
         f"- input: `{report.input_run}`; mode {report.mode}; teacher {config.teacher_model}",
         f"- traces: {report.traces} recorded build conversations",
     ]
+    if report.drift:
+        lines.append(
+            f"- practice drift: in {report.drift:.0%} of the request types the agents skip the "
+            f"checks before consequential actions ({report.drifted} traces changed)"
+        )
     if report.mode == "verified":
         kinds = ", ".join(f"{k} {n}" for k, n in sorted(report.kinds.items()))
         groups = sum(len(g) for g in report.groups.values())
@@ -426,19 +488,25 @@ def run_repair(
     workers: int = 4,
     unlogged: float = 0.0,
     max_paths: int = 8,
+    drift: float = 0.0,
+    per_group: int = 3,
 ) -> RepairReport:
     if not is_run(run_dir):
         raise ValueError(f"{run_dir} is not an induction run")
-    repairer = Repairer(run_dir, settings, setup, traces=traces, unlogged=unlogged)
+    repairer = Repairer(run_dir, settings, setup, traces=traces, unlogged=unlogged, drift=drift)
     if mode == "verified":
         verdicts, groups, outcomes, moved = repairer.verified(
-            route_fix=route_fix, min_traces=min_traces, min_share=min_share, workers=workers
+            route_fix=route_fix,
+            min_traces=min_traces,
+            min_share=min_share,
+            workers=workers,
+            per_group=per_group,
         )
         kinds = dict(Counter(str(v.kind) for v in verdicts))
         group_record = {sid: tuple(g) for sid, g in sorted(groups.items())}
     elif mode == "extra":
         kinds, groups, outcomes = repairer.extra(
-            min_traces=min_traces, min_share=min_share, workers=workers
+            min_traces=min_traces, min_share=min_share, workers=workers, per_group=per_group
         )
         group_record = {sid: tuple(g) for sid, g in sorted(groups.items())}
         moved, route_fix = 0, False
@@ -464,6 +532,9 @@ def run_repair(
         min_traces=min_traces,
         min_share=min_share,
         unlogged=unlogged,
+        drift=drift,
+        drifted=repairer.drifted,
+        per_group=per_group,
         kinds=kinds,
         moved=moved,
         groups=group_record,
@@ -493,6 +564,16 @@ def main(argv: Sequence[str] | None = None) -> int:
         default=0.0,
         help="withhold the traces of this seeded share of request types (no logs for them)",
     )
+    parser.add_argument(
+        "--drift",
+        type=float,
+        default=0.0,
+        help="in this seeded share of request types, agents skip the checks before consequential "
+        "actions",
+    )
+    parser.add_argument(
+        "--per-group", type=int, default=3, help="conversations shown per deviation group"
+    )
     parser.add_argument("--match", help="unverified mode: the verified run to match")
     parser.add_argument("--setup", default=V2_EMBED.name, choices=sorted(EMBEDDING_SETUPS))
     parser.add_argument("--workers", type=int, default=4)
@@ -502,7 +583,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     settings = Settings()
     runs = settings.runs_dir / "induction"
     route_fix = not args.no_route_fix
-    name = args.name or default_name(args.run, args.mode, route_fix, args.unlogged)
+    name = args.name or default_name(args.run, args.mode, route_fix, args.unlogged, args.drift)
     out_dir = runs / name
     if (out_dir / "repair.json").exists() and not args.force:
         print(f"{name}: done already (--force to redo)")
@@ -524,6 +605,8 @@ def main(argv: Sequence[str] | None = None) -> int:
         workers=args.workers,
         unlogged=args.unlogged,
         max_paths=args.max_paths,
+        drift=args.drift,
+        per_group=args.per_group,
     )
     print((out_dir / "summary.md").read_text("utf-8"), end="")
     print(f"run saved to {out_dir}")

@@ -1,0 +1,67 @@
+{
+  "rows": [
+    {
+      "seed": 0,
+      "before": 0.313,
+      "after": 0.324,
+      "present before": 0.487,
+      "present after": 0.518,
+      "p": 0.21453919400818258,
+      "cost": 43.911699999999996
+    },
+    {
+      "seed": 1,
+      "before": 0.362,
+      "after": 0.378,
+      "present before": 0.517,
+      "present after": 0.592,
+      "p": 0.17064521313035058,
+      "cost": 36.6877
+    },
+    {
+      "seed": 2,
+      "before": 0.307,
+      "after": 0.346,
+      "present before": 0.501,
+      "present after": 0.589,
+      "p": 0.00023746801462747575,
+      "cost": 40.7579
+    },
+    {
+      "seed": 3,
+      "before": 0.344,
+      "after": 0.334,
+      "present before": 0.483,
+      "present after": 0.514,
+      "p": 0.164149401783108,
+      "cost": 40.783699999999996
+    },
+    {
+      "seed": 4,
+      "before": 0.343,
+      "after": 0.337,
+      "present before": 0.466,
+      "present after": 0.567,
+      "p": 0.5856467947212155,
+      "cost": 38.8131
+    },
+    {
+      "seed": 5,
+      "before": 0.309,
+      "after": 0.324,
+      "present before": 0.481,
+      "present after": 0.536,
+      "p": 0.14617702864715187,
+      "cost": 41.1155
+    }
+  ],
+  "mean before": 0.32966666666666666,
+  "mean after": 0.3405,
+  "gain": 0.010833333333333342,
+  "t_interval": [
+    -0.007672673933629489,
+    0.029339340600296172
+  ],
+  "seeds higher": 4,
+  "seeds significant (p < 0.05)": 1
+}

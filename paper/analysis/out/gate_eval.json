@@ -1,0 +1,50 @@
+{
+  "Sonnet": {
+    "counts": {
+      "refused | other | documented": 14,
+      "refused | other | undocumented": 4,
+      "refused | own | documented": 2,
+      "revised, accepted | other | documented": 54,
+      "revised, accepted | other | undocumented": 1,
+      "revised, accepted | own | documented": 63,
+      "revised, accepted | own | undocumented": 14,
+      "revised, rejected by the check | other | documented": 1
+    },
+    "refusals that block the own request's documented practice": [
+      2,
+      20
+    ],
+    "accepted revisions for undocumented or another request's practice": [
+      69,
+      132
+    ],
+    "examples of refused documented practice": [
+      "check_subscription_status: ('send-link', 'enter-details') for status_due_amount",
+      "troubleshoot_site_slow: ('notify-team', 'log-out-in') for slow_speed"
+    ]
+  },
+  "Haiku": {
+    "counts": {
+      "refused | other | documented": 8,
+      "refused | other | undocumented": 1,
+      "refused | own | documented": 1,
+      "revised, accepted | other | documented": 63,
+      "revised, accepted | other | undocumented": 2,
+      "revised, accepted | own | documented": 28,
+      "revised, accepted | own | undocumented": 2,
+      "revised, rejected by the check | other | documented": 15,
+      "revised, rejected by the check | own | documented": 4
+    },
+    "refusals that block the own request's documented practice": [
+      1,
+      10
+    ],
+    "accepted revisions for undocumented or another request's practice": [
+      67,
+      95
+    ],
+    "examples of refused documented practice": [
+      "resolve_promo_code_issue: ('ask-the-oracle', 'membership') for promo_code_invalid"
+    ]
+  }
+}

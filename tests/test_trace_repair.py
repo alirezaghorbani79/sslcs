@@ -230,3 +230,31 @@ def test_mined_paths_are_integrated_and_withheld_logs_shrink_the_traces(
     withheld = _report(tmp_path, "abcd-t-u50-repair-n9-s0")
     assert withheld.unlogged == 0.5
     assert withheld.traces < 40  # the conversations of two of the three request types are gone
+
+
+def test_drifted_agents_skip_the_checks_before_a_consequential_action() -> None:
+    actions = ("pull-up-account", "verify-identity", "validate-purchase", "offer-refund")
+    assert trace_repair.skip_checks(actions) == ("pull-up-account", "offer-refund")
+    after = ("verify-identity", "offer-refund", "validate-purchase")
+    assert trace_repair.skip_checks(after) == ("offer-refund", "validate-purchase")
+    assert trace_repair.skip_checks(("verify-identity",)) == ("verify-identity",)
+
+
+@pytest.mark.usefixtures("world")
+def test_drift_changes_the_drifted_types_traces_and_is_recorded(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
+) -> None:
+    def drifting_types(directory: Path, fraction: float, seed: int) -> frozenset[str]:
+        return frozenset({"SECRET_INTENT_CANCEL"})
+
+    monkeypatch.setattr(abcd, "held_out", drifting_types)
+    monkeypatch.setattr(trace_repair, "DRIFT_CHECKS", frozenset({"lookup_cancel_order"}))
+    monkeypatch.setattr(trace_repair, "DRIFT_CONSEQUENTIAL", frozenset({"lookup_track_refund"}))
+    assert trace_repair.main([*REPAIR, "--drift", "0.5", "--per-group", "1"]) == 0
+    report = _report(tmp_path, "abcd-t-d50-repair-n9-s0")
+    assert (report.drift, report.per_group) == (0.5, 1)
+    assert report.drifted > 0
+    assert "practice drift: in 50% of the request types" in capsys.readouterr().out
+    assert trace_repair.default_name("abcd-t-n9-s0", "extra", True, 0.5, 0.5) == (
+        "abcd-t-u50-d50-xrepair-n9-s0"
+    )

@@ -1,0 +1,448 @@
+{
+  "Sonnet": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "means": {
+      "none (recomputed)": [
+        0.4694402923102475,
+        0.33117422355090514
+      ],
+      "none (saved)": [
+        0.4694333333333333,
+        0.33118333333333333
+      ],
+      "classical insertion": [
+        0.4957648231190832,
+        0.33798372363394785
+      ],
+      "classical insertion + routing fix": [
+        0.5579637933898024,
+        0.37327686430825446
+      ],
+      "LLM revision (saved)": [
+        0.5143666666666666,
+        0.36596666666666666
+      ],
+      "LLM revision + routing fix (saved)": [
+        0.57115,
+        0.40076666666666666
+      ]
+    },
+    "contrasts": {
+      "LLM revision (saved) - classical insertion, complete": {
+        "mean": 0.018601843547583468,
+        "t_interval": [
+          0.006362857233685619,
+          0.030840829861481317
+        ],
+        "per_seed": [
+          0.03788111609367212,
+          0.009514848031888401,
+          0.014910762331838578,
+          0.02637120079720978,
+          0.016465969108121592,
+          0.00646716492277033
+        ]
+      },
+      "LLM revision (saved) - classical insertion, exact": {
+        "mean": 0.027982943032718827,
+        "t_interval": [
+          0.01808643571012789,
+          0.03787945035530976
+        ],
+        "per_seed": [
+          0.015919581464872934,
+          0.03134050822122575,
+          0.031410264075734884,
+          0.042825959142999526,
+          0.02544280019930245,
+          0.020958545092177427
+        ]
+      },
+      "LLM revision + routing fix (saved) - classical insertion + routing fix, complete": {
+        "mean": 0.013186206610197648,
+        "t_interval": [
+          0.0034827469161253406,
+          0.022889666304269956
+        ],
+        "per_seed": [
+          0.030374090682610877,
+          0.005933981066268079,
+          0.016444444444444373,
+          0.01141245640259092,
+          0.007968858993522732,
+          0.006983408071748909
+        ]
+      },
+      "LLM revision + routing fix (saved) - classical insertion + routing fix, exact": {
+        "mean": 0.027489802358412214,
+        "t_interval": [
+          0.021273723315065045,
+          0.03370588140175938
+        ],
+        "per_seed": [
+          0.02695211758844046,
+          0.030869556552067745,
+          0.03188465371200794,
+          0.02540966616841056,
+          0.016949775784753374,
+          0.03287304434479321
+        ]
+      }
+    },
+    "rows": [
+      {
+        "seed": 0,
+        "none (recomputed)": [
+          0.4613851519681116,
+          0.31141006477329347
+        ],
+        "none (saved)": [
+          0.4614,
+          0.3114
+        ],
+        "classical insertion": [
+          0.4803188839063279,
+          0.31988041853512705
+        ],
+        "classical insertion + routing fix": [
+          0.5640259093173892,
+          0.3577478824115595
+        ],
+        "LLM revision (saved)": [
+          0.5182,
+          0.3358
+        ],
+        "LLM revision + routing fix (saved)": [
+          0.5944,
+          0.3847
+        ],
+        "walks added by the classical repair": 12,
+        "skills with groups": 8
+      },
+      {
+        "seed": 1,
+        "none (recomputed)": [
+          0.43248629795715,
+          0.3218734429496761
+        ],
+        "none (saved)": [
+          0.4325,
+          0.3219
+        ],
+        "classical insertion": [
+          0.4613851519681116,
+          0.32585949177877427
+        ],
+        "classical insertion + routing fix": [
+          0.5525660189337319,
+          0.36273044344793226
+        ],
+        "LLM revision (saved)": [
+          0.4709,
+          0.3572
+        ],
+        "LLM revision + routing fix (saved)": [
+          0.5585,
+          0.3936
+        ],
+        "walks added by the classical repair": 20,
+        "skills with groups": 8
+      },
+      {
+        "seed": 2,
+        "none (recomputed)": [
+          0.4504235176880917,
+          0.33134030891878424
+        ],
+        "none (saved)": [
+          0.4504,
+          0.3313
+        ],
+        "classical insertion": [
+          0.48878923766816146,
+          0.3457897359242651
+        ],
+        "classical insertion + routing fix": [
+          0.5555555555555556,
+          0.39561534628799205
+        ],
+        "LLM revision (saved)": [
+          0.5037,
+          0.3772
+        ],
+        "LLM revision + routing fix (saved)": [
+          0.572,
+          0.4275
+        ],
+        "walks added by the classical repair": 11,
+        "skills with groups": 8
+      },
+      {
+        "seed": 3,
+        "none (recomputed)": [
+          0.510214250124564,
+          0.3423019431988042
+        ],
+        "none (saved)": [
+          0.5102,
+          0.3423
+        ],
+        "classical insertion": [
+          0.5346287992027903,
+          0.3502740408570005
+        ],
+        "classical insertion + routing fix": [
+          0.5749875435974091,
+          0.37419033383158945
+        ],
+        "LLM revision (saved)": [
+          0.561,
+          0.3931
+        ],
+        "LLM revision + routing fix (saved)": [
+          0.5864,
+          0.3996
+        ],
+        "walks added by the classical repair": 25,
+        "skills with groups": 10
+      },
+      {
+        "seed": 4,
+        "none (recomputed)": [
+          0.5181863477827603,
+          0.38266068759342303
+        ],
+        "none (saved)": [
+          0.5182,
+          0.3827
+        ],
+        "classical insertion": [
+          0.5331340308918784,
+          0.38365719980069757
+        ],
+        "classical insertion + routing fix": [
+          0.5625311410064773,
+          0.38565022421524664
+        ],
+        "LLM revision (saved)": [
+          0.5496,
+          0.4091
+        ],
+        "LLM revision + routing fix (saved)": [
+          0.5705,
+          0.4026
+        ],
+        "walks added by the classical repair": 15,
+        "skills with groups": 6
+      },
+      {
+        "seed": 5,
+        "none (recomputed)": [
+          0.4439461883408072,
+          0.2974588938714499
+        ],
+        "none (saved)": [
+          0.4439,
+          0.2975
+        ],
+        "classical insertion": [
+          0.4763328350772297,
+          0.3024414549078226
+        ],
+        "classical insertion + routing fix": [
+          0.5381165919282511,
+          0.3637269556552068
+        ],
+        "LLM revision (saved)": [
+          0.4828,
+          0.3234
+        ],
+        "LLM revision + routing fix (saved)": [
+          0.5451,
+          0.3966
+        ],
+        "walks added by the classical repair": 12,
+        "skills with groups": 6
+      }
+    ]
+  },
+  "Haiku": {
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "means": {
+      "none (recomputed)": [
+        0.38266068759342303,
+        0.2883241986381
+      ],
+      "none (saved)": [
+        0.38266666666666665,
+        0.28833333333333333
+      ],
+      "classical insertion": [
+        0.4321541272213918,
+        0.3208769307424016
+      ],
+      "classical insertion + routing fix": [
+        0.473177213087527,
+        0.34064108952001326
+      ],
+      "LLM revision (saved)": [
+        0.47383333333333333,
+        0.338
+      ],
+      "LLM revision + routing fix (saved)": [
+        0.5057,
+        0.3527666666666667
+      ]
+    },
+    "contrasts": {
+      "LLM revision (saved) - classical insertion, complete": {
+        "mean": 0.04167920611194156,
+        "t_interval": [
+          -0.017922212939670668,
+          0.10128062516355378
+        ],
+        "per_seed": [
+          0.06871953163926259,
+          0.022936970602889906,
+          0.03338111609367217
+        ]
+      },
+      "LLM revision (saved) - classical insertion, exact": {
+        "mean": 0.017123069257598416,
+        "t_interval": [
+          -0.01750651829901854,
+          0.05175265681421537
+        ],
+        "per_seed": [
+          0.02489053313403089,
+          0.025449227703039368,
+          0.001029446935724987
+        ]
+      },
+      "LLM revision + routing fix (saved) - classical insertion + routing fix, complete": {
+        "mean": 0.03252278691247301,
+        "t_interval": [
+          -0.0076576383213584065,
+          0.07270321214630443
+        ],
+        "per_seed": [
+          0.04878111609367214,
+          0.032354409566517195,
+          0.0164328350772297
+        ]
+      },
+      "LLM revision + routing fix (saved) - classical insertion + routing fix, exact": {
+        "mean": 0.012125577146653391,
+        "t_interval": [
+          -0.026907532879852904,
+          0.05115868717315968
+        ],
+        "per_seed": [
+          0.020402142501245613,
+          0.021970154459392155,
+          -0.005995565520677593
+        ]
+      }
+    },
+    "rows": [
+      {
+        "seed": 0,
+        "none (recomputed)": [
+          0.35276532137518685,
+          0.2491280518186348
+        ],
+        "none (saved)": [
+          0.3528,
+          0.2491
+        ],
+        "classical insertion": [
+          0.4055804683607374,
+          0.2830094668659691
+        ],
+        "classical insertion + routing fix": [
+          0.4803188839063279,
+          0.3148978574987544
+        ],
+        "LLM revision (saved)": [
+          0.4743,
+          0.3079
+        ],
+        "LLM revision + routing fix (saved)": [
+          0.5291,
+          0.3353
+        ],
+        "walks added by the classical repair": 47,
+        "skills with groups": 16
+      },
+      {
+        "seed": 1,
+        "none (recomputed)": [
+          0.36422521175884404,
+          0.2974588938714499
+        ],
+        "none (saved)": [
+          0.3642,
+          0.2975
+        ],
+        "classical insertion": [
+          0.4105630293971101,
+          0.32835077229696064
+        ],
+        "classical insertion + routing fix": [
+          0.4155455904334828,
+          0.33432984554060785
+        ],
+        "LLM revision (saved)": [
+          0.4335,
+          0.3538
+        ],
+        "LLM revision + routing fix (saved)": [
+          0.4479,
+          0.3563
+        ],
+        "walks added by the classical repair": 30,
+        "skills with groups": 12
+      },
+      {
+        "seed": 2,
+        "none (recomputed)": [
+          0.43099152964623816,
+          0.3183856502242152
+        ],
+        "none (saved)": [
+          0.431,
+          0.3184
+        ],
+        "classical insertion": [
+          0.4803188839063279,
+          0.351270553064275
+        ],
+        "classical insertion + routing fix": [
+          0.5236671649227703,
+          0.3726955655206776
+        ],
+        "LLM revision (saved)": [
+          0.5137,
+          0.3523
+        ],
+        "LLM revision + routing fix (saved)": [
+          0.5401,
+          0.3667
+        ],
+        "walks added by the classical repair": 25,
+        "skills with groups": 10
+      }
+    ]
+  }
+}

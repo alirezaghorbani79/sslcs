@@ -10,7 +10,7 @@ export SSLCS_TEACHER_MAX_COST_USD="${SSLCS_TEACHER_MAX_COST_USD:-25}"
 PARALLEL="${PARALLEL:-5}"
 py=.venv/bin/python
 jobs=$(mktemp)
-for s in 0 1 2; do for r in abcd-guided-n200-s$s abcd-guided-repair-n200-s$s; do
+for s in 0 1 2 3 4 5; do for r in abcd-guided-n200-s$s abcd-guided-repair-n200-s$s; do
   [[ -f runs/workflow/$r-skills-1000/result.json ]] && continue
   echo "$py -m sslcs.workflow --run $r --mode skills --limit 1000 --workers 4 --reader claude-haiku-4-5-20251001 > runs/logs/reader-$r.log 2>&1" >>"$jobs"
 done; done

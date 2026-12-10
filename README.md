@@ -43,7 +43,7 @@ are cached makes no teacher call.
 ## Reproducing the paper
 
 The results archive `sslcs-results.tar.gz`, attached to the
-[v1.1 release](https://github.com/alirezaghorbani79/sslcs/releases/tag/v1.1), contains the saved runs
+[v1.2 release](https://github.com/alirezaghorbani79/sslcs/releases/tag/v1.2), contains the saved runs
 (`runs/`) and the teacher cache (`.cache/teacher/`). Unpack it in the repository root:
 
 ```bash
@@ -69,6 +69,8 @@ run; `config.json` in a run records its settings but not every flag (e.g. `--dis
 | Documents versus logs, coverage sweep (VII-H, Fig. 3) | `scripts/run_logs.sh` (`--mode paths`, `--unlogged 0.5`), `paper/analysis/*.py`, `scripts/run_mined_reader.sh` |
 | Path ranking with complete logs (VII-H) | `paper/analysis/path_ranking.py` |
 | Repair parts, six seeds (VII-C, Table 8) | `scripts/run_more_seeds.sh`, `paper/analysis/repair_parts.py` |
+| Classical-repair baseline, gate check, sensitivity, practice drift (VII-C) | `scripts/run_sensitivity_drift.sh`, `paper/analysis/model_repair.py`, `paper/analysis/gate_eval.py`, `paper/analysis/sensitivity.py`, `paper/analysis/drift.py` |
+| One-path reader, six seeds (VII-E) | `scripts/run_reader.sh`, `paper/analysis/reader_seeds.py` |
 | Test split (VII-I) | `python -m sslcs.procedures --runs ... --split test` |
 | Official split, workflow discovery (VII-J) | `scripts/run_official.sh`, `python -m sslcs.workflow --mode hybrid\|guidelines` |
 | Statistics (Appendix C) | `paper/analysis/stats_main.py`, `paper/analysis/stats_logs.py` |

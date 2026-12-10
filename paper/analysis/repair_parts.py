@@ -49,6 +49,57 @@ def interval(x: list[float]) -> dict:
     return {"n": len(x), "mean": m, "t_interval": (m - half, m + half), "per_seed": x}
 
 
+def six_seed_panel() -> list[dict]:
+    """Sonnet's effects over seeds 0-5, as rows of the seed-level table (Appendix C)."""
+    rows = []
+    comparisons = [
+        (f"{label}: repair, {metric}", f"{base}-repair", base, j)
+        for label, base in (
+            ("guidelines only", "guidelines"),
+            ("messages + guidelines", "guided"),
+            ("placement", "place-real"),
+        )
+        for j, metric in ((0, "complete"), (1, "exact"))
+    ] + [
+        (
+            "placement: full repair vs unverified, complete",
+            "place-real-repair",
+            "place-real-urepair",
+            0,
+        ),
+        (
+            "placement: full repair vs no routing fix, complete",
+            "place-real-repair",
+            "place-real-prepair",
+            0,
+        ),
+        (
+            "placement: checked vs unverified revision, complete",
+            "place-real-prepair",
+            "place-real-urepair",
+            0,
+        ),
+        (
+            "placement: checked vs unverified revision, exact",
+            "place-real-prepair",
+            "place-real-urepair",
+            1,
+        ),
+        ("placement: routing fix alone, complete", "place-real-rfix", "place-real", 0),
+    ]
+    for name, after, before, j in comparisons:
+        pairs = [
+            (scores(f"abcd-{after}-n200-s{s}"), scores(f"abcd-{before}-n200-s{s}"))
+            for s in range(6)
+        ]
+        d = [a[j] - b[j] for a, b in pairs if a and b]
+        m, sd = statistics.mean(d), statistics.stdev(d)
+        t_stat = m / (sd / len(d) ** 0.5)
+        p = 2 * student_t.sf(abs(t_stat), df=len(d) - 1)
+        rows.append({"comparison": f"Sonnet, {name}", **interval(d), "p_seed": p})
+    return rows
+
+
 def main() -> None:
     result: dict = {}
     for teacher, (prefix, seeds) in TEACHERS.items():
@@ -82,8 +133,15 @@ def main() -> None:
             "contrasts": contrasts,
             "repair gain, complete": repairs,
         }
+    result["Sonnet, six seeds"] = six_seed_panel()
     Path("paper/analysis/out/repair_parts.json").write_text(json.dumps(result, indent=2))
-    for teacher, r in result.items():
+    for row in result["Sonnet, six seeds"]:
+        lo, hi = row["t_interval"]
+        seeds = ", ".join(f"{x:+.3f}" for x in row["per_seed"])
+        p_text = "$<$0.001" if row["p_seed"] < 0.001 else f"{row['p_seed']:.3f}"
+        line = f"{row['comparison']} & {row['mean']:+.3f} & [{lo:+.3f}, {hi:+.3f}] & {p_text}"
+        print(f"{line} & {seeds} & -- \\\\")
+    for teacher, r in ((k, v) for k, v in result.items() if k != "Sonnet, six seeds"):
         print(f"== {teacher}, seeds {r['seeds']}")
         for p, (c, e) in r["means"].items():
             print(f"  {p:26s} {c:.3f} / {e:.3f}")
