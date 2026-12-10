@@ -34,6 +34,7 @@ from sslcs.domain.render import to_markdown
 from sslcs.domain.skill import Skill
 from sslcs.eval.agreement import krippendorff_alpha, weighted_kappa
 from sslcs.induce import InductionReport, run_dataset
+from sslcs.procedures import run_texts
 from sslcs.reroute import load_library
 
 SCALE: Final = (1, 2, 3, 4, 5)
@@ -281,8 +282,7 @@ def make(runs: Sequence[str], per_run: int, seed: int, out: Path, settings: Sett
         directory = settings.runs_dir / "induction" / run
         report = InductionReport.model_validate_json((directory / "induction.json").read_text())
         corpus = corpora.get(run_dataset(directory))
-        by_id = {item.ticket.ticket_id: item.ticket.text for item in corpus.items}
-        texts: dict[str, str] = {str(t): by_id[t] for t in report.used_tickets}
+        texts: dict[str, str] = {str(t): text for t, text in run_texts(report, corpus).items()}
         loaded[run] = (load_library(directory).active(), texts)
     items, key = sample_items(loaded, per_run, seed)
     out.mkdir(parents=True, exist_ok=True)
