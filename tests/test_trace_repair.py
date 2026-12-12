@@ -9,13 +9,17 @@ import pytest
 
 from sslcs import induce, procedures, trace_repair
 from sslcs.adapters.datasets import abcd
+from sslcs.application.induction.models import SkillDraft
+from sslcs.application.induction.steps import draft_to_skill
+from sslcs.application.induction.trace_repair import RepairOutcome
 from sslcs.application.routing_setup import RoutingSetup
 from sslcs.application.teacher import Teacher
 from sslcs.config import Settings
+from sslcs.domain.skill import Skill
 from sslcs.eval.data import LabeledTicket
 from sslcs.procedures import RunProcedures
 from tests import test_induce_abcd
-from tests.application.induction.world import VOCABULARY, labeled_items
+from tests.application.induction.world import VOCABULARY, chain_draft, labeled_items
 from tests.fakes import FunctionTeacherBackend, KeywordEmbedder
 from tests.test_induce_abcd import ACTIONS, COMMON, EMBED
 
@@ -258,3 +262,31 @@ def test_drift_changes_the_drifted_types_traces_and_is_recorded(
     assert trace_repair.default_name("abcd-t-n9-s0", "extra", True, 0.5, 0.5) == (
         "abcd-t-u50-d50-xrepair-n9-s0"
     )
+
+
+@pytest.mark.usefixtures("world")
+def test_the_guard_is_recorded_in_the_report(
+    tmp_path: Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    assert trace_repair.main([*REPAIR, "--guard-checks", "--name", "abcd-t-g-repair-n9-s0"]) == 0
+    report = _report(tmp_path, "abcd-t-g-repair-n9-s0")
+    assert (report.guard, report.guarded) == (True, {})
+    assert "check guard: 0 accepted revisions rejected" in capsys.readouterr().out
+
+
+def test_the_guard_keeps_the_old_skill_when_a_revision_opens_an_unguarded_path(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    old = draft_to_skill(SkillDraft.model_validate(chain_draft("a", ["x"], [])), "s", ())
+    new = draft_to_skill(SkillDraft.model_validate(chain_draft("a", ["y"], [])), "s", ())
+
+    def opens(old: Skill, new: Skill) -> tuple[str, ...]:
+        return ("y without x",)
+
+    monkeypatch.setattr(trace_repair, "opened_skips", opens)
+    repairer = trace_repair.Repairer.__new__(trace_repair.Repairer)
+    repairer.guard, repairer.guarded, repairer.skills = True, {}, {"s": old}
+    outcome = RepairOutcome(skill_id="s", accepted=True, attempts=1, shown=())
+    repairer._keep([(new, outcome)])  # pyright: ignore[reportPrivateUsage]
+    assert repairer.skills["s"] is old
+    assert repairer.guarded == {"s": ("y without x",)}

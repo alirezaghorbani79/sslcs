@@ -30,6 +30,8 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Final, Literal
 
+from pydantic import Field
+
 from sslcs.adapters.datasets import registry
 from sslcs.adapters.datasets.registry import Corpus
 from sslcs.adapters.embed.caching import CachingEmbedder
@@ -46,6 +48,7 @@ from sslcs.application.induction.trace_repair import (
     exactly,
     extra_groups,
     graphs_of,
+    opened_skips,
     path_groups,
     repair_skill,
     supported_groups,
@@ -104,6 +107,10 @@ class RepairReport(Frozen):
     """Traces whose actions the drift changed."""
     per_group: int = 3
     """Conversations shown to the teacher per deviation group."""
+    guard: bool = False
+    """Revisions that open an unguarded path to a consequential tool are rejected."""
+    guarded: dict[str, tuple[str, ...]] = Field(default_factory=dict)
+    """Skills whose accepted revision the guard rejected, with the skipped actions."""
     kinds: dict[str, int]
     """Verified mode: traces that conform / are routing / procedure deviations."""
     moved: int
@@ -180,7 +187,10 @@ class Repairer:
         traces: int,
         unlogged: float = 0.0,
         drift: float = 0.0,
+        guard: bool = False,
     ) -> None:
+        self.guard = guard
+        self.guarded: dict[str, tuple[str, ...]] = {}
         self.run_dir = run_dir
         self.config = RunConfig.model_validate_json((run_dir / "config.json").read_text("utf-8"))
         self.report = InductionReport.model_validate_json(
@@ -241,6 +251,18 @@ class Repairer:
         )
         self.routes = router.route([t.ticket for t in self.traces])
 
+    def _keep(self, results: Sequence[tuple[Skill, RepairOutcome]]) -> None:
+        """Store accepted revisions; with the guard, not those opening an unguarded path."""
+        for skill, outcome in results:
+            sid = str(skill.skill_id)
+            opened = (
+                opened_skips(self.skills[sid], skill) if self.guard and outcome.accepted else ()
+            )
+            if opened:
+                self.guarded[sid] = opened
+            else:
+                self.skills[sid] = skill
+
     @property
     def known(self) -> frozenset[str]:
         return frozenset(self.skills)
@@ -281,8 +303,7 @@ class Repairer:
             )
 
         results = _parallel([job(sid) for sid in sorted(groups)], workers)
-        for skill, _ in results:
-            self.skills[str(skill.skill_id)] = skill
+        self._keep(results)
         return verdicts, groups, [outcome for _, outcome in results], moved
 
     def extra(
@@ -315,8 +336,7 @@ class Repairer:
 
         before = sum(len(exactly(self.skills[sid], ts)) for sid, ts in assigned.items())
         results = _parallel([job(sid) for sid in sorted(groups)], workers)
-        for skill, _ in results:
-            self.skills[str(skill.skill_id)] = skill
+        self._keep(results)
         after = sum(len(exactly(self.skills[sid], ts)) for sid, ts in assigned.items())
         kinds = {"exact before": before, "exact after": after}
         return kinds, groups, [outcome for _, outcome in results]
@@ -357,8 +377,7 @@ class Repairer:
 
         before = sum(len(exactly(self.skills[sid], ts)) for sid, ts in assigned.items())
         results = _parallel([job(sid) for sid in sorted(groups)], workers)
-        for skill, _ in results:
-            self.skills[str(skill.skill_id)] = skill
+        self._keep(results)
         after = sum(len(exactly(self.skills[sid], ts)) for sid, ts in assigned.items())
         kinds = {"exact before": before, "exact after": after}
         return kinds, groups, [outcome for _, outcome in results]
@@ -469,6 +488,11 @@ def summary(config: RunConfig, report: RepairReport) -> str:
             f"- skills revised without the check: {len(report.outcomes)} (budget of the verified "
             "run); every valid revision accepted"
         )
+    if report.guard:
+        lines.append(
+            f"- check guard: {len(report.guarded)} accepted revisions rejected for opening an "
+            "unguarded path to a consequential tool"
+        )
     lines.append(f"- teacher cost of the repair ${report.teacher_cost_usd:.2f}")
     return "\n".join(lines) + "\n"
 
@@ -490,10 +514,13 @@ def run_repair(
     max_paths: int = 8,
     drift: float = 0.0,
     per_group: int = 3,
+    guard: bool = False,
 ) -> RepairReport:
     if not is_run(run_dir):
         raise ValueError(f"{run_dir} is not an induction run")
-    repairer = Repairer(run_dir, settings, setup, traces=traces, unlogged=unlogged, drift=drift)
+    repairer = Repairer(
+        run_dir, settings, setup, traces=traces, unlogged=unlogged, drift=drift, guard=guard
+    )
     if mode == "verified":
         verdicts, groups, outcomes, moved = repairer.verified(
             route_fix=route_fix,
@@ -535,6 +562,8 @@ def run_repair(
         drift=drift,
         drifted=repairer.drifted,
         per_group=per_group,
+        guard=guard,
+        guarded=dict(sorted(repairer.guarded.items())),
         kinds=kinds,
         moved=moved,
         groups=group_record,
@@ -574,6 +603,11 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument(
         "--per-group", type=int, default=3, help="conversations shown per deviation group"
     )
+    parser.add_argument(
+        "--guard-checks",
+        action="store_true",
+        help="reject revisions that open an unguarded path to a consequential tool",
+    )
     parser.add_argument("--match", help="unverified mode: the verified run to match")
     parser.add_argument("--setup", default=V2_EMBED.name, choices=sorted(EMBEDDING_SETUPS))
     parser.add_argument("--workers", type=int, default=4)
@@ -607,6 +641,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         max_paths=args.max_paths,
         drift=args.drift,
         per_group=args.per_group,
+        guard=args.guard_checks,
     )
     print((out_dir / "summary.md").read_text("utf-8"), end="")
     print(f"run saved to {out_dir}")

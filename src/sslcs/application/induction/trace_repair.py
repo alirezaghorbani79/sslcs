@@ -24,6 +24,8 @@ from dataclasses import dataclass
 from enum import StrEnum
 from typing import Final, Literal
 
+from pydantic import JsonValue
+
 from sslcs.application.induction.models import TraceRepair
 from sslcs.application.induction.prompts import (
     EXTRA_STEP_INSTRUCTION,
@@ -107,6 +109,58 @@ class DeviationGroup(Frozen):
             f"{where}, agents used `{self.missing}`, which the skill cannot produce there "
             f"({len(self.traces)} conversations)"
         )
+
+
+GUARD_WALKS: Final = 1000
+"""Walks enumerated per skill when the check guard compares an old and a revised skill."""
+
+
+def _paths(node: JsonValue) -> set[str]:
+    """Every variable path a condition (dumped to JSON) mentions."""
+    found: set[str] = set()
+    if isinstance(node, dict):
+        if "path" in node:
+            found.add(str(node["path"]))
+        for value in node.values():
+            found |= _paths(value)
+    elif isinstance(node, list):
+        for value in node:
+            found |= _paths(value)
+    return found
+
+
+def opened_skips(old: Skill, new: Skill) -> tuple[str, ...]:
+    """Paths the revision opens to a consequential tool (irreversible or confirmed) that skip an
+    action every old path ran before it, unless an invariant on the tool needs its output."""
+    risky = {
+        effect.tool
+        for effect in (*old.policy.side_effects, *new.policy.side_effects)
+        if effect.irreversible or effect.requires_confirmation
+    }
+    old_walks = SkillGraph(old, handoff=HANDOFF).walks(limit=GUARD_WALKS)
+    new_walks = SkillGraph(new, handoff=HANDOFF).walks(limit=GUARD_WALKS)
+    outputs: dict[str, set[str]] = defaultdict(set)
+    for skill in (old, new):
+        for scene in skill.structure.scenes:
+            for step in scene.steps:
+                if step.tool:
+                    outputs[str(step.tool)].update(str(o) for o in step.outputs)
+    found: set[str] = set()
+    for tool in sorted(risky):
+        before: list[set[str]] = [set(w[: w.index(tool)]) for w in old_walks if tool in w]
+        if not before:
+            continue
+        required: set[str] = before[0].intersection(*before[1:])
+        needed: set[str] = set()
+        for inv in new.policy.invariants:
+            if tool in inv.guards:
+                needed |= _paths(inv.must_hold.model_dump(mode="json"))
+        for walk in new_walks:
+            if tool in walk:
+                for action in required - set(walk[: walk.index(tool)]):
+                    if not needed & outputs[action]:
+                        found.add(f"{tool} without {action}")
+    return tuple(sorted(found))
 
 
 def graphs_of(skills: Sequence[Skill]) -> dict[str, SkillGraph]:

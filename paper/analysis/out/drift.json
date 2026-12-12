@@ -128,5 +128,57 @@
       "complete": 0.568,
       "exact": 0.4499
     }
+  ],
+  "clean log, check guard: repair + extra-step": [
+    {
+      "seed": 0,
+      "guarded skills": 33,
+      "guarded skills that now skip a check": 0,
+      "refused": 4,
+      "complete": 0.5939,
+      "exact": 0.4081
+    },
+    {
+      "seed": 1,
+      "guarded skills": 30,
+      "guarded skills that now skip a check": 0,
+      "refused": 4,
+      "complete": 0.5491,
+      "exact": 0.4126
+    },
+    {
+      "seed": 2,
+      "guarded skills": 33,
+      "guarded skills that now skip a check": 0,
+      "refused": 1,
+      "complete": 0.5715,
+      "exact": 0.4489
+    }
+  ],
+  "drifted log, check guard: repair + extra-step": [
+    {
+      "seed": 0,
+      "guarded skills": 33,
+      "guarded skills that now skip a check": 0,
+      "refused": 11,
+      "complete": 0.576,
+      "exact": 0.4001
+    },
+    {
+      "seed": 1,
+      "guarded skills": 30,
+      "guarded skills that now skip a check": 1,
+      "refused": 10,
+      "complete": 0.5446,
+      "exact": 0.4076
+    },
+    {
+      "seed": 2,
+      "guarded skills": 33,
+      "guarded skills that now skip a check": 2,
+      "refused": 15,
+      "complete": 0.5625,
+      "exact": 0.441
+    }
   ]
 }

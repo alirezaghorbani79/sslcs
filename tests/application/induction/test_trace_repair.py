@@ -19,6 +19,7 @@ from sslcs.application.induction.trace_repair import (
     exactly,
     extra_groups,
     graphs_of,
+    opened_skips,
     path_groups,
     repair_skill,
     reproduced,
@@ -26,7 +27,9 @@ from sslcs.application.induction.trace_repair import (
 )
 from sslcs.application.routing import Route, RouteResult
 from sslcs.application.teacher import Teacher
+from sslcs.domain.condition_syntax import parse_condition
 from sslcs.domain.ids import TicketId
+from sslcs.domain.layers import Invariant, SideEffect
 from sslcs.domain.skill import Skill
 from sslcs.domain.ticket import Ticket
 from sslcs.domain.tools import ToolCatalog
@@ -347,3 +350,42 @@ def test_a_mined_path_integrated_as_a_branch_is_accepted() -> None:
     ((request, _),) = backend.requests
     assert request.task == "path_repair"
     assert "integrate these paths into the skill" in request.prompt
+
+
+def _guarded(*tools: str, needs: str = "") -> Skill:
+    """A chain over ``tools`` whose last tool needs confirmation, optionally guarded by an
+    invariant on ``needs``."""
+    base = skill("refund_order", *tools)
+    effect = SideEffect.model_validate(
+        {
+            "tool": tools[-1],
+            "irreversible": False,
+            "description": "x",
+            "requires_confirmation": True,
+        }
+    )
+    invariants = (
+        (
+            Invariant.model_validate(
+                {
+                    "rule_id": "checked",
+                    "description": "checked first",
+                    "must_hold": parse_condition(f"exists(${needs})"),
+                    "guards": [tools[-1]],
+                    "queue": "supervisor",
+                }
+            ),
+        )
+        if needs
+        else ()
+    )
+    policy = base.policy.model_copy(update={"side_effects": (effect,), "invariants": invariants})
+    return base.model_copy(update={"policy": policy})
+
+
+def test_the_guard_flags_a_revision_that_skips_a_check_before_a_consequential_tool() -> None:
+    old = _guarded("lookup_check", "lookup_refund")
+    assert opened_skips(old, _guarded("lookup_refund")) == ("lookup_refund without lookup_check",)
+    assert opened_skips(old, old) == ()
+    # an invariant on the tool that needs the skipped check's output still enforces it
+    assert opened_skips(old, _guarded("lookup_refund", needs="record_0")) == ()

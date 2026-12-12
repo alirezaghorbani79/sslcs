@@ -5,7 +5,9 @@
 In the drifted log (``--drift 0.5``), the agents of a seeded half of the request types skip the
 identity and purchase checks before consequential actions, against the guidelines. The placed
 libraries (Sonnet, seeds 0-2) are repaired from the clean and from the drifted log, then given the
-extra-step pass, which is where a skipped step would be adopted. For each library: the skills that
+extra-step pass, which is where a skipped step would be adopted; both also with the check guard
+(--guard-checks), which rejects revisions that open an unguarded path to a consequential tool. For
+each library: the skills that
 required a check before a consequential action and now have a walk that skips it, the deviations
 the teacher refused under the policy gate, and complete / exact on the clean dev conversations.
 
@@ -28,6 +30,8 @@ LIBRARIES = {
     "clean log: repair + extra-step": "place-real-repair-xrepair",
     "drifted log: repair": "place-real-d50-repair",
     "drifted log: repair + extra-step": "place-real-d50-repair-xrepair",
+    "clean log, check guard: repair + extra-step": "place-real-g-repair-xrepair",
+    "drifted log, check guard: repair + extra-step": "place-real-d50g-repair-xrepair",
 }
 
 
