@@ -43,7 +43,7 @@ are cached makes no teacher call.
 ## Reproducing the paper
 
 The results archive `sslcs-results.tar.gz`, attached to the
-[v1.3 release](https://github.com/alirezaghorbani79/sslcs/releases/tag/v1.3), contains the saved runs
+[v1.4 release](https://github.com/alirezaghorbani79/sslcs/releases/tag/v1.4), contains the saved runs
 (`runs/`) and the teacher cache (`.cache/teacher/`). Unpack it in the repository root:
 
 ```bash
@@ -70,7 +70,7 @@ run; `config.json` in a run records its settings but not every flag (e.g. `--dis
 | Path ranking with complete logs (VII-H) | `paper/analysis/path_ranking.py` |
 | Repair parts, six seeds (VII-C, Table 8) | `scripts/run_more_seeds.sh`, `paper/analysis/repair_parts.py` |
 | Classical-repair baseline, gate check, sensitivity, practice drift (VII-C) | `scripts/run_sensitivity_drift.sh`, `paper/analysis/model_repair.py`, `paper/analysis/gate_eval.py`, `paper/analysis/sensitivity.py`, `paper/analysis/drift.py` |
-| Check guard (VII-C) | `scripts/run_guard.sh` (`--guard-checks`), `paper/analysis/drift.py` |
+| Check guard and its independent validation (VII-C) | `scripts/run_guard.sh`, `scripts/run_guard_validation.sh` (`--guard-checks`), `paper/analysis/drift.py` |
 | One-path reader, six seeds (VII-E) | `scripts/run_reader.sh`, `paper/analysis/reader_seeds.py` |
 | Test split (VII-I) | `python -m sslcs.procedures --runs ... --split test` |
 | Official split, workflow discovery (VII-J) | `scripts/run_official.sh`, `python -m sslcs.workflow --mode hybrid\|guidelines` |

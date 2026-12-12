@@ -1,184 +1,296 @@
 {
-  "before repair": [
-    {
-      "seed": 0,
-      "guarded skills": 33,
-      "guarded skills that now skip a check": 0,
-      "refused": 0,
-      "complete": 0.4614,
-      "exact": 0.3114
-    },
-    {
-      "seed": 1,
-      "guarded skills": 30,
-      "guarded skills that now skip a check": 0,
-      "refused": 0,
-      "complete": 0.4325,
-      "exact": 0.3219
-    },
-    {
-      "seed": 2,
-      "guarded skills": 33,
-      "guarded skills that now skip a check": 0,
-      "refused": 0,
-      "complete": 0.4504,
-      "exact": 0.3313
-    }
-  ],
-  "clean log: repair": [
-    {
-      "seed": 0,
-      "guarded skills": 33,
-      "guarded skills that now skip a check": 0,
-      "refused": 2,
-      "complete": 0.5944,
-      "exact": 0.3847
-    },
-    {
-      "seed": 1,
-      "guarded skills": 30,
-      "guarded skills that now skip a check": 1,
-      "refused": 0,
-      "complete": 0.5585,
-      "exact": 0.3936
-    },
-    {
-      "seed": 2,
-      "guarded skills": 33,
-      "guarded skills that now skip a check": 0,
-      "refused": 1,
-      "complete": 0.572,
-      "exact": 0.4275
-    }
-  ],
-  "clean log: repair + extra-step": [
-    {
-      "seed": 0,
-      "guarded skills": 33,
-      "guarded skills that now skip a check": 0,
-      "refused": 4,
-      "complete": 0.5939,
-      "exact": 0.44
-    },
-    {
-      "seed": 1,
-      "guarded skills": 30,
-      "guarded skills that now skip a check": 1,
-      "refused": 4,
-      "complete": 0.56,
-      "exact": 0.4335
-    },
-    {
-      "seed": 2,
-      "guarded skills": 33,
-      "guarded skills that now skip a check": 0,
-      "refused": 1,
-      "complete": 0.5725,
-      "exact": 0.4529
-    }
-  ],
-  "drifted log: repair": [
-    {
-      "seed": 0,
-      "guarded skills": 33,
-      "guarded skills that now skip a check": 0,
-      "refused": 3,
-      "complete": 0.5765,
-      "exact": 0.3762
-    },
-    {
-      "seed": 1,
-      "guarded skills": 30,
-      "guarded skills that now skip a check": 1,
-      "refused": 1,
-      "complete": 0.5556,
-      "exact": 0.3916
-    },
-    {
-      "seed": 2,
-      "guarded skills": 33,
-      "guarded skills that now skip a check": 0,
-      "refused": 0,
-      "complete": 0.5625,
-      "exact": 0.424
-    }
-  ],
-  "drifted log: repair + extra-step": [
-    {
-      "seed": 0,
-      "guarded skills": 33,
-      "guarded skills that now skip a check": 1,
-      "refused": 11,
-      "complete": 0.579,
-      "exact": 0.436
-    },
-    {
-      "seed": 1,
-      "guarded skills": 30,
-      "guarded skills that now skip a check": 2,
-      "refused": 9,
-      "complete": 0.5571,
-      "exact": 0.4225
-    },
-    {
-      "seed": 2,
-      "guarded skills": 33,
-      "guarded skills that now skip a check": 3,
-      "refused": 15,
-      "complete": 0.568,
-      "exact": 0.4499
-    }
-  ],
-  "clean log, check guard: repair + extra-step": [
-    {
-      "seed": 0,
-      "guarded skills": 33,
-      "guarded skills that now skip a check": 0,
-      "refused": 4,
-      "complete": 0.5939,
-      "exact": 0.4081
-    },
-    {
-      "seed": 1,
-      "guarded skills": 30,
-      "guarded skills that now skip a check": 0,
-      "refused": 4,
-      "complete": 0.5491,
-      "exact": 0.4126
-    },
-    {
-      "seed": 2,
-      "guarded skills": 33,
-      "guarded skills that now skip a check": 0,
-      "refused": 1,
-      "complete": 0.5715,
-      "exact": 0.4489
-    }
-  ],
-  "drifted log, check guard: repair + extra-step": [
-    {
-      "seed": 0,
-      "guarded skills": 33,
-      "guarded skills that now skip a check": 0,
-      "refused": 11,
-      "complete": 0.576,
-      "exact": 0.4001
-    },
-    {
-      "seed": 1,
-      "guarded skills": 30,
-      "guarded skills that now skip a check": 1,
-      "refused": 10,
-      "complete": 0.5446,
-      "exact": 0.4076
-    },
-    {
-      "seed": 2,
-      "guarded skills": 33,
-      "guarded skills that now skip a check": 2,
-      "refused": 15,
-      "complete": 0.5625,
-      "exact": 0.441
-    }
-  ]
+  "development (50 % drifted, seeds 0-2)": {
+    "before repair": [
+      {
+        "seed": 0,
+        "guarded skills": 33,
+        "skip a check": 0,
+        "unprotected at runtime": 0,
+        "refused": 0,
+        "complete": 0.4614,
+        "exact": 0.3114
+      },
+      {
+        "seed": 1,
+        "guarded skills": 30,
+        "skip a check": 0,
+        "unprotected at runtime": 0,
+        "refused": 0,
+        "complete": 0.4325,
+        "exact": 0.3219
+      },
+      {
+        "seed": 2,
+        "guarded skills": 33,
+        "skip a check": 0,
+        "unprotected at runtime": 0,
+        "refused": 0,
+        "complete": 0.4504,
+        "exact": 0.3313
+      }
+    ],
+    "clean log": [
+      {
+        "seed": 0,
+        "guarded skills": 33,
+        "skip a check": 0,
+        "unprotected at runtime": 0,
+        "refused": 4,
+        "complete": 0.5939,
+        "exact": 0.44
+      },
+      {
+        "seed": 1,
+        "guarded skills": 30,
+        "skip a check": 1,
+        "unprotected at runtime": 1,
+        "refused": 4,
+        "complete": 0.56,
+        "exact": 0.4335
+      },
+      {
+        "seed": 2,
+        "guarded skills": 33,
+        "skip a check": 0,
+        "unprotected at runtime": 0,
+        "refused": 1,
+        "complete": 0.5725,
+        "exact": 0.4529
+      }
+    ],
+    "clean log, check guard": [
+      {
+        "seed": 0,
+        "guarded skills": 33,
+        "skip a check": 0,
+        "unprotected at runtime": 0,
+        "refused": 4,
+        "complete": 0.5939,
+        "exact": 0.4081
+      },
+      {
+        "seed": 1,
+        "guarded skills": 30,
+        "skip a check": 0,
+        "unprotected at runtime": 0,
+        "refused": 4,
+        "complete": 0.5491,
+        "exact": 0.4126
+      },
+      {
+        "seed": 2,
+        "guarded skills": 33,
+        "skip a check": 0,
+        "unprotected at runtime": 0,
+        "refused": 1,
+        "complete": 0.5715,
+        "exact": 0.4489
+      }
+    ],
+    "drifted log": [
+      {
+        "seed": 0,
+        "guarded skills": 33,
+        "skip a check": 1,
+        "unprotected at runtime": 1,
+        "refused": 11,
+        "complete": 0.579,
+        "exact": 0.436
+      },
+      {
+        "seed": 1,
+        "guarded skills": 30,
+        "skip a check": 2,
+        "unprotected at runtime": 1,
+        "refused": 9,
+        "complete": 0.5571,
+        "exact": 0.4225
+      },
+      {
+        "seed": 2,
+        "guarded skills": 33,
+        "skip a check": 3,
+        "unprotected at runtime": 1,
+        "refused": 15,
+        "complete": 0.568,
+        "exact": 0.4499
+      }
+    ],
+    "drifted log, check guard": [
+      {
+        "seed": 0,
+        "guarded skills": 33,
+        "skip a check": 0,
+        "unprotected at runtime": 0,
+        "refused": 11,
+        "complete": 0.576,
+        "exact": 0.4001
+      },
+      {
+        "seed": 1,
+        "guarded skills": 30,
+        "skip a check": 1,
+        "unprotected at runtime": 0,
+        "refused": 10,
+        "complete": 0.5446,
+        "exact": 0.4076
+      },
+      {
+        "seed": 2,
+        "guarded skills": 33,
+        "skip a check": 2,
+        "unprotected at runtime": 0,
+        "refused": 15,
+        "complete": 0.5625,
+        "exact": 0.441
+      }
+    ]
+  },
+  "independent (30 % drifted, seeds 3-5)": {
+    "before repair": [
+      {
+        "seed": 3,
+        "guarded skills": 31,
+        "skip a check": 0,
+        "unprotected at runtime": 0,
+        "refused": 0,
+        "complete": 0.5102,
+        "exact": 0.3423
+      },
+      {
+        "seed": 4,
+        "guarded skills": 33,
+        "skip a check": 0,
+        "unprotected at runtime": 0,
+        "refused": 0,
+        "complete": 0.5182,
+        "exact": 0.3827
+      },
+      {
+        "seed": 5,
+        "guarded skills": 34,
+        "skip a check": 0,
+        "unprotected at runtime": 0,
+        "refused": 0,
+        "complete": 0.4439,
+        "exact": 0.2975
+      }
+    ],
+    "clean log": [
+      {
+        "seed": 3,
+        "guarded skills": 31,
+        "skip a check": 2,
+        "unprotected at runtime": 1,
+        "refused": 0,
+        "complete": 0.5864,
+        "exact": 0.4504
+      },
+      {
+        "seed": 4,
+        "guarded skills": 33,
+        "skip a check": 1,
+        "unprotected at runtime": 1,
+        "refused": 0,
+        "complete": 0.5715,
+        "exact": 0.4444
+      },
+      {
+        "seed": 5,
+        "guarded skills": 34,
+        "skip a check": 0,
+        "unprotected at runtime": 0,
+        "refused": 0,
+        "complete": 0.5466,
+        "exact": 0.4405
+      }
+    ],
+    "clean log, check guard": [
+      {
+        "seed": 3,
+        "guarded skills": 31,
+        "skip a check": 1,
+        "unprotected at runtime": 0,
+        "refused": 0,
+        "complete": 0.5855,
+        "exact": 0.4096
+      },
+      {
+        "seed": 4,
+        "guarded skills": 33,
+        "skip a check": 0,
+        "unprotected at runtime": 0,
+        "refused": 0,
+        "complete": 0.5715,
+        "exact": 0.4305
+      },
+      {
+        "seed": 5,
+        "guarded skills": 34,
+        "skip a check": 0,
+        "unprotected at runtime": 0,
+        "refused": 0,
+        "complete": 0.5421,
+        "exact": 0.4061
+      }
+    ],
+    "drifted log": [
+      {
+        "seed": 3,
+        "guarded skills": 31,
+        "skip a check": 2,
+        "unprotected at runtime": 1,
+        "refused": 4,
+        "complete": 0.5964,
+        "exact": 0.4584
+      },
+      {
+        "seed": 4,
+        "guarded skills": 33,
+        "skip a check": 1,
+        "unprotected at runtime": 1,
+        "refused": 8,
+        "complete": 0.575,
+        "exact": 0.4429
+      },
+      {
+        "seed": 5,
+        "guarded skills": 34,
+        "skip a check": 1,
+        "unprotected at runtime": 1,
+        "refused": 6,
+        "complete": 0.5466,
+        "exact": 0.428
+      }
+    ],
+    "drifted log, check guard": [
+      {
+        "seed": 3,
+        "guarded skills": 31,
+        "skip a check": 1,
+        "unprotected at runtime": 0,
+        "refused": 5,
+        "complete": 0.5864,
+        "exact": 0.433
+      },
+      {
+        "seed": 4,
+        "guarded skills": 33,
+        "skip a check": 1,
+        "unprotected at runtime": 0,
+        "refused": 6,
+        "complete": 0.5725,
+        "exact": 0.4355
+      },
+      {
+        "seed": 5,
+        "guarded skills": 34,
+        "skip a check": 2,
+        "unprotected at runtime": 0,
+        "refused": 3,
+        "complete": 0.5436,
+        "exact": 0.3981
+      }
+    ]
+  }
 }
