@@ -12,7 +12,9 @@ out="$(cd "$(dirname "${1:-sslcs-results.tar.gz}")" && pwd)/$(basename "${1:-ssl
 stage="$(mktemp -d)"
 trap 'rm -rf "$stage"' EXIT
 mkdir -p "$stage/runs" "$stage/.cache"
-rsync -a --exclude='logs/' --exclude='smoke/' --exclude='locks/' --exclude='/*.log' runs/ "$stage/runs/"
+# runs/wd (the Workflow Discovery attempt, with its fine-tuned adapters) is not part of the paper
+rsync -a --exclude='logs/' --exclude='smoke/' --exclude='locks/' --exclude='/*.log' --exclude='/wd/' \
+  runs/ "$stage/runs/"
 rsync -a .cache/teacher "$stage/.cache/"
 grep -rIl -- "$root/" "$stage" | while IFS= read -r f; do sed -i.bak "s#$root/##g" "$f" && rm "$f.bak"; done
 COPYFILE_DISABLE=1 tar -czf "$out" -C "$stage" runs .cache
