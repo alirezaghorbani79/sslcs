@@ -214,18 +214,23 @@ def test_walks_list_a_skills_action_paths_shortest_first() -> None:
     assert branching.walks(limit=1) == (("t1",),)
 
 
-def test_walk_conditions_name_what_decides_each_path() -> None:
+def test_walk_conditions_list_every_way_to_reach_a_path() -> None:
     graph = _refund()
     conditions = graph.walk_conditions()
     assert tuple(conditions) == graph.walks()
-    assert conditions[("get_order",)][-1] == "otherwise"  # declining is the fallback branch
-    assert '$order.status == "delivered"' in " ".join(conditions[("get_order", "refund_api")])
+    decline = conditions[("get_order",)]
+    assert len(decline) > 1  # declining is reached on several branches
+    eligible = '$order.status == "delivered" and $order.days_since_delivery <= 30'
+    assert any(
+        f"not ({eligible})" in alternative for alternative in decline
+    )  # a spelled-out fallback
+    assert all(eligible in alternative for alternative in conditions[("get_order", "refund_api")])
     chain = SkillGraph(_chain_skill("s", ["t1", "t2", "t3"]), handoff="hand-over")
-    assert chain.walk_conditions() == {("t1", "t2", "t3"): ()}  # no branch, nothing to decide
+    assert chain.walk_conditions() == {("t1", "t2", "t3"): ((),)}  # no branch, nothing to decide
     branching = SkillGraph(
         _chain_skill("b", ["t1", "t2"], skippable_second=True), handoff="hand-over"
     )
     assert branching.walk_conditions() == {
-        ("t1",): ("otherwise",),
-        ("t1", "t2"): ("exists($record_0)",),
+        ("t1",): (("not (exists($record_0))",),),
+        ("t1", "t2"): (("exists($record_0)",),),
     }

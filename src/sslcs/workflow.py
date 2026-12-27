@@ -55,8 +55,9 @@ path is the exact sequence of buttons an agent clicks when the procedure goes th
 one path whose buttons the agent clicked in this conversation, in order, with no button missing or \
 added. Answer with its id."""
 CONDITIONS_NOTE: Final = """A path may end with its conditions in brackets: the branch \
-conditions the procedure checks to go that way (exists($x): the value x is known; nl("..."): a \
-judgement about the conversation). Use them to tell apart paths of the same procedure."""
+conditions the procedure checks, in order, to go that way; "or" separates alternative ways to \
+reach the same path (exists($x): the value x is known; nl("..."): a judgement about the \
+conversation). Use them to tell apart paths of the same procedure."""
 GUIDELINES_SYSTEM: Final = """You read a finished customer-service conversation between a \
 customer and an agent of an online clothing store. The agent clicked buttons in the company's \
 system during the conversation (looking up accounts, verifying identity, issuing refunds, and so \
@@ -125,9 +126,9 @@ def path_table(skills: Sequence[Skill]) -> dict[str, tuple[str, ...]]:
     return table
 
 
-def condition_table(skills: Sequence[Skill]) -> dict[str, tuple[str, ...]]:
-    """Path id (as in ``path_table``) -> the branch conditions that path takes."""
-    table: dict[str, tuple[str, ...]] = {}
+def condition_table(skills: Sequence[Skill]) -> dict[str, tuple[tuple[str, ...], ...]]:
+    """Path id (as in ``path_table``) -> the alternative sets of branch conditions of that path."""
+    table: dict[str, tuple[tuple[str, ...], ...]] = {}
     ordered = sorted(skills, key=lambda s: str(s.skill_id))
     for i, skill in enumerate(ordered, 1):
         conditions = SkillGraph(skill, handoff=HANDOFF).walk_conditions()
@@ -136,11 +137,22 @@ def condition_table(skills: Sequence[Skill]) -> dict[str, tuple[str, ...]]:
     return table
 
 
+def _conditions_text(alternatives: Sequence[tuple[str, ...]]) -> str:
+    """``  [if a; b]``, or ``  [if (a; b) or (c)]`` for several alternatives; empty if some walk
+    to the path needs no condition."""
+    sets = [s for s in alternatives if s]
+    if not sets or len(sets) < len(alternatives):  # some walk needs no condition at all
+        return ""
+    if len(sets) == 1:
+        return f"  [if {'; '.join(sets[0])}]"
+    return "  [if " + " or ".join(f"({'; '.join(s)})" for s in sets) + "]"
+
+
 def procedures_text(
     skills: Sequence[Skill],
     table: dict[str, tuple[str, ...]],
     counts: Mapping[tuple[str, ...], int] | None = None,
-    conditions: Mapping[str, tuple[str, ...]] | None = None,
+    conditions: Mapping[str, tuple[tuple[str, ...], ...]] | None = None,
 ) -> str:
     """The skills with their numbered paths; with ``counts``, how many recorded conversations
     followed each path exactly; with ``conditions``, the branch conditions of each path."""
@@ -153,8 +165,8 @@ def procedures_text(
                 text = " -> ".join(walk) if walk else "(no button)"
                 if counts is not None:
                     text += f"  (agents: {counts.get(walk, 0)})"
-                if conditions is not None and conditions.get(pid):
-                    text += f"  [if {'; '.join(conditions[pid])}]"
+                if conditions is not None:
+                    text += _conditions_text(conditions.get(pid, ()))
                 lines.append(f"  {pid}: {text}")
         blocks.append("\n".join(lines))
     return "\n\n".join(blocks)

@@ -72,8 +72,9 @@ class SkillGraph:
                 for transition in step.next:
                     if not isinstance(transition.when, Always):
                         whens.append(render_condition(transition.when))
-                    else:  # a fallback among conditional branches reads "otherwise"
-                        whens.append("otherwise" if len(step.next) > 1 else "")
+                    else:  # a fallback holds when no earlier branch's condition does
+                        earlier = [w for w in whens if w]
+                        whens.append(f"not ({' or '.join(earlier)})" if earlier else "")
                     target = str(transition.to)
                     if target == StepTerminal.YIELD_SUCCESS:
                         targets.append(enter(str(scene.on_success)))
@@ -164,14 +165,15 @@ class SkillGraph:
 
     def walk_conditions(
         self, *, visits: int = 2, limit: int = 60
-    ) -> dict[tuple[str, ...], tuple[str, ...]]:
-        """Each of ``walks`` with the conditions of the transitions its first-found walk takes, in
-        order (unconditional transitions left out): what decides that a skill goes that way."""
+    ) -> dict[tuple[str, ...], tuple[tuple[str, ...], ...]]:
+        """Each of ``walks`` with every distinct set of conditions under which some walk produces
+        it: the conditions of the transitions taken, in order (unconditional ones left out). A path
+        is taken if any one of its sets holds."""
         found = self._explore(visits, limit)
-        return {w: found[w] for w in self.walks(visits=visits, limit=limit)}
+        return {w: tuple(found[w]) for w in self.walks(visits=visits, limit=limit)}
 
-    def _explore(self, visits: int, limit: int) -> dict[tuple[str, ...], tuple[str, ...]]:
-        found: dict[tuple[str, ...], tuple[str, ...]] = {}
+    def _explore(self, visits: int, limit: int) -> dict[tuple[str, ...], list[tuple[str, ...]]]:
+        found: dict[tuple[str, ...], list[tuple[str, ...]]] = {}
         count: dict[Node, int] = defaultdict(int)
         produced: list[str] = []
         conditions: list[str] = []
@@ -182,7 +184,9 @@ class SkillGraph:
                 return
             if node == _END:
                 budget[0] -= 1
-                found.setdefault(tuple(produced), tuple(conditions))
+                alternatives = found.setdefault(tuple(produced), [])
+                if tuple(conditions) not in alternatives:
+                    alternatives.append(tuple(conditions))
                 return
             if count[node] >= visits:
                 return

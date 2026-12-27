@@ -114,8 +114,12 @@ def test_procedures_text_shows_each_paths_conditions() -> None:
     skills = [example_skill("request_refund")]
     table = workflow.path_table(skills)
     text = workflow.procedures_text(skills, table, conditions=workflow.condition_table(skills))
-    assert "[if exists($order_id)" in text
+    assert "[if (exists($order_id)" in text  # several alternatives, joined with "or"
+    assert ") or (" in text
     assert "[if" not in workflow.procedures_text(skills, table)
+    assert workflow.procedures_text(
+        skills, table, conditions={pid: ((), ("x",)) for pid in table}
+    ) == workflow.procedures_text(skills, table)  # a path some walk reaches unconditionally
 
 
 @pytest.mark.usefixtures("world")
