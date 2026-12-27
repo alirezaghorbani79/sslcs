@@ -14,6 +14,7 @@ from sslcs.ports.llm import JsonSchema, JsonValue, TeacherCallError, TeacherRequ
 from tests import test_induce_abcd, test_trace_repair
 from tests.application.induction.world import VOCABULARY
 from tests.fakes import FunctionTeacherBackend, KeywordEmbedder
+from tests.helpers import example_skill
 
 backend = test_induce_abcd.backend
 practice = test_trace_repair.practice
@@ -96,6 +97,25 @@ def test_choosing_a_path_scores_exact_match_and_its_ceiling(
     assert workflow.main(RUN) == 0  # done already: the summary again, no new request
     assert "action-only exact match" in capsys.readouterr().out
     assert len(reading.requests) == result.tickets
+
+
+@pytest.mark.usefixtures("world")
+def test_a_reader_shown_the_conditions_writes_its_own_folder(
+    tmp_path: Path, reading: FunctionTeacherBackend
+) -> None:
+    assert workflow.main([*RUN, "--conditions", "--limit", "5"]) == 0
+    assert (
+        tmp_path / "runs_dir" / "workflow" / "abcd-t-n9-s0-skills-cond-5" / "result.json"
+    ).exists()
+    assert "conditions in brackets" in reading.requests[0].system
+
+
+def test_procedures_text_shows_each_paths_conditions() -> None:
+    skills = [example_skill("request_refund")]
+    table = workflow.path_table(skills)
+    text = workflow.procedures_text(skills, table, conditions=workflow.condition_table(skills))
+    assert "[if exists($order_id)" in text
+    assert "[if" not in workflow.procedures_text(skills, table)
 
 
 @pytest.mark.usefixtures("world")

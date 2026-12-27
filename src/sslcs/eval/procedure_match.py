@@ -24,6 +24,8 @@ from typing import Annotated, Protocol
 from pydantic import Field
 
 from sslcs.domain.base import Frozen
+from sslcs.domain.condition_syntax import render_condition
+from sslcs.domain.conditions import Always
 from sslcs.domain.layers import TOOL_ACTS, ActType, SceneTerminal, Step, StepTerminal
 from sslcs.domain.skill import Skill
 
@@ -46,6 +48,7 @@ class SkillGraph:
         }
         self._tool: dict[Node, str | None] = {}
         self._next: dict[Node, list[Node]] = {}
+        self._when: dict[Node, list[str]] = {}  # each target's condition ("" when unconditional)
         self._handoff = handoff
 
         def enter(target: str) -> Node:
@@ -62,9 +65,15 @@ class SkillGraph:
                 self._tool[node] = self._produces(step)
                 if step.act is ActType.ESCALATE or not step.next:
                     self._next[node] = [_END]
+                    self._when[node] = [""]
                     continue
                 targets: list[Node] = []
+                whens: list[str] = []
                 for transition in step.next:
+                    if not isinstance(transition.when, Always):
+                        whens.append(render_condition(transition.when))
+                    else:  # a fallback among conditional branches reads "otherwise"
+                        whens.append("otherwise" if len(step.next) > 1 else "")
                     target = str(transition.to)
                     if target == StepTerminal.YIELD_SUCCESS:
                         targets.append(enter(str(scene.on_success)))
@@ -75,6 +84,7 @@ class SkillGraph:
                     else:  # a step that ends the skill directly (END_SUCCESS / END_FAIL)
                         targets.append(_END)
                 self._next[node] = targets
+                self._when[node] = whens
         self._start = enter(str(skill.structure.entry_scene))
 
     def _produces(self, step: Step) -> str | None:
@@ -149,9 +159,22 @@ class SkillGraph:
     def walks(self, *, visits: int = 2, limit: int = 60) -> tuple[tuple[str, ...], ...]:
         """The distinct tool sequences of the walks that enter no step more than ``visits`` times,
         shortest first, at most ``limit`` of them (a skill as a list of action paths)."""
-        found: set[tuple[str, ...]] = set()
+        found = self._explore(visits, limit)
+        return tuple(sorted(found, key=lambda w: (len(w), w))[:limit])
+
+    def walk_conditions(
+        self, *, visits: int = 2, limit: int = 60
+    ) -> dict[tuple[str, ...], tuple[str, ...]]:
+        """Each of ``walks`` with the conditions of the transitions its first-found walk takes, in
+        order (unconditional transitions left out): what decides that a skill goes that way."""
+        found = self._explore(visits, limit)
+        return {w: found[w] for w in self.walks(visits=visits, limit=limit)}
+
+    def _explore(self, visits: int, limit: int) -> dict[tuple[str, ...], tuple[str, ...]]:
+        found: dict[tuple[str, ...], tuple[str, ...]] = {}
         count: dict[Node, int] = defaultdict(int)
         produced: list[str] = []
+        conditions: list[str] = []
         budget = [limit * 50]  # walks explored, so that a skill with many loops still ends
 
         def go(node: Node) -> None:
@@ -159,7 +182,7 @@ class SkillGraph:
                 return
             if node == _END:
                 budget[0] -= 1
-                found.add(tuple(produced))
+                found.setdefault(tuple(produced), tuple(conditions))
                 return
             if count[node] >= visits:
                 return
@@ -167,14 +190,22 @@ class SkillGraph:
             tool = self._tool[node]
             if tool is not None:
                 produced.append(tool)
+            whens: dict[Node, str] = {}
+            for target, when in zip(self._next[node], self._when[node], strict=True):
+                whens.setdefault(target, when)  # the first transition to a target decides
             for target in dict.fromkeys(self._next[node]):
+                when = whens.get(target, "")
+                if when:
+                    conditions.append(when)
                 go(target)
+                if when:
+                    conditions.pop()
             if tool is not None:
                 produced.pop()
             count[node] -= 1
 
         go(self._start)
-        return tuple(sorted(found, key=lambda w: (len(w), w))[:limit])
+        return found
 
     def ends(self, gold: Sequence[str], start: int = 0) -> frozenset[int]:
         """Every position ``q`` such that some walk produces exactly ``gold[start:q]``: each tool

@@ -54,6 +54,9 @@ were removed from the transcript. Below are the company's procedures, each with 
 path is the exact sequence of buttons an agent clicks when the procedure goes that way. Choose the \
 one path whose buttons the agent clicked in this conversation, in order, with no button missing or \
 added. Answer with its id."""
+CONDITIONS_NOTE: Final = """A path may end with its conditions in brackets: the branch \
+conditions the procedure checks to go that way (exists($x): the value x is known; nl("..."): a \
+judgement about the conversation). Use them to tell apart paths of the same procedure."""
 GUIDELINES_SYSTEM: Final = """You read a finished customer-service conversation between a \
 customer and an agent of an online clothing store. The agent clicked buttons in the company's \
 system during the conversation (looking up accounts, verifying identity, issuing refunds, and so \
@@ -122,13 +125,25 @@ def path_table(skills: Sequence[Skill]) -> dict[str, tuple[str, ...]]:
     return table
 
 
+def condition_table(skills: Sequence[Skill]) -> dict[str, tuple[str, ...]]:
+    """Path id (as in ``path_table``) -> the branch conditions that path takes."""
+    table: dict[str, tuple[str, ...]] = {}
+    ordered = sorted(skills, key=lambda s: str(s.skill_id))
+    for i, skill in enumerate(ordered, 1):
+        conditions = SkillGraph(skill, handoff=HANDOFF).walk_conditions()
+        for j, walk in enumerate(conditions, 1):
+            table[f"P{i}.{j}"] = conditions[walk]
+    return table
+
+
 def procedures_text(
     skills: Sequence[Skill],
     table: dict[str, tuple[str, ...]],
     counts: Mapping[tuple[str, ...], int] | None = None,
+    conditions: Mapping[str, tuple[str, ...]] | None = None,
 ) -> str:
     """The skills with their numbered paths; with ``counts``, how many recorded conversations
-    followed each path exactly."""
+    followed each path exactly; with ``conditions``, the branch conditions of each path."""
     ordered = sorted(skills, key=lambda s: str(s.skill_id))
     blocks: list[str] = []
     for i, skill in enumerate(ordered, 1):
@@ -138,6 +153,8 @@ def procedures_text(
                 text = " -> ".join(walk) if walk else "(no button)"
                 if counts is not None:
                     text += f"  (agents: {counts.get(walk, 0)})"
+                if conditions is not None and conditions.get(pid):
+                    text += f"  [if {'; '.join(conditions[pid])}]"
                 lines.append(f"  {pid}: {text}")
         blocks.append("\n".join(lines))
     return "\n\n".join(blocks)
@@ -225,6 +242,7 @@ def evaluate(
     reader: str,
     limit: int | None = None,
     workers: int = 4,
+    conditions: bool = False,
 ) -> WorkflowResult:
     if not is_run(run_dir):
         raise ValueError(f"{run_dir} is not an induction run")
@@ -236,7 +254,10 @@ def evaluate(
         raise ValueError(f"{config.dataset} records no agent actions")
     skills = list(load_library(run_dir).active())
     table = path_table(skills)
-    if mode == "skills":
+    if mode == "skills" and conditions:
+        listed = procedures_text(skills, table, conditions=condition_table(skills))
+        system = f"{SKILLS_SYSTEM} {CONDITIONS_NOTE}\n\n{listed}"
+    elif mode == "skills":
         system = f"{SKILLS_SYSTEM}\n\n{procedures_text(skills, table)}"
     else:
         catalog = registry.tool_catalog(config.dataset, settings)
@@ -312,13 +333,17 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--limit", type=int, help="only the first N conversations")
     parser.add_argument("--workers", type=int, default=4)
     parser.add_argument("--force", action="store_true")
+    parser.add_argument(
+        "--conditions", action="store_true", help="show each path's branch conditions (skills mode)"
+    )
     args = parser.parse_args(argv)
     settings = Settings()
     suffix = "" if args.split == "dev" else f"@{args.split}"
     limited = "" if args.limit is None else f"-{args.limit}"
     reader = args.reader.removeprefix(LOCAL_TEACHER_PREFIX)
     local = "" if reader == args.reader else "-" + reader.replace(":", "-").replace("/", "-")
-    out = settings.runs_dir / "workflow" / f"{args.run}-{args.mode}{limited}{local}{suffix}"
+    cond = "-cond" if args.conditions else ""
+    out = settings.runs_dir / "workflow" / f"{args.run}-{args.mode}{cond}{limited}{local}{suffix}"
     if (out / "result.json").exists() and not args.force:
         print((out / "summary.md").read_text("utf-8"), end="")
         return 0
@@ -330,6 +355,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         reader=args.reader,
         limit=args.limit,
         workers=args.workers,
+        conditions=args.conditions,
     )
     out.mkdir(parents=True, exist_ok=True)
     (out / "result.json").write_text(result.model_dump_json(indent=2), "utf-8")
