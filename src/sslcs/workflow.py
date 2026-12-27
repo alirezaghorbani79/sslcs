@@ -43,7 +43,7 @@ from sslcs.ports.llm import TeacherCallError, TeacherRequest
 from sslcs.procedures import HANDOFF
 from sslcs.reroute import is_run, load_library
 from sslcs.routing_setups import V2_EMBED
-from sslcs.wiring import build_route_embedder, build_teacher
+from sslcs.wiring import LOCAL_TEACHER_PREFIX, build_route_embedder, build_teacher
 
 type Mode = Literal["skills", "guidelines", "hybrid", "examples", "counts"]
 ACTION_PREFIX: Final = "[action]:"
@@ -316,7 +316,9 @@ def main(argv: Sequence[str] | None = None) -> int:
     settings = Settings()
     suffix = "" if args.split == "dev" else f"@{args.split}"
     limited = "" if args.limit is None else f"-{args.limit}"
-    out = settings.runs_dir / "workflow" / f"{args.run}-{args.mode}{limited}{suffix}"
+    reader = args.reader.removeprefix(LOCAL_TEACHER_PREFIX)
+    local = "" if reader == args.reader else "-" + reader.replace(":", "-").replace("/", "-")
+    out = settings.runs_dir / "workflow" / f"{args.run}-{args.mode}{limited}{local}{suffix}"
     if (out / "result.json").exists() and not args.force:
         print((out / "summary.md").read_text("utf-8"), end="")
         return 0

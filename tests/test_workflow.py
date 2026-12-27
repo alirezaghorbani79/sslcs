@@ -99,6 +99,21 @@ def test_choosing_a_path_scores_exact_match_and_its_ceiling(
 
 
 @pytest.mark.usefixtures("world")
+def test_a_local_reader_writes_its_own_folder(
+    tmp_path: Path, reading: FunctionTeacherBackend, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    def teacher(settings: Settings) -> Teacher:
+        assert settings.teacher_model == "local:qwen3:8b"
+        return Teacher(reading)
+
+    monkeypatch.setattr(workflow, "build_teacher", teacher)
+    assert workflow.main(["--run", "abcd-t-n9-s0", "--reader", "local:qwen3:8b"]) == 0
+    runs = tmp_path / "runs_dir" / "workflow"
+    assert (runs / "abcd-t-n9-s0-skills-qwen3-8b" / "result.json").exists()
+    assert not (runs / "abcd-t-n9-s0-skills").exists()  # the Claude reader's folder is untouched
+
+
+@pytest.mark.usefixtures("world")
 @pytest.mark.parametrize("mode", ["guidelines", "hybrid", "examples", "counts"])
 def test_listing_the_actions_with_guidelines_skills_or_examples(
     tmp_path: Path, reading: FunctionTeacherBackend, mode: str

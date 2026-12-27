@@ -70,6 +70,8 @@ def test_wiring(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     assert executor.model_name == "qwen3:8b"
     assert build_executor(settings, "other").model_name == "other"
     assert executor_options(settings).reasoning_effort == "none"
+    local = build_teacher(IsolatedSettings(cache_dir=tmp_path, teacher_model="local:qwen3:8b"))
+    assert local.model_name == "qwen3:8b"  # served by the executor's server, not Claude Code
 
     def fake_load(model_name: str, device: str | None) -> FakeEncoder:
         return FakeEncoder()
