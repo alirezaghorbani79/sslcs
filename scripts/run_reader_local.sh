@@ -2,8 +2,9 @@
 # Reader check of repair with a reader outside the Claude family: gpt-oss-20b (open weights, served by
 # a local Ollama) reads each whole dev conversation and commits to one path of the library
 # (sslcs.workflow --mode skills), before and after repair, on the first 500 dev conversations of
-# seeds 0-5. With CONDITIONS=1 each path is shown with its branch conditions (a longer prompt, so a
-# 32k context). Resumable: finished runs are skipped and reader answers are cached.
+# seeds 0-5. With CONDITIONS=1 each path is shown with every set of its branch conditions; those
+# prompts (66,000-358,000 characters per library) exceed the 32k context for most libraries, so this
+# mode was not used in the paper. Resumable: finished runs are skipped and reader answers are cached.
 #
 #   caffeinate -i scripts/run_reader_local.sh                 # WORKERS=3 by default
 #   CONDITIONS=1 caffeinate -i scripts/run_reader_local.sh
