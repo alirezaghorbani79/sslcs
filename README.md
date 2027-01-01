@@ -41,12 +41,12 @@ are cached makes no teacher call.
 
 ## Reproducing the paper
 
-The results archive `sslcs-results.tar.gz`, attached to the
+The results archive `sslcs-results-v1.7.tar.gz`, attached to the
 [v1.7 release](https://github.com/alirezaghorbani79/sslcs/releases/tag/v1.7), contains the saved runs
 (`runs/`) and the teacher cache (`.cache/teacher/`). Unpack it in the repository root:
 
 ```bash
-tar -xzf sslcs-results.tar.gz
+tar -xzf sslcs-results-v1.7.tar.gz
 ```
 
 The run scripts below skip runs that already exist, so with the archive in place they only score the
