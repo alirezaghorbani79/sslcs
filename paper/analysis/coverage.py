@@ -19,7 +19,6 @@ Writes paper/analysis/out/coverage.json.
 """
 
 import json
-import random
 import statistics
 from collections import defaultdict
 from pathlib import Path
@@ -74,7 +73,6 @@ def main() -> None:  # noqa: PLR0915
     corpus = registry.load("abcd", settings)
     by_id = {i.ticket.ticket_id: i for i in corpus.items}
     emb = CachingEmbedder(build_route_embedder(V2_EMBED))
-    intents = sorted({i.intent for i in corpus.items})
     splits = {
         "dev": [i for i in corpus.splits.dev if i.actions],
         "test": [i for i in corpus.splits.test if i.actions],
@@ -100,14 +98,8 @@ def main() -> None:  # noqa: PLR0915
             }.values()
             if i.actions
         ]
-        # at c = 0.5 the unlogged types must be exactly held_out_intents(0.5, seed), the draw the
-        # --unlogged 0.5 repairs used
-        withheld = registry.held_out_intents("abcd", settings, 0.5, seed)
-        first = [i for i in intents if i not in withheld]
-        second = [i for i in intents if i in withheld]
-        random.Random(9973 + seed).shuffle(first)
-        random.Random(9973 + seed).shuffle(second)
-        order = first + second
+        # the draw the --unlogged repairs used
+        order, half = registry.logging_order("abcd", settings, seed)
         k = len(load_library(RUNS / f"abcd-guided-n200-s{seed}").active())
         skills = {s: library_scores(f"abcd-guided-n200-s{seed}", s) for s in splits}
         repaired = {
@@ -126,7 +118,7 @@ def main() -> None:  # noqa: PLR0915
             },
         }
         for c in COVERAGE:
-            count = len(first) if c == 0.5 else round(c * len(order))
+            count = half if c == 0.5 else round(c * len(order))
             logged = set(order[:count])
             pool = [i for i in full if i.intent in logged]
             mined = {s: {} for s in splits}

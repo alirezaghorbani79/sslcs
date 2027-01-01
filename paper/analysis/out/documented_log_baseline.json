@@ -1,0 +1,5170 @@
+{
+  "no log": {
+    "dev": {
+      "means": {
+        "documented, text title": [
+          0.3358246138515197,
+          0.1634280019930244
+        ],
+        "documented, text instructions": [
+          0.38863976083707025,
+          0.17040358744394618
+        ],
+        "documented, text guideline": [
+          0.4210264075734928,
+          0.17389138016940708
+        ]
+      },
+      "contrasts": {
+        "placement, repaired - documented, text title, complete": {
+          "n": 6,
+          "mean": 0.2353429662846703,
+          "t_interval": [
+            0.21648514820204234,
+            0.25420078436729826
+          ],
+          "p": 5.528242252863933e-07,
+          "per_seed": [
+            0.25859491778774285,
+            0.22272047832585945,
+            0.23617339312406577,
+            0.25062282012954656,
+            0.234678624813154,
+            0.20926756352765324
+          ]
+        },
+        "placement, repaired - documented, text title, exact": {
+          "n": 6,
+          "mean": 0.2373359906992194,
+          "t_interval": [
+            0.2221464251337901,
+            0.25252555626464873
+          ],
+          "p": 1.803746136393089e-07,
+          "per_seed": [
+            0.2212257100149477,
+            0.23019431988041852,
+            0.2640757349277528,
+            0.2361733931240658,
+            0.2391629297458894,
+            0.2331838565022422
+          ]
+        },
+        "placement, repaired - documented, text instructions, complete": {
+          "n": 6,
+          "mean": 0.18252781929911974,
+          "t_interval": [
+            0.16367000121649178,
+            0.2013856373817477
+          ],
+          "p": 1.9564619950504113e-06,
+          "per_seed": [
+            0.20577977080219229,
+            0.16990533134030888,
+            0.1833582461385152,
+            0.197807673143996,
+            0.18186347782760343,
+            0.15645241654210268
+          ]
+        },
+        "placement, repaired - documented, text instructions, exact": {
+          "n": 6,
+          "mean": 0.23036040524829762,
+          "t_interval": [
+            0.2151708396828683,
+            0.24554997081372695
+          ],
+          "p": 2.093039725655456e-07,
+          "per_seed": [
+            0.21425012456402592,
+            0.22321873442949675,
+            0.2571001494768311,
+            0.22919780767314402,
+            0.23218734429496762,
+            0.2262082710513204
+          ]
+        },
+        "placement, repaired - documented, text guideline, complete": {
+          "n": 6,
+          "mean": 0.15014117256269718,
+          "t_interval": [
+            0.13128335448006923,
+            0.16899899064532514
+          ],
+          "p": 5.152995464997516e-06,
+          "per_seed": [
+            0.17339312406576973,
+            0.13751868460388633,
+            0.15097159940209265,
+            0.16542102640757345,
+            0.14947683109118087,
+            0.12406576980568013
+          ]
+        },
+        "placement, repaired - documented, text guideline, exact": {
+          "n": 6,
+          "mean": 0.22687261252283672,
+          "t_interval": [
+            0.2116830469574074,
+            0.24206217808826605
+          ],
+          "p": 2.2584564768744406e-07,
+          "per_seed": [
+            0.21076233183856502,
+            0.21973094170403584,
+            0.25361235675137017,
+            0.2257100149476831,
+            0.22869955156950672,
+            0.2227204783258595
+          ]
+        }
+      }
+    },
+    "test": {
+      "means": {
+        "documented, text title": [
+          0.32934728450423517,
+          0.1783756851021425
+        ],
+        "documented, text instructions": [
+          0.39561534628799205,
+          0.18734429496761335
+        ],
+        "documented, text guideline": [
+          0.41853512705530643,
+          0.19282511210762332
+        ]
+      },
+      "contrasts": {
+        "placement, repaired - documented, text title, complete": {
+          "n": 6,
+          "mean": 0.23766816143497757,
+          "t_interval": [
+            0.21908687734537158,
+            0.25624944552458356
+          ],
+          "p": 4.890752275054285e-07,
+          "per_seed": [
+            0.25161933233682116,
+            0.21773791728948683,
+            0.24713502740408572,
+            0.2486297957149975,
+            0.2486297957149975,
+            0.2122571001494768
+          ]
+        },
+        "placement, repaired - documented, text title, exact": {
+          "n": 6,
+          "mean": 0.21948181365221725,
+          "t_interval": [
+            0.1947392223409773,
+            0.2442244049634572
+          ],
+          "p": 3.0162839703525054e-06,
+          "per_seed": [
+            0.19033383158943698,
+            0.20129546586945693,
+            0.2580966616841056,
+            0.21524663677130043,
+            0.2277030393622322,
+            0.2242152466367713
+          ]
+        },
+        "placement, repaired - documented, text instructions, complete": {
+          "n": 6,
+          "mean": 0.1714000996512207,
+          "t_interval": [
+            0.1528188155616147,
+            0.18998138374082668
+          ],
+          "p": 2.4844456611111267e-06,
+          "per_seed": [
+            0.18535127055306427,
+            0.15146985550572994,
+            0.18086696562032883,
+            0.1823617339312406,
+            0.1823617339312406,
+            0.14598903836571991
+          ]
+        },
+        "placement, repaired - documented, text instructions, exact": {
+          "n": 6,
+          "mean": 0.2105132037867464,
+          "t_interval": [
+            0.1857706124755064,
+            0.2352557950979864
+          ],
+          "p": 3.7093426081877683e-06,
+          "per_seed": [
+            0.18136522172396613,
+            0.19232685600398608,
+            0.2491280518186348,
+            0.20627802690582958,
+            0.21873442949676136,
+            0.21524663677130046
+          ]
+        },
+        "placement, repaired - documented, text guideline, complete": {
+          "n": 6,
+          "mean": 0.1484803188839063,
+          "t_interval": [
+            0.12989903479430032,
+            0.1670616029735123
+          ],
+          "p": 5.060758192240878e-06,
+          "per_seed": [
+            0.1624314897857499,
+            0.12855007473841557,
+            0.15794718485301446,
+            0.15944195316392623,
+            0.15944195316392623,
+            0.12306925759840553
+          ]
+        },
+        "placement, repaired - documented, text guideline, exact": {
+          "n": 6,
+          "mean": 0.20503238664673643,
+          "t_interval": [
+            0.18028979533549644,
+            0.2297749779579764
+          ],
+          "p": 4.2272672786822895e-06,
+          "per_seed": [
+            0.17588440458395616,
+            0.1868460388639761,
+            0.2436472346786248,
+            0.2007972097658196,
+            0.2132536123567514,
+            0.20976581963129048
+          ]
+        }
+      }
+    }
+  },
+  "full log": {
+    "shape": {
+      "conversations given to a type, text title, routing fix none": 0,
+      "dev, precision, documented, text title, routing fix none": 0.9776422764227642,
+      "dev, precision, documented + frequent paths, text title, routing fix none": 0.9830485776535531,
+      "dev, precision, documented + frequent paths, text title, routing fix none, at least 2 conversations": 0.9788114647756817,
+      "dev, precision, documented + frequent paths, text title, routing fix none, at least 5 conversations": 0.9831384488412231,
+      "dev, precision, documented + frequent paths, text title, routing fix none, at least 20% of the type": 0.9788759519736874,
+      "test, precision, documented, text title, routing fix none": 0.9959440275806124,
+      "test, precision, documented + frequent paths, text title, routing fix none": 0.9951959267454715,
+      "test, precision, documented + frequent paths, text title, routing fix none, at least 2 conversations": 0.9890643667857053,
+      "test, precision, documented + frequent paths, text title, routing fix none, at least 5 conversations": 0.9970118955027932,
+      "test, precision, documented + frequent paths, text title, routing fix none, at least 20% of the type": 0.9963510087601687,
+      "paths per unit, documented, text title, routing fix none": 1,
+      "paths per unit, documented + frequent paths, text title, routing fix none": 1.7484848484848485,
+      "paths per unit, documented + frequent paths, text title, routing fix none, at least 2 conversations": 2.415151515151515,
+      "paths per unit, documented + frequent paths, text title, routing fix none, at least 5 conversations": 1.3242424242424242,
+      "paths per unit, documented + frequent paths, text title, routing fix none, at least 20% of the type": 1.2424242424242424,
+      "conversations given to a type, text title, routing fix moved": 408.1666666666667,
+      "dev, precision, documented, text title, routing fix moved": 0.9888535308772898,
+      "dev, precision, documented + frequent paths, text title, routing fix moved": 0.9866389635091825,
+      "dev, precision, documented + frequent paths, text title, routing fix moved, at least 2 conversations": 0.9779701929819409,
+      "dev, precision, documented + frequent paths, text title, routing fix moved, at least 5 conversations": 0.9912698862429004,
+      "dev, precision, documented + frequent paths, text title, routing fix moved, at least 20% of the type": 0.9890358502360993,
+      "test, precision, documented, text title, routing fix moved": 0.9938785950792925,
+      "test, precision, documented + frequent paths, text title, routing fix moved": 0.9940838817353577,
+      "test, precision, documented + frequent paths, text title, routing fix moved, at least 2 conversations": 0.9849155809131217,
+      "test, precision, documented + frequent paths, text title, routing fix moved, at least 5 conversations": 0.9952158646440176,
+      "test, precision, documented + frequent paths, text title, routing fix moved, at least 20% of the type": 0.9936829705902301,
+      "paths per unit, documented, text title, routing fix moved": 1,
+      "paths per unit, documented + frequent paths, text title, routing fix moved": 1.990909090909091,
+      "paths per unit, documented + frequent paths, text title, routing fix moved, at least 2 conversations": 2.6151515151515152,
+      "paths per unit, documented + frequent paths, text title, routing fix moved, at least 5 conversations": 1.4545454545454546,
+      "paths per unit, documented + frequent paths, text title, routing fix moved, at least 20% of the type": 1.3212121212121213,
+      "conversations given to a type, text title, routing fix all": 739.1666666666666,
+      "dev, precision, documented, text title, routing fix all": 0.9852855785883792,
+      "dev, precision, documented + frequent paths, text title, routing fix all": 0.9845703776223259,
+      "dev, precision, documented + frequent paths, text title, routing fix all, at least 2 conversations": 0.9703617347976511,
+      "dev, precision, documented + frequent paths, text title, routing fix all, at least 5 conversations": 0.9868973083550293,
+      "dev, precision, documented + frequent paths, text title, routing fix all, at least 20% of the type": 0.9845826481018134,
+      "test, precision, documented, text title, routing fix all": 0.9961155911255707,
+      "test, precision, documented + frequent paths, text title, routing fix all": 0.9951682853693516,
+      "test, precision, documented + frequent paths, text title, routing fix all, at least 2 conversations": 0.9826477608396393,
+      "test, precision, documented + frequent paths, text title, routing fix all, at least 5 conversations": 0.996545209218378,
+      "test, precision, documented + frequent paths, text title, routing fix all, at least 20% of the type": 0.9964120904078149,
+      "paths per unit, documented, text title, routing fix all": 1,
+      "paths per unit, documented + frequent paths, text title, routing fix all": 1.8909090909090909,
+      "paths per unit, documented + frequent paths, text title, routing fix all, at least 2 conversations": 2.503030303030303,
+      "paths per unit, documented + frequent paths, text title, routing fix all, at least 5 conversations": 1.3939393939393938,
+      "paths per unit, documented + frequent paths, text title, routing fix all, at least 20% of the type": 1.4272727272727272,
+      "conversations given to a type, text instructions, routing fix none": 0,
+      "dev, precision, documented, text instructions, routing fix none": 0.9839660892001474,
+      "dev, precision, documented + frequent paths, text instructions, routing fix none": 0.988021140034094,
+      "dev, precision, documented + frequent paths, text instructions, routing fix none, at least 2 conversations": 0.9799032708184401,
+      "dev, precision, documented + frequent paths, text instructions, routing fix none, at least 5 conversations": 0.9875703819542838,
+      "dev, precision, documented + frequent paths, text instructions, routing fix none, at least 20% of the type": 0.9843939965883004,
+      "test, precision, documented, text instructions, routing fix none": 0.996496404204315,
+      "test, precision, documented + frequent paths, text instructions, routing fix none": 0.9944039569810644,
+      "test, precision, documented + frequent paths, text instructions, routing fix none, at least 2 conversations": 0.9861191245846913,
+      "test, precision, documented + frequent paths, text instructions, routing fix none, at least 5 conversations": 0.9972667862209068,
+      "test, precision, documented + frequent paths, text instructions, routing fix none, at least 20% of the type": 0.9967537624922105,
+      "paths per unit, documented, text instructions, routing fix none": 1,
+      "paths per unit, documented + frequent paths, text instructions, routing fix none": 2.018181818181818,
+      "paths per unit, documented + frequent paths, text instructions, routing fix none, at least 2 conversations": 2.6454545454545455,
+      "paths per unit, documented + frequent paths, text instructions, routing fix none, at least 5 conversations": 1.3696969696969696,
+      "paths per unit, documented + frequent paths, text instructions, routing fix none, at least 20% of the type": 1.2272727272727273,
+      "conversations given to a type, text instructions, routing fix moved": 355,
+      "dev, precision, documented, text instructions, routing fix moved": 0.992968602362132,
+      "dev, precision, documented + frequent paths, text instructions, routing fix moved": 0.9915684597954554,
+      "dev, precision, documented + frequent paths, text instructions, routing fix moved, at least 2 conversations": 0.9862748869257566,
+      "dev, precision, documented + frequent paths, text instructions, routing fix moved, at least 5 conversations": 0.9945040493160149,
+      "dev, precision, documented + frequent paths, text instructions, routing fix moved, at least 20% of the type": 0.9927557669152796,
+      "test, precision, documented, text instructions, routing fix moved": 0.9949939573130546,
+      "test, precision, documented + frequent paths, text instructions, routing fix moved": 0.9956624114048422,
+      "test, precision, documented + frequent paths, text instructions, routing fix moved, at least 2 conversations": 0.9906891218009943,
+      "test, precision, documented + frequent paths, text instructions, routing fix moved, at least 5 conversations": 0.9959993426104368,
+      "test, precision, documented + frequent paths, text instructions, routing fix moved, at least 20% of the type": 0.9947538423408282,
+      "paths per unit, documented, text instructions, routing fix moved": 1,
+      "paths per unit, documented + frequent paths, text instructions, routing fix moved": 1.9848484848484849,
+      "paths per unit, documented + frequent paths, text instructions, routing fix moved, at least 2 conversations": 2.5696969696969694,
+      "paths per unit, documented + frequent paths, text instructions, routing fix moved, at least 5 conversations": 1.4090909090909092,
+      "paths per unit, documented + frequent paths, text instructions, routing fix moved, at least 20% of the type": 1.3242424242424242,
+      "conversations given to a type, text instructions, routing fix all": 739.1666666666666,
+      "dev, precision, documented, text instructions, routing fix all": 0.9863212677073715,
+      "dev, precision, documented + frequent paths, text instructions, routing fix all": 0.9822682419164478,
+      "dev, precision, documented + frequent paths, text instructions, routing fix all, at least 2 conversations": 0.9678931041717359,
+      "dev, precision, documented + frequent paths, text instructions, routing fix all, at least 5 conversations": 0.9877056650796796,
+      "dev, precision, documented + frequent paths, text instructions, routing fix all, at least 20% of the type": 0.9853799268805709,
+      "test, precision, documented, text instructions, routing fix all": 0.9959543296584125,
+      "test, precision, documented + frequent paths, text instructions, routing fix all": 0.9942000338044158,
+      "test, precision, documented + frequent paths, text instructions, routing fix all, at least 2 conversations": 0.9793064253902385,
+      "test, precision, documented + frequent paths, text instructions, routing fix all, at least 5 conversations": 0.9964004962064505,
+      "test, precision, documented + frequent paths, text instructions, routing fix all, at least 20% of the type": 0.9958654025819366,
+      "paths per unit, documented, text instructions, routing fix all": 1,
+      "paths per unit, documented + frequent paths, text instructions, routing fix all": 1.9484848484848485,
+      "paths per unit, documented + frequent paths, text instructions, routing fix all, at least 2 conversations": 2.5606060606060606,
+      "paths per unit, documented + frequent paths, text instructions, routing fix all, at least 5 conversations": 1.3848484848484848,
+      "paths per unit, documented + frequent paths, text instructions, routing fix all, at least 20% of the type": 1.481818181818182,
+      "conversations given to a type, text guideline, routing fix none": 0,
+      "dev, precision, documented, text guideline, routing fix none": 0.9827648114901256,
+      "dev, precision, documented + frequent paths, text guideline, routing fix none": 0.9853742203696069,
+      "dev, precision, documented + frequent paths, text guideline, routing fix none, at least 2 conversations": 0.9786139963670554,
+      "dev, precision, documented + frequent paths, text guideline, routing fix none, at least 5 conversations": 0.9863324618467719,
+      "dev, precision, documented + frequent paths, text guideline, routing fix none, at least 20% of the type": 0.9849805828982864,
+      "test, precision, documented, text guideline, routing fix none": 0.9936868686868687,
+      "test, precision, documented + frequent paths, text guideline, routing fix none": 0.9934637241796631,
+      "test, precision, documented + frequent paths, text guideline, routing fix none, at least 2 conversations": 0.9823690564061645,
+      "test, precision, documented + frequent paths, text guideline, routing fix none, at least 5 conversations": 0.994981050695398,
+      "test, precision, documented + frequent paths, text guideline, routing fix none, at least 20% of the type": 0.9938431263089779,
+      "paths per unit, documented, text guideline, routing fix none": 1,
+      "paths per unit, documented + frequent paths, text guideline, routing fix none": 1.9515151515151516,
+      "paths per unit, documented + frequent paths, text guideline, routing fix none, at least 2 conversations": 2.7454545454545456,
+      "paths per unit, documented + frequent paths, text guideline, routing fix none, at least 5 conversations": 1.3757575757575757,
+      "paths per unit, documented + frequent paths, text guideline, routing fix none, at least 20% of the type": 1.2515151515151515,
+      "conversations given to a type, text guideline, routing fix moved": 336.1666666666667,
+      "dev, precision, documented, text guideline, routing fix moved": 0.9936449960745657,
+      "dev, precision, documented + frequent paths, text guideline, routing fix moved": 0.9943677352829415,
+      "dev, precision, documented + frequent paths, text guideline, routing fix moved, at least 2 conversations": 0.986971667429539,
+      "dev, precision, documented + frequent paths, text guideline, routing fix moved, at least 5 conversations": 0.9946825587080884,
+      "dev, precision, documented + frequent paths, text guideline, routing fix moved, at least 20% of the type": 0.9935397861625002,
+      "test, precision, documented, text guideline, routing fix moved": 0.9968970600659771,
+      "test, precision, documented + frequent paths, text guideline, routing fix moved": 0.9971514580311143,
+      "test, precision, documented + frequent paths, text guideline, routing fix moved, at least 2 conversations": 0.9877070333686997,
+      "test, precision, documented + frequent paths, text guideline, routing fix moved, at least 5 conversations": 0.9973926422030116,
+      "test, precision, documented + frequent paths, text guideline, routing fix moved, at least 20% of the type": 0.9968576327105874,
+      "paths per unit, documented, text guideline, routing fix moved": 1,
+      "paths per unit, documented + frequent paths, text guideline, routing fix moved": 1.8666666666666667,
+      "paths per unit, documented + frequent paths, text guideline, routing fix moved, at least 2 conversations": 2.5242424242424244,
+      "paths per unit, documented + frequent paths, text guideline, routing fix moved, at least 5 conversations": 1.3454545454545455,
+      "paths per unit, documented + frequent paths, text guideline, routing fix moved, at least 20% of the type": 1.387878787878788,
+      "conversations given to a type, text guideline, routing fix all": 739.1666666666666,
+      "dev, precision, documented, text guideline, routing fix all": 0.9872474698838245,
+      "dev, precision, documented + frequent paths, text guideline, routing fix all": 0.9848603901912392,
+      "dev, precision, documented + frequent paths, text guideline, routing fix all, at least 2 conversations": 0.973790598352298,
+      "dev, precision, documented + frequent paths, text guideline, routing fix all, at least 5 conversations": 0.9883478647658552,
+      "dev, precision, documented + frequent paths, text guideline, routing fix all, at least 20% of the type": 0.9867703033845749,
+      "test, precision, documented, text guideline, routing fix all": 0.9957862721321648,
+      "test, precision, documented + frequent paths, text guideline, routing fix all": 0.9946678289226156,
+      "test, precision, documented + frequent paths, text guideline, routing fix all, at least 2 conversations": 0.9861790272044689,
+      "test, precision, documented + frequent paths, text guideline, routing fix all, at least 5 conversations": 0.9962878899251967,
+      "test, precision, documented + frequent paths, text guideline, routing fix all, at least 20% of the type": 0.9959539276768539,
+      "paths per unit, documented, text guideline, routing fix all": 1,
+      "paths per unit, documented + frequent paths, text guideline, routing fix all": 1.9393939393939394,
+      "paths per unit, documented + frequent paths, text guideline, routing fix all, at least 2 conversations": 2.5393939393939395,
+      "paths per unit, documented + frequent paths, text guideline, routing fix all, at least 5 conversations": 1.3909090909090909,
+      "paths per unit, documented + frequent paths, text guideline, routing fix all, at least 20% of the type": 1.4696969696969697,
+      "test, precision, guidelines only, repaired": 0.7692590395105652,
+      "test, precision, guidelines only, + extra-step": 0.7749652874961525,
+      "test, precision, messages + guidelines, repaired": 0.7720981557497343,
+      "test, precision, messages + guidelines, + extra-step": 0.787163524008005,
+      "test, precision, placement, repaired": 0.7647490058241826,
+      "test, precision, placement, + extra-step": 0.7734596784068031
+    },
+    "chosen on dev": "documented + frequent paths, text instructions, routing fix all",
+    "dev": {
+      "means": {
+        "documented, text title, routing fix none": [
+          0.3358246138515197,
+          0.1634280019930244
+        ],
+        "documented + frequent paths, text title, routing fix none": [
+          0.44328184686929084,
+          0.3149809001826939
+        ],
+        "documented + frequent paths, text title, routing fix none, at least 2 conversations": [
+          0.47990367048663013,
+          0.3532635774788241
+        ],
+        "documented + frequent paths, text title, routing fix none, at least 5 conversations": [
+          0.4060787244643747,
+          0.26648397276199964
+        ],
+        "documented + frequent paths, text title, routing fix none, at least 20% of the type": [
+          0.3628965288158113,
+          0.21973094170403587
+        ],
+        "documented, text title, routing fix moved": [
+          0.42152466367713004,
+          0.16899186181697393
+        ],
+        "documented + frequent paths, text title, routing fix moved": [
+          0.5279853844876267,
+          0.3940375352931407
+        ],
+        "documented + frequent paths, text title, routing fix moved, at least 2 conversations": [
+          0.5558046836073742,
+          0.4314067430659359
+        ],
+        "documented + frequent paths, text title, routing fix moved, at least 5 conversations": [
+          0.4936887560205946,
+          0.32228865636937387
+        ],
+        "documented + frequent paths, text title, routing fix moved, at least 20% of the type": [
+          0.4466035542268726,
+          0.2584288324198638
+        ],
+        "documented, text title, routing fix all": [
+          0.5548081714000996,
+          0.2609201129380502
+        ],
+        "documented + frequent paths, text title, routing fix all": [
+          0.5742401594419532,
+          0.443614017605049
+        ],
+        "documented + frequent paths, text title, routing fix all, at least 2 conversations": [
+          0.5936721474838067,
+          0.4817306095333001
+        ],
+        "documented + frequent paths, text title, routing fix all, at least 5 conversations": [
+          0.5598737751204119,
+          0.37717987045341306
+        ],
+        "documented + frequent paths, text title, routing fix all, at least 20% of the type": [
+          0.5553894701876765,
+          0.36754691911642584
+        ],
+        "documented, text instructions, routing fix none": [
+          0.38863976083707025,
+          0.17040358744394618
+        ],
+        "documented + frequent paths, text instructions, routing fix none": [
+          0.535210097990367,
+          0.3891380169407075
+        ],
+        "documented + frequent paths, text instructions, routing fix none, at least 2 conversations": [
+          0.5646902507889056,
+          0.42883241986381
+        ],
+        "documented + frequent paths, text instructions, routing fix none, at least 5 conversations": [
+          0.4725959142999502,
+          0.3070088025244976
+        ],
+        "documented + frequent paths, text instructions, routing fix none, at least 20% of the type": [
+          0.4180368709516692,
+          0.24979239329015113
+        ],
+        "documented, text instructions, routing fix moved": [
+          0.40815479156286333,
+          0.18676299618003653
+        ],
+        "documented + frequent paths, text instructions, routing fix moved": [
+          0.5330509882079388,
+          0.3950340475004152
+        ],
+        "documented + frequent paths, text instructions, routing fix moved, at least 2 conversations": [
+          0.5598737751204119,
+          0.4362232187344295
+        ],
+        "documented + frequent paths, text instructions, routing fix moved, at least 5 conversations": [
+          0.480651054642086,
+          0.31024746719813984
+        ],
+        "documented + frequent paths, text instructions, routing fix moved, at least 20% of the type": [
+          0.43871449925261585,
+          0.2672313569174556
+        ],
+        "documented, text instructions, routing fix all": [
+          0.5658528483640591,
+          0.2652383325029065
+        ],
+        "documented + frequent paths, text instructions, routing fix all": [
+          0.5886065437634944,
+          0.4543265238332503
+        ],
+        "documented + frequent paths, text instructions, routing fix all, at least 2 conversations": [
+          0.606211592758678,
+          0.49211094502574326
+        ],
+        "documented + frequent paths, text instructions, routing fix all, at least 5 conversations": [
+          0.5712506228201295,
+          0.38066766317887396
+        ],
+        "documented + frequent paths, text instructions, routing fix all, at least 20% of the type": [
+          0.5667663178873941,
+          0.38614848031888394
+        ],
+        "documented, text guideline, routing fix none": [
+          0.4210264075734928,
+          0.17389138016940708
+        ],
+        "documented + frequent paths, text guideline, routing fix none": [
+          0.5328018601561202,
+          0.3798372363394785
+        ],
+        "documented + frequent paths, text guideline, routing fix none, at least 2 conversations": [
+          0.5666832752034545,
+          0.42659026739744227
+        ],
+        "documented + frequent paths, text guideline, routing fix none, at least 5 conversations": [
+          0.4850523168908819,
+          0.30136190001660856
+        ],
+        "documented + frequent paths, text guideline, routing fix none, at least 20% of the type": [
+          0.46263079222720477,
+          0.26366052150805513
+        ],
+        "documented, text guideline, routing fix moved": [
+          0.45723301777113434,
+          0.21217405746553727
+        ],
+        "documented + frequent paths, text guideline, routing fix moved": [
+          0.5267397442285334,
+          0.38739412057797706
+        ],
+        "documented + frequent paths, text guideline, routing fix moved, at least 2 conversations": [
+          0.5528151469855506,
+          0.4301611028068427
+        ],
+        "documented + frequent paths, text guideline, routing fix moved, at least 5 conversations": [
+          0.4946852682278691,
+          0.31747218070088024
+        ],
+        "documented + frequent paths, text guideline, routing fix moved, at least 20% of the type": [
+          0.47068593256934066,
+          0.30443447932237166
+        ],
+        "documented, text guideline, routing fix all": [
+          0.5641089520013287,
+          0.26449094834745057
+        ],
+        "documented + frequent paths, text guideline, routing fix all": [
+          0.5891878425510713,
+          0.45299784089021755
+        ],
+        "documented + frequent paths, text guideline, routing fix all, at least 2 conversations": [
+          0.6059624647068593,
+          0.49211094502574326
+        ],
+        "documented + frequent paths, text guideline, routing fix all, at least 5 conversations": [
+          0.5714167081880086,
+          0.37884072413220393
+        ],
+        "documented + frequent paths, text guideline, routing fix all, at least 20% of the type": [
+          0.564607208104966,
+          0.379754193655539
+        ],
+        "guidelines only, repaired": [
+          0.5699219398770968,
+          0.4049161268892211
+        ],
+        "guidelines only, + extra-step": [
+          0.5759840558046836,
+          0.44593921275535625
+        ],
+        "messages + guidelines, repaired": [
+          0.5821292144162099,
+          0.37825942534462714
+        ],
+        "messages + guidelines, + extra-step": [
+          0.5945856170071416,
+          0.4504235176880917
+        ],
+        "messages + guidelines, + all passes": [
+          0.6120245806344461,
+          0.5014117256269722
+        ],
+        "placement, repaired": [
+          0.57116758013619,
+          0.40076399269224383
+        ],
+        "placement, + extra-step": [
+          0.5718319216077064,
+          0.443614017605049
+        ]
+      },
+      "contrasts": {
+        "guidelines only, repaired - documented, text instructions, routing fix all, complete": {
+          "n": 6,
+          "mean": 0.0040690915130376926,
+          "t_interval": [
+            -0.016213066162965487,
+            0.02435124918904087
+          ],
+          "p": 0.628035126546006,
+          "per_seed": [
+            0.02840059790732441,
+            -0.018933731938216236,
+            0.017937219730941645,
+            -0.006477329347284511,
+            0.01644245142002987,
+            -0.012954658694569021
+          ]
+        },
+        "guidelines only, repaired - documented, text instructions, routing fix all, exact": {
+          "n": 6,
+          "mean": 0.13967779438631456,
+          "t_interval": [
+            0.11338394151238762,
+            0.1659716472602415
+          ],
+          "p": 3.7769864350367705e-05,
+          "per_seed": [
+            0.12007972097658198,
+            0.1509715994020927,
+            0.16292974588938713,
+            0.09965122072745392,
+            0.1614349775784753,
+            0.14299950174389636
+          ]
+        },
+        "guidelines only, repaired - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 6,
+          "mean": -0.018684603886397606,
+          "t_interval": [
+            -0.03399280588342733,
+            -0.0033764018893678756
+          ],
+          "p": 0.025737228638728436,
+          "per_seed": [
+            0.006477329347284511,
+            -0.03288490284005974,
+            -0.013452914798206317,
+            -0.025411061285500747,
+            -0.015944195316392684,
+            -0.030891878425510666
+          ]
+        },
+        "guidelines only, repaired - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 6,
+          "mean": -0.04941039694402923,
+          "t_interval": [
+            -0.07331366795690716,
+            -0.025507125931151304
+          ],
+          "p": 0.0031565511029791795,
+          "per_seed": [
+            -0.07125062282012956,
+            -0.02790234180368706,
+            -0.023418036870951675,
+            -0.07822620827105131,
+            -0.039362232187344304,
+            -0.05630293971101147
+          ]
+        },
+        "guidelines only, + extra-step - documented, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.009965122072745358,
+          "t_interval": [
+            -0.053377501104851635,
+            0.07330774525034235
+          ],
+          "p": 0.5682671082236563,
+          "per_seed": [
+            0.030891878425510777,
+            -0.01843547583457905,
+            0.01743896362730435
+          ]
+        },
+        "guidelines only, + extra-step - documented, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.18236173393124067,
+          "t_interval": [
+            0.16209910961177043,
+            0.2026243582507109
+          ],
+          "p": 0.0006662192799555825,
+          "per_seed": [
+            0.17339312406576984,
+            0.18435475834578974,
+            0.18933731938216242
+          ]
+        },
+        "guidelines only, + extra-step - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": -0.012456402590931762,
+          "t_interval": [
+            -0.06392303972358448,
+            0.039010234541720964
+          ],
+          "p": 0.40705440887917305,
+          "per_seed": [
+            0.008968609865470878,
+            -0.03238664673642255,
+            -0.013951170901843613
+          ]
+        },
+        "guidelines only, + extra-step - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": -0.003155621989702706,
+          "t_interval": [
+            -0.035105857600285055,
+            0.028794613620879643
+          ],
+          "p": 0.7122202927601402,
+          "per_seed": [
+            -0.0179372197309417,
+            0.005480817140009975,
+            0.0029895366218236075
+          ]
+        },
+        "messages + guidelines, repaired - documented, text instructions, routing fix all, complete": {
+          "n": 6,
+          "mean": 0.01627636605215077,
+          "t_interval": [
+            -0.012775995543061903,
+            0.04532872764736344
+          ],
+          "p": 0.20937327802999922,
+          "per_seed": [
+            0.0219232685600399,
+            0.06228201295465863,
+            0.0004982561036371846,
+            0.029895366218236186,
+            -0.004982561036372735,
+            -0.011958146487294541
+          ]
+        },
+        "messages + guidelines, repaired - documented, text instructions, routing fix all, exact": {
+          "n": 6,
+          "mean": 0.11302109284172066,
+          "t_interval": [
+            0.08753458520773612,
+            0.1385076004757052
+          ],
+          "p": 9.093748436261303e-05,
+          "per_seed": [
+            0.09765819631290484,
+            0.13502740408570008,
+            0.1439960139511709,
+            0.07772795216741407,
+            0.10861983059292474,
+            0.1150971599402093
+          ]
+        },
+        "messages + guidelines, repaired - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 6,
+          "mean": -0.006477329347284529,
+          "t_interval": [
+            -0.041120761413730826,
+            0.028166102719161767
+          ],
+          "p": 0.6510753775960939,
+          "per_seed": [
+            0.0,
+            0.048330842052815126,
+            -0.030891878425510777,
+            0.01096163428001995,
+            -0.03736920777279529,
+            -0.029895366218236186
+          ]
+        },
+        "messages + guidelines, repaired - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 6,
+          "mean": -0.07606709848862314,
+          "t_interval": [
+            -0.10339500663022974,
+            -0.04873919034701654
+          ],
+          "p": 0.0008286034742986589,
+          "per_seed": [
+            -0.0936721474838067,
+            -0.04384653712007969,
+            -0.04235176880916791,
+            -0.10014947683109116,
+            -0.09217737917289487,
+            -0.08420528151469853
+          ]
+        },
+        "messages + guidelines, + extra-step - documented, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.028566683275203435,
+          "t_interval": [
+            -0.04869360911311789,
+            0.10582697566352477
+          ],
+          "p": 0.2526117627726015,
+          "per_seed": [
+            0.022421524663677195,
+            0.06228201295465863,
+            0.0009965122072744803
+          ]
+        },
+        "messages + guidelines, + extra-step - documented, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.18684603886397608,
+          "t_interval": [
+            0.0822810865338526,
+            0.2914109911940995
+          ],
+          "p": 0.01649979550799355,
+          "per_seed": [
+            0.13901345291479822,
+            0.21823617339312407,
+            0.20328849028400597
+          ]
+        },
+        "messages + guidelines, + extra-step - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.0061451586115263135,
+          "t_interval": [
+            -0.09238781077584658,
+            0.10467812799889921
+          ],
+          "p": 0.8135801320356856,
+          "per_seed": [
+            0.0004982561036372957,
+            0.048330842052815126,
+            -0.03039362232187348
+          ]
+        },
+        "messages + guidelines, + extra-step - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.0013286829430327145,
+          "t_interval": [
+            -0.11739300882269077,
+            0.12005037470875621
+          ],
+          "p": 0.9659700766681081,
+          "per_seed": [
+            -0.052316890881913325,
+            0.039362232187344304,
+            0.016940707523667164
+          ]
+        },
+        "messages + guidelines, + all passes - documented, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.04600564690250786,
+          "t_interval": [
+            -0.012080132542361788,
+            0.1040914263473775
+          ],
+          "p": 0.07637413881971454,
+          "per_seed": [
+            0.02939711011459889,
+            0.07274539113104128,
+            0.0358744394618834
+          ]
+        },
+        "messages + guidelines, + all passes - documented, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.23783424680285667,
+          "t_interval": [
+            0.11943559613808213,
+            0.3562328974676312
+          ],
+          "p": 0.013123713179795346,
+          "per_seed": [
+            0.18285999003487796,
+            0.26307922272047835,
+            0.26756352765321373
+          ]
+        },
+        "messages + guidelines, + all passes - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.023584122238830735,
+          "t_interval": [
+            -0.05225524662152263,
+            0.0994234910991841
+          ],
+          "p": 0.3127333548356948,
+          "per_seed": [
+            0.007473841554558991,
+            0.05879422022919778,
+            0.004484304932735439
+          ]
+        },
+        "messages + guidelines, + all passes - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.052316890881913304,
+          "t_interval": [
+            -0.07850901750562161,
+            0.1831427992694482
+          ],
+          "p": 0.22746069606309288,
+          "per_seed": [
+            -0.008470353761833582,
+            0.08420528151469858,
+            0.08121574489287492
+          ]
+        },
+        "placement, repaired - documented, text instructions, routing fix all, complete": {
+          "n": 6,
+          "mean": 0.005314731772130858,
+          "t_interval": [
+            -0.011468796370574876,
+            0.022098259914836594
+          ],
+          "p": 0.4526475183910986,
+          "per_seed": [
+            0.02491280518186345,
+            -0.00548081714001003,
+            0.007473841554558991,
+            0.018933731938216236,
+            0.004982561036372735,
+            -0.018933731938216236
+          ]
+        },
+        "placement, repaired - documented, text instructions, routing fix all, exact": {
+          "n": 6,
+          "mean": 0.13552566018933732,
+          "t_interval": [
+            0.11852095301063484,
+            0.1525303673680398
+          ],
+          "p": 5.126985993605076e-06,
+          "per_seed": [
+            0.11808669656203291,
+            0.13104135525660188,
+            0.16591928251121074,
+            0.12855007473841557,
+            0.1375186846038864,
+            0.13203786746387647
+          ]
+        },
+        "placement, repaired - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 6,
+          "mean": -0.017438963627304443,
+          "t_interval": [
+            -0.033993955264321855,
+            -0.0008839719902870302
+          ],
+          "p": 0.04238527615233485,
+          "per_seed": [
+            0.002989536621823552,
+            -0.019431988041853532,
+            -0.02391629297458897,
+            0.0,
+            -0.02740408570004982,
+            -0.03687095166915788
+          ]
+        },
+        "placement, repaired - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 6,
+          "mean": -0.053562531141006474,
+          "t_interval": [
+            -0.07357417556255999,
+            -0.03355088671945296
+          ],
+          "p": 0.0009923461034748293,
+          "per_seed": [
+            -0.07324364723467863,
+            -0.047832585949177886,
+            -0.020428500249128068,
+            -0.04932735426008966,
+            -0.06327852516193322,
+            -0.06726457399103136
+          ]
+        },
+        "placement, + extra-step - documented, text instructions, routing fix all, complete": {
+          "n": 6,
+          "mean": 0.005979073243647233,
+          "t_interval": [
+            -0.010001114407732492,
+            0.021959260895026957
+          ],
+          "p": 0.380324213133094,
+          "per_seed": [
+            0.024414549078226266,
+            -0.003986048829098143,
+            0.007972097658196287,
+            0.018933731938216236,
+            0.005979073243647215,
+            -0.01743896362730446
+          ]
+        },
+        "placement, + extra-step - documented, text instructions, routing fix all, exact": {
+          "n": 6,
+          "mean": 0.1783756851021425,
+          "t_interval": [
+            0.1708562761704645,
+            0.18589509403382048
+          ],
+          "p": 2.2445867599333367e-08,
+          "per_seed": [
+            0.17339312406576984,
+            0.17090184354758348,
+            0.1913303437967115,
+            0.17937219730941706,
+            0.179372197309417,
+            0.17588440458395616
+          ]
+        },
+        "placement, + extra-step - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 6,
+          "mean": -0.016774622155788066,
+          "t_interval": [
+            -0.032598924175535116,
+            -0.0009503201360410128
+          ],
+          "p": 0.04152893827284044,
+          "per_seed": [
+            0.0024912805181863673,
+            -0.017937219730941645,
+            -0.023418036870951675,
+            0.0,
+            -0.026407573492775338,
+            -0.035376183358246105
+          ]
+        },
+        "placement, + extra-step - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 6,
+          "mean": -0.010712506228201293,
+          "t_interval": [
+            -0.02340371382268288,
+            0.001978701366280292
+          ],
+          "p": 0.08216384670328666,
+          "per_seed": [
+            -0.0179372197309417,
+            -0.007972097658196287,
+            0.004982561036372679,
+            0.0014947683109118315,
+            -0.021425012456402603,
+            -0.023418036870951675
+          ]
+        }
+      },
+      "seeds 0-2": {
+        "documented, text instructions, routing fix all": [
+          0.5660189337319382,
+          0.2635774788241156
+        ],
+        "documented + frequent paths, text instructions, routing fix all": [
+          0.5884404583956153,
+          0.44909483474505896
+        ]
+      }
+    },
+    "test": {
+      "means": {
+        "documented, text title, routing fix none": [
+          0.32934728450423517,
+          0.1783756851021425
+        ],
+        "documented + frequent paths, text title, routing fix none": [
+          0.4452748712838399,
+          0.3251121076233184
+        ],
+        "documented + frequent paths, text title, routing fix none, at least 2 conversations": [
+          0.47957149975087193,
+          0.3623152300282345
+        ],
+        "documented + frequent paths, text title, routing fix none, at least 5 conversations": [
+          0.40524829762497927,
+          0.27769473509383824
+        ],
+        "documented + frequent paths, text title, routing fix none, at least 20% of the type": [
+          0.35924265072247136,
+          0.23683773459558213
+        ],
+        "documented, text title, routing fix moved": [
+          0.4250124564025909,
+          0.1880086364391297
+        ],
+        "documented + frequent paths, text title, routing fix moved": [
+          0.5343796711509716,
+          0.410396944029231
+        ],
+        "documented + frequent paths, text title, routing fix moved, at least 2 conversations": [
+          0.5588772629131373,
+          0.4456900847035376
+        ],
+        "documented + frequent paths, text title, routing fix moved, at least 5 conversations": [
+          0.5002491280518186,
+          0.34097326025577146
+        ],
+        "documented + frequent paths, text title, routing fix moved, at least 20% of the type": [
+          0.4493439627968776,
+          0.27296130210928415
+        ],
+        "documented, text title, routing fix all": [
+          0.5484138847367547,
+          0.2774456070420196
+        ],
+        "documented + frequent paths, text title, routing fix all": [
+          0.57116758013619,
+          0.44560704201959805
+        ],
+        "documented + frequent paths, text title, routing fix all, at least 2 conversations": [
+          0.5890217571831922,
+          0.4847201461551237
+        ],
+        "documented + frequent paths, text title, routing fix all, at least 5 conversations": [
+          0.5559707689752533,
+          0.38565022421524664
+        ],
+        "documented + frequent paths, text title, routing fix all, at least 20% of the type": [
+          0.548912140840392,
+          0.37086862647400765
+        ],
+        "documented, text instructions, routing fix none": [
+          0.39561534628799205,
+          0.18734429496761335
+        ],
+        "documented + frequent paths, text instructions, routing fix none": [
+          0.5462547749543265,
+          0.39652881581132704
+        ],
+        "documented + frequent paths, text instructions, routing fix none, at least 2 conversations": [
+          0.5712506228201295,
+          0.4391297126723136
+        ],
+        "documented + frequent paths, text instructions, routing fix none, at least 5 conversations": [
+          0.4847201461551237,
+          0.3177213087526989
+        ],
+        "documented + frequent paths, text instructions, routing fix none, at least 20% of the type": [
+          0.42360073077561866,
+          0.26274705198472015
+        ],
+        "documented, text instructions, routing fix moved": [
+          0.4068261086198306,
+          0.19174555721640923
+        ],
+        "documented + frequent paths, text instructions, routing fix moved": [
+          0.526656701544594,
+          0.3952001328682943
+        ],
+        "documented + frequent paths, text instructions, routing fix moved, at least 2 conversations": [
+          0.5533134030891879,
+          0.4360571333665504
+        ],
+        "documented + frequent paths, text instructions, routing fix moved, at least 5 conversations": [
+          0.47583457897359244,
+          0.314233516027238
+        ],
+        "documented + frequent paths, text instructions, routing fix moved, at least 20% of the type": [
+          0.43506062115927585,
+          0.2693074240159442
+        ],
+        "documented, text instructions, routing fix all": [
+          0.5548081714000996,
+          0.2776116924098987
+        ],
+        "documented + frequent paths, text instructions, routing fix all": [
+          0.5806344461052981,
+          0.45349609699385485
+        ],
+        "documented + frequent paths, text instructions, routing fix all, at least 2 conversations": [
+          0.5969938548413884,
+          0.49028400597907323
+        ],
+        "documented + frequent paths, text instructions, routing fix all, at least 5 conversations": [
+          0.5632785251619332,
+          0.3831589436970603
+        ],
+        "documented + frequent paths, text instructions, routing fix all, at least 20% of the type": [
+          0.5556385982394951,
+          0.3839063278525162
+        ],
+        "documented, text guideline, routing fix none": [
+          0.41853512705530643,
+          0.19282511210762332
+        ],
+        "documented + frequent paths, text guideline, routing fix none": [
+          0.5314731772130875,
+          0.38332502906493937
+        ],
+        "documented + frequent paths, text guideline, routing fix none, at least 2 conversations": [
+          0.5638598239495101,
+          0.42833416376017275
+        ],
+        "documented + frequent paths, text guideline, routing fix none, at least 5 conversations": [
+          0.4838897193157283,
+          0.313320046503903
+        ],
+        "documented + frequent paths, text guideline, routing fix none, at least 20% of the type": [
+          0.45590433482810166,
+          0.2713004484304933
+        ],
+        "documented, text guideline, routing fix moved": [
+          0.4589769141338648,
+          0.22637435641919948
+        ],
+        "documented + frequent paths, text guideline, routing fix moved": [
+          0.5303936223218735,
+          0.4018435475834579
+        ],
+        "documented + frequent paths, text guideline, routing fix moved, at least 2 conversations": [
+          0.5584620494934396,
+          0.44137186513868126
+        ],
+        "documented + frequent paths, text guideline, routing fix moved, at least 5 conversations": [
+          0.49800697558545093,
+          0.3330842052815147
+        ],
+        "documented + frequent paths, text guideline, routing fix moved, at least 20% of the type": [
+          0.47284504235176883,
+          0.31531307091845207
+        ],
+        "documented, text guideline, routing fix all": [
+          0.5546420860322205,
+          0.27769473509383824
+        ],
+        "documented + frequent paths, text guideline, routing fix all": [
+          0.5845374522504567,
+          0.4541604384653712
+        ],
+        "documented + frequent paths, text guideline, routing fix all, at least 2 conversations": [
+          0.5992360073077562,
+          0.49551569506726456
+        ],
+        "documented + frequent paths, text guideline, routing fix all, at least 5 conversations": [
+          0.5662680617837569,
+          0.3832419863809998
+        ],
+        "documented + frequent paths, text guideline, routing fix all, at least 20% of the type": [
+          0.5550572994519183,
+          0.3829928583291812
+        ],
+        "guidelines only, repaired": [
+          0.5654376349443614,
+          0.3976914133864806
+        ],
+        "guidelines only, + extra-step": [
+          0.5726623484471018,
+          0.4348114931074572
+        ],
+        "messages + guidelines, repaired": [
+          0.5685932569340642,
+          0.37443946188340804
+        ],
+        "messages + guidelines, + extra-step": [
+          0.5806344461052981,
+          0.4447766151802026
+        ],
+        "messages + guidelines, + all passes": [
+          0.600730775618668,
+          0.497259591429995
+        ],
+        "placement, repaired": [
+          0.5670154459392127,
+          0.3978574987543597
+        ],
+        "placement, + extra-step": [
+          0.5695067264573991,
+          0.4386314565686763
+        ]
+      },
+      "contrasts": {
+        "guidelines only, repaired - documented, text instructions, routing fix all, complete": {
+          "n": 6,
+          "mean": 0.010629463544261772,
+          "t_interval": [
+            -0.011420449472889263,
+            0.03267937656141281
+          ],
+          "p": 0.2702705175817621,
+          "per_seed": [
+            0.02840059790732441,
+            0.009965122072745358,
+            0.007972097658196398,
+            0.011958146487294541,
+            0.03238664673642244,
+            -0.026905829596412523
+          ]
+        },
+        "guidelines only, repaired - documented, text instructions, routing fix all, exact": {
+          "n": 6,
+          "mean": 0.12007972097658196,
+          "t_interval": [
+            0.09527918376105386,
+            0.14488025819211003
+          ],
+          "p": 5.936434258121002e-05,
+          "per_seed": [
+            0.08918784255107126,
+            0.13901345291479816,
+            0.13104135525660188,
+            0.09616342800199307,
+            0.14798206278026904,
+            0.11709018435475832
+          ]
+        },
+        "guidelines only, repaired - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 6,
+          "mean": -0.015196811160936722,
+          "t_interval": [
+            -0.03539882680652726,
+            0.0050052044846538215
+          ],
+          "p": 0.1109628313748172,
+          "per_seed": [
+            0.0034877927254608476,
+            -0.003986048829098254,
+            -0.026905829596412523,
+            -0.013951170901843502,
+            -0.0019930244145490716,
+            -0.04783258594917783
+          ]
+        },
+        "guidelines only, repaired - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 6,
+          "mean": -0.05580468360737419,
+          "t_interval": [
+            -0.08609608827202493,
+            -0.02551327894272345
+          ],
+          "p": 0.005169890869396026,
+          "per_seed": [
+            -0.09715994020926755,
+            -0.020428500249128068,
+            -0.03836571998006977,
+            -0.06925759840558043,
+            -0.035874439461883456,
+            -0.07374190333831587
+          ]
+        },
+        "guidelines only, + extra-step - documented, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.01760504899518356,
+          "t_interval": [
+            -0.009969918993064885,
+            0.045180016983432006
+          ],
+          "p": 0.11090593803573211,
+          "per_seed": [
+            0.03039362232187348,
+            0.011958146487294541,
+            0.010463378176382654
+          ]
+        },
+        "guidelines only, + extra-step - documented, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.1567845872778608,
+          "t_interval": [
+            0.11899136678496461,
+            0.19457780777075698
+          ],
+          "p": 0.003123990203491009,
+          "per_seed": [
+            0.14200298953662183,
+            0.17239661185849525,
+            0.15595416043846533
+          ]
+        },
+        "guidelines only, + extra-step - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": -0.006975585450921806,
+          "t_interval": [
+            -0.045623903930310954,
+            0.03167273302846734
+          ],
+          "p": 0.5186700850792284,
+          "per_seed": [
+            0.005480817140009919,
+            -0.0019930244145490716,
+            -0.024414549078226266
+          ]
+        },
+        "guidelines only, + extra-step - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": -0.014947683109118093,
+          "t_interval": [
+            -0.08619016052047389,
+            0.0562947943022377
+          ],
+          "p": 0.46193570185881805,
+          "per_seed": [
+            -0.04434479322371698,
+            0.012954658694569021,
+            -0.013452914798206317
+          ]
+        },
+        "messages + guidelines, repaired - documented, text instructions, routing fix all, complete": {
+          "n": 6,
+          "mean": 0.013785085533964478,
+          "t_interval": [
+            -0.01629012604317865,
+            0.04386029711110761
+          ],
+          "p": 0.2917187875366771,
+          "per_seed": [
+            0.020428500249128123,
+            0.06078724464374685,
+            -0.007972097658196287,
+            0.019431988041853532,
+            0.012954658694569021,
+            -0.02291978076731438
+          ]
+        },
+        "messages + guidelines, repaired - documented, text instructions, routing fix all, exact": {
+          "n": 6,
+          "mean": 0.09682776947350936,
+          "t_interval": [
+            0.0750272602673084,
+            0.11862827867971033
+          ],
+          "p": 9.024662161415181e-05,
+          "per_seed": [
+            0.09666168410563031,
+            0.11210762331838564,
+            0.12107623318385646,
+            0.06128550074738415,
+            0.10064773293472845,
+            0.0891878425510712
+          ]
+        },
+        "messages + guidelines, repaired - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 6,
+          "mean": -0.012041189171234016,
+          "t_interval": [
+            -0.047172732718938556,
+            0.02309035437647053
+          ],
+          "p": 0.4186186789818395,
+          "per_seed": [
+            -0.004484304932735439,
+            0.04683607374190324,
+            -0.04285002491280521,
+            -0.006477329347284511,
+            -0.021425012456402492,
+            -0.04384653712007969
+          ]
+        },
+        "messages + guidelines, repaired - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 6,
+          "mean": -0.07905663511044678,
+          "t_interval": [
+            -0.10568731540012363,
+            -0.05242595482076992
+          ],
+          "p": 0.0006146200025329021,
+          "per_seed": [
+            -0.0896860986547085,
+            -0.04733432984554059,
+            -0.04833084205281518,
+            -0.10413552566018935,
+            -0.08320876930742405,
+            -0.10164424514200299
+          ]
+        },
+        "messages + guidelines, + extra-step - documented, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.025577146653379883,
+          "t_interval": [
+            -0.0594791784736461,
+            0.11063347178040588
+          ],
+          "p": 0.3249897713088656,
+          "per_seed": [
+            0.022421524663677195,
+            0.06128550074738415,
+            -0.006975585450921695
+          ]
+        },
+        "messages + guidelines, + extra-step - documented, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.1667497093506062,
+          "t_interval": [
+            0.09468054353615686,
+            0.23881887516505557
+          ],
+          "p": 0.009939925566187894,
+          "per_seed": [
+            0.13403089187842554,
+            0.18933731938216242,
+            0.1768809167912307
+          ]
+        },
+        "messages + guidelines, + extra-step - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.0009965122072745174,
+          "t_interval": [
+            -0.11003475490098788,
+            0.11202777931553692
+          ],
+          "p": 0.9727041403996419,
+          "per_seed": [
+            -0.0024912805181863673,
+            0.047334329845540535,
+            -0.041853512705530616
+          ]
+        },
+        "messages + guidelines, + extra-step - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": -0.004982561036372679,
+          "t_interval": [
+            -0.11055359966570073,
+            0.10058847759295537
+          ],
+          "p": 0.8578661890962601,
+          "per_seed": [
+            -0.05231689088191327,
+            0.029895366218236186,
+            0.007473841554559046
+          ]
+        },
+        "messages + guidelines, + all passes - documented, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.04567347616674974,
+          "t_interval": [
+            -0.021374090224047855,
+            0.11272104255754734
+          ],
+          "p": 0.09935732218090002,
+          "per_seed": [
+            0.027902341803687114,
+            0.07673143996013954,
+            0.03238664673642255
+          ]
+        },
+        "messages + guidelines, + all passes - documented, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.21923268560039857,
+          "t_interval": [
+            0.11092541314303955,
+            0.3275399580577576
+          ],
+          "p": 0.01292843069387351,
+          "per_seed": [
+            0.1689088191330344,
+            0.24564025909317383,
+            0.24314897857498752
+          ]
+        },
+        "messages + guidelines, + all passes - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.021092841720644368,
+          "t_interval": [
+            -0.06884841779904347,
+            0.1110341012403322
+          ],
+          "p": 0.4191823473807728,
+          "per_seed": [
+            0.002989536621823552,
+            0.06278026905829592,
+            -0.0024912805181863673
+          ]
+        },
+        "messages + guidelines, + all passes - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.04750041521341969,
+          "t_interval": [
+            -0.0930594785885821,
+            0.18806030901542148
+          ],
+          "p": 0.28314722945988907,
+          "per_seed": [
+            -0.017438963627304405,
+            0.0861983059292476,
+            0.07374190333831587
+          ]
+        },
+        "placement, repaired - documented, text instructions, routing fix all, complete": {
+          "n": 6,
+          "mean": 0.012207274539113114,
+          "t_interval": [
+            -0.009297972596031169,
+            0.033712521674257395
+          ],
+          "p": 0.20433308557898325,
+          "per_seed": [
+            0.01843547583457905,
+            0.002989536621823663,
+            0.017937219730941756,
+            0.025411061285500747,
+            0.03288490284005974,
+            -0.024414549078226266
+          ]
+        },
+        "placement, repaired - documented, text instructions, routing fix all, exact": {
+          "n": 6,
+          "mean": 0.12024580634446105,
+          "t_interval": [
+            0.09536015964509542,
+            0.14513145304382669
+          ],
+          "p": 5.995759956182317e-05,
+          "per_seed": [
+            0.08719481813652219,
+            0.10712506228201296,
+            0.15645241654210262,
+            0.11958146487294469,
+            0.13502740408570008,
+            0.11609367214748378
+          ]
+        },
+        "placement, repaired - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 6,
+          "mean": -0.013619000166085379,
+          "t_interval": [
+            -0.03114523120251348,
+            0.003907230870342721
+          ],
+          "p": 0.10226466886941286,
+          "per_seed": [
+            -0.006477329347284511,
+            -0.01096163428001995,
+            -0.016940707523667164,
+            -0.0004982561036372957,
+            -0.001494768310911776,
+            -0.045341305430991574
+          ]
+        },
+        "placement, repaired - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 6,
+          "mean": -0.055638598239495095,
+          "t_interval": [
+            -0.08617571819522221,
+            -0.02510147828376798
+          ],
+          "p": 0.005416083392049199,
+          "per_seed": [
+            -0.09915296462381662,
+            -0.05231689088191327,
+            -0.012954658694569021,
+            -0.045839561534628814,
+            -0.04882909815645242,
+            -0.07473841554559041
+          ]
+        },
+        "placement, + extra-step - documented, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.014449427005480872,
+          "t_interval": [
+            -0.004844979854382163,
+            0.03374383386534391
+          ],
+          "p": 0.084311981971524,
+          "per_seed": [
+            0.018933731938216347,
+            0.00548081714001003,
+            0.018933731938216236
+          ]
+        },
+        "placement, + extra-step - documented, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.1606045507390799,
+          "t_interval": [
+            0.1080723810753435,
+            0.21313672040281628
+          ],
+          "p": 0.0057295092500130726,
+          "per_seed": [
+            0.1509715994020927,
+            0.14598903836571997,
+            0.18485301444942698
+          ]
+        },
+        "placement, + extra-step - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": -0.010131207440624493,
+          "t_interval": [
+            -0.023013980267087633,
+            0.002751565385838645
+          ],
+          "p": 0.07734480417295786,
+          "per_seed": [
+            -0.005979073243647215,
+            -0.008470353761833582,
+            -0.015944195316392684
+          ]
+        },
+        "placement, + extra-step - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": -0.011127719647899012,
+          "t_interval": [
+            -0.07445018478050276,
+            0.05219474548470474
+          ],
+          "p": 0.5285079437838565,
+          "per_seed": [
+            -0.035376183358246105,
+            -0.013452914798206261,
+            0.015445939212755333
+          ]
+        }
+      },
+      "seeds 0-2": {
+        "documented, text instructions, routing fix all": [
+          0.5550572994519183,
+          0.27802690582959644
+        ],
+        "documented + frequent paths, text instructions, routing fix all": [
+          0.5796379338980236,
+          0.4497591762165753
+        ]
+      }
+    }
+  },
+  "half of the types logged": {
+    "tau": {
+      "documented + frequent paths, text title, routing fix none": 0.3,
+      "documented + frequent paths, text title, routing fix moved": 0.3,
+      "documented + frequent paths, text title, routing fix all": 0.3,
+      "documented + frequent paths, text instructions, routing fix none": 0.4,
+      "documented + frequent paths, text instructions, routing fix moved": 0.3,
+      "documented + frequent paths, text instructions, routing fix all": 0.3,
+      "documented + frequent paths, text guideline, routing fix none": 0.4,
+      "documented + frequent paths, text guideline, routing fix moved": 0.35,
+      "documented + frequent paths, text guideline, routing fix all": 0.3,
+      "ours": 0.45,
+      "unrepaired skills": 0.4
+    },
+    "share sent to mining": {
+      "dev, tau 0.3": 0.9588108287659857,
+      "dev, tau 0.35": 0.8653047666500582,
+      "dev, tau 0.4": 0.6550406909151304,
+      "dev, tau 0.45": 0.39810662680617837,
+      "dev, tau 0.5": 0.19382162431489786,
+      "dev, tau 0.55": 0.072081049659525,
+      "test, tau 0.3": 0.9662846703205448,
+      "test, tau 0.35": 0.8737751204118918,
+      "test, tau 0.4": 0.6553728616508886,
+      "test, tau 0.45": 0.39528317555223386,
+      "test, tau 0.5": 0.1998006975585451,
+      "test, tau 0.55": 0.07091845208437136
+    },
+    "chosen on dev": {
+      "alone": "documented + frequent paths, text guideline, routing fix none",
+      "with mined paths": "documented + frequent paths, text guideline, routing fix none"
+    },
+    "dev": {
+      "alone": {
+        "mined paths": [
+          0.5150307257930576,
+          0.37070254110612855
+        ],
+        "documented + frequent paths, text title, routing fix none": [
+          0.4072413220395283,
+          0.2454741737252948
+        ],
+        "documented + frequent paths, text title, routing fix moved": [
+          0.4223550905165255,
+          0.2609201129380502
+        ],
+        "documented + frequent paths, text title, routing fix all": [
+          0.42185683441288824,
+          0.2733765155289819
+        ],
+        "documented + frequent paths, text instructions, routing fix none": [
+          0.456568676299618,
+          0.26291313735259925
+        ],
+        "documented + frequent paths, text instructions, routing fix moved": [
+          0.3912971267231357,
+          0.24813153961136022
+        ],
+        "documented + frequent paths, text instructions, routing fix all": [
+          0.4095665171898356,
+          0.2600896860986547
+        ],
+        "documented + frequent paths, text guideline, routing fix none": [
+          0.48530144494270055,
+          0.2700548081714001
+        ],
+        "documented + frequent paths, text guideline, routing fix moved": [
+          0.43115761501411726,
+          0.25294801527985383
+        ],
+        "documented + frequent paths, text guideline, routing fix all": [
+          0.4379671150971599,
+          0.27204783258594917
+        ],
+        "ours": [
+          0.5744892874937718,
+          0.438133200465039
+        ],
+        "unrepaired skills": [
+          0.5173559209433649,
+          0.33947849194485963
+        ]
+      },
+      "with mined paths": {
+        "documented + frequent paths, text title, routing fix none": [
+          0.5195150307257931,
+          0.3716990533134031
+        ],
+        "documented + frequent paths, text title, routing fix moved": [
+          0.5181863477827604,
+          0.3721973094170404
+        ],
+        "documented + frequent paths, text title, routing fix all": [
+          0.5178541770470022,
+          0.3721973094170404
+        ],
+        "documented + frequent paths, text instructions, routing fix none": [
+          0.528649725959143,
+          0.3756851021425012
+        ],
+        "documented + frequent paths, text instructions, routing fix moved": [
+          0.5188506892542767,
+          0.3728616508885567
+        ],
+        "documented + frequent paths, text instructions, routing fix all": [
+          0.5165254941039694,
+          0.37136688257764494
+        ],
+        "documented + frequent paths, text guideline, routing fix none": [
+          0.5447600066434147,
+          0.3793389802358412
+        ],
+        "documented + frequent paths, text guideline, routing fix moved": [
+          0.5216741405082213,
+          0.373359906992194
+        ],
+        "documented + frequent paths, text guideline, routing fix all": [
+          0.5203454575651885,
+          0.3726955655206776
+        ],
+        "ours": [
+          0.5922604218568344,
+          0.4512539445274871
+        ],
+        "unrepaired skills": [
+          0.5625311410064773,
+          0.41488124896196643
+        ]
+      },
+      "alone, contrasts": {
+        "mined paths - documented + frequent paths, text title, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.1077894037535293,
+          "t_interval": [
+            0.055257234089792884,
+            0.16032157341726572
+          ],
+          "p": 0.012588230427771949,
+          "per_seed": [
+            0.1320378674638764,
+            0.09815645241654208,
+            0.0931738913801694
+          ]
+        },
+        "mined paths - documented + frequent paths, text title, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.12522836738083376,
+          "t_interval": [
+            0.01196136233730849,
+            0.23849537242435903
+          ],
+          "p": 0.04146157181812346,
+          "per_seed": [
+            0.1704035874439462,
+            0.0792227204783259,
+            0.1260587942202292
+          ]
+        },
+        "mined paths - documented + frequent paths, text title, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.09267563527653212,
+          "t_interval": [
+            -0.017148658986301343,
+            0.20249992953936558
+          ],
+          "p": 0.068188973675584,
+          "per_seed": [
+            0.1320378674638764,
+            0.10114598903836569,
+            0.04484304932735428
+          ]
+        },
+        "mined paths - documented + frequent paths, text title, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.10978242816807841,
+          "t_interval": [
+            0.027193442733316406,
+            0.19237141360284044
+          ],
+          "p": 0.029236692514092822,
+          "per_seed": [
+            0.1444942700548082,
+            0.07822620827105137,
+            0.10662680617837567
+          ]
+        },
+        "mined paths - documented + frequent paths, text title, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.09317389138016936,
+          "t_interval": [
+            0.01369808138353805,
+            0.1726497013768007
+          ],
+          "p": 0.03712658161361081,
+          "per_seed": [
+            0.1285500747384155,
+            0.08470353761833577,
+            0.06626806178375683
+          ]
+        },
+        "mined paths - documented + frequent paths, text title, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.09732602557714666,
+          "t_interval": [
+            -0.010650695487048042,
+            0.20530274664134135
+          ],
+          "p": 0.06051372239276673,
+          "per_seed": [
+            0.13403089187842554,
+            0.04932735426008972,
+            0.10861983059292474
+          ]
+        },
+        "mined paths - documented + frequent paths, text instructions, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.058462049493439604,
+          "t_interval": [
+            0.013760498493424173,
+            0.10316360049345503
+          ],
+          "p": 0.030159496623843443,
+          "per_seed": [
+            0.07872446437468855,
+            0.05231689088191327,
+            0.04434479322371698
+          ]
+        },
+        "mined paths - documented + frequent paths, text instructions, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.10778940375352931,
+          "t_interval": [
+            0.024710308256478908,
+            0.19086849925057972
+          ],
+          "p": 0.03062283924735476,
+          "per_seed": [
+            0.14000996512207275,
+            0.07324364723467863,
+            0.11011459890383657
+          ]
+        },
+        "mined paths - documented + frequent paths, text instructions, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.12373359906992192,
+          "t_interval": [
+            -0.03660149363749139,
+            0.28406869177733524
+          ],
+          "p": 0.07997132645199904,
+          "per_seed": [
+            0.1873442949676133,
+            0.1255605381165919,
+            0.05829596412556054
+          ]
+        },
+        "mined paths - documented + frequent paths, text instructions, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.12257100149476834,
+          "t_interval": [
+            -0.020101988529144174,
+            0.26524399151868083
+          ],
+          "p": 0.06602180078087481,
+          "per_seed": [
+            0.18883906327852518,
+            0.09167912306925763,
+            0.08719481813652219
+          ]
+        },
+        "mined paths - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.10546420860322202,
+          "t_interval": [
+            0.061245062562390845,
+            0.1496833546440532
+          ],
+          "p": 0.00936278541964481,
+          "per_seed": [
+            0.11260587942202288,
+            0.1185849526656701,
+            0.08520179372197306
+          ]
+        },
+        "mined paths - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.11061285500747386,
+          "t_interval": [
+            0.0318146005118692,
+            0.18941110950307855
+          ],
+          "p": 0.026334519392808124,
+          "per_seed": [
+            0.14598903836572003,
+            0.08470353761833588,
+            0.10114598903836569
+          ]
+        },
+        "mined paths - documented + frequent paths, text guideline, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.02972928085035705,
+          "t_interval": [
+            -0.018848274168131226,
+            0.07830683586884532
+          ],
+          "p": 0.1190172472386395,
+          "per_seed": [
+            0.04583956153462876,
+            0.035376183358246105,
+            0.007972097658196287
+          ]
+        },
+        "mined paths - documented + frequent paths, text guideline, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.10064773293472846,
+          "t_interval": [
+            0.02268996506509821,
+            0.17860550080435872
+          ],
+          "p": 0.03091216325478888,
+          "per_seed": [
+            0.1295465869456901,
+            0.06726457399103142,
+            0.10513203786746389
+          ]
+        },
+        "mined paths - documented + frequent paths, text guideline, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.08387311077894037,
+          "t_interval": [
+            -0.04641497645553187,
+            0.2141611980134126
+          ],
+          "p": 0.10937237521790226,
+          "per_seed": [
+            0.12356751370204283,
+            0.10363726955655206,
+            0.02441454907822621
+          ]
+        },
+        "mined paths - documented + frequent paths, text guideline, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.11775452582627473,
+          "t_interval": [
+            -0.0019438573282309357,
+            0.2374529089807804
+          ],
+          "p": 0.05153790429102416,
+          "per_seed": [
+            0.17339312406576984,
+            0.08968609865470856,
+            0.0901843547583458
+          ]
+        },
+        "mined paths - documented + frequent paths, text guideline, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.07706361069589768,
+          "t_interval": [
+            0.014532377787447287,
+            0.13959484360434807
+          ],
+          "p": 0.03377357060717655,
+          "per_seed": [
+            0.09715994020926755,
+            0.08520179372197306,
+            0.04882909815645242
+          ]
+        },
+        "mined paths - documented + frequent paths, text guideline, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.09865470852017938,
+          "t_interval": [
+            0.016003914226717514,
+            0.18130550281364124
+          ],
+          "p": 0.03588450317429621,
+          "per_seed": [
+            0.13353263577478824,
+            0.06726457399103142,
+            0.09516691579471848
+          ]
+        },
+        "ours - documented + frequent paths, text title, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.1672479654542435,
+          "t_interval": [
+            0.15367041988619168,
+            0.18082551102229533
+          ],
+          "p": 0.000355808586249982,
+          "per_seed": [
+            0.17339312406576984,
+            0.16542102640757356,
+            0.16292974588938713
+          ]
+        },
+        "ours - documented + frequent paths, text title, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.19265902673974422,
+          "t_interval": [
+            0.16061303596258436,
+            0.22470501751690408
+          ],
+          "p": 0.0014911586197602438,
+          "per_seed": [
+            0.20727453911310414,
+            0.18784255107125064,
+            0.1828599900348779
+          ]
+        },
+        "ours - documented + frequent paths, text title, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.15213419697724634,
+          "t_interval": [
+            0.07114672988020088,
+            0.2331216640742918
+          ],
+          "p": 0.014964925192874486,
+          "per_seed": [
+            0.17339312406576984,
+            0.16841056302939716,
+            0.11459890383657201
+          ]
+        },
+        "ours - documented + frequent paths, text title, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.17721308752698886,
+          "t_interval": [
+            0.1467855665773396,
+            0.20764060847663812
+          ],
+          "p": 0.0015886677542721786,
+          "per_seed": [
+            0.18136522172396613,
+            0.1868460388639761,
+            0.16342800199302437
+          ]
+        },
+        "ours - documented + frequent paths, text title, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.15263245308088358,
+          "t_interval": [
+            0.11052514030308686,
+            0.1947397658586803
+          ],
+          "p": 0.004085833350104546,
+          "per_seed": [
+            0.16990533134030894,
+            0.15196811160936724,
+            0.13602391629297456
+          ]
+        },
+        "ours - documented + frequent paths, text title, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.16475668493605714,
+          "t_interval": [
+            0.14860275785535504,
+            0.18091061201675923
+          ],
+          "p": 0.0005188710487771206,
+          "per_seed": [
+            0.17090184354758348,
+            0.15794718485301446,
+            0.16542102640757345
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.11792061119415381,
+          "t_interval": [
+            0.10967935360754573,
+            0.12616186878076188
+          ],
+          "p": 0.00026373217168170816,
+          "per_seed": [
+            0.12007972097658198,
+            0.11958146487294474,
+            0.11410064773293471
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.1752200631124398,
+          "t_interval": [
+            0.15631332153995967,
+            0.1941268046849199
+          ],
+          "p": 0.0006283240079080388,
+          "per_seed": [
+            0.1768809167912307,
+            0.18186347782760337,
+            0.16691579471848528
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.18319216077063613,
+          "t_interval": [
+            0.056474670778790176,
+            0.3099096507624821
+          ],
+          "p": 0.02488491173397732,
+          "per_seed": [
+            0.22869955156950672,
+            0.19282511210762338,
+            0.12805181863477827
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.19000166085367878,
+          "t_interval": [
+            0.08611776107481378,
+            0.2938855606325438
+          ],
+          "p": 0.015766759238202515,
+          "per_seed": [
+            0.2257100149476831,
+            0.20029895366218237,
+            0.1439960139511709
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.16492277030393623,
+          "t_interval": [
+            0.11988547637670752,
+            0.20996006423116495
+          ],
+          "p": 0.004004020084422231,
+          "per_seed": [
+            0.1539611360239163,
+            0.18584952665670157,
+            0.1549576482311908
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.17804351436638433,
+          "t_interval": [
+            0.13289863135208718,
+            0.22318839738068147
+          ],
+          "p": 0.0034549115738030925,
+          "per_seed": [
+            0.18285999003487796,
+            0.19332336821126062,
+            0.1579471848530144
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.08918784255107126,
+          "t_interval": [
+            0.05794877864214879,
+            0.12042690645999374
+          ],
+          "p": 0.006561770931481719,
+          "per_seed": [
+            0.08719481813652219,
+            0.10264075734927758,
+            0.07772795216741402
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.16807839229363894,
+          "t_interval": [
+            0.1503855378226272,
+            0.18577124676465068
+          ],
+          "p": 0.0005980117864126133,
+          "per_seed": [
+            0.16641753861484804,
+            0.17588440458395616,
+            0.1619332336821126
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.1433316724796546,
+          "t_interval": [
+            0.03730932395909345,
+            0.24935402100021573
+          ],
+          "p": 0.028306557763264024,
+          "per_seed": [
+            0.16492277030393626,
+            0.17090184354758353,
+            0.09417040358744394
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.1851851851851852,
+          "t_interval": [
+            0.10167387009497975,
+            0.26869650027539066
+          ],
+          "p": 0.010807381080753985,
+          "per_seed": [
+            0.21026407573492778,
+            0.1983059292476333,
+            0.1469855505729945
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.13652217239661188,
+          "t_interval": [
+            0.09422126175768936,
+            0.1788230830355344
+          ],
+          "p": 0.005145861979359621,
+          "per_seed": [
+            0.13851519681116098,
+            0.15246636771300454,
+            0.11858495266567015
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.16608536787908984,
+          "t_interval": [
+            0.1349609431234744,
+            0.19720979263470528
+          ],
+          "p": 0.001891619096439783,
+          "per_seed": [
+            0.17040358744394618,
+            0.17588440458395616,
+            0.15196811160936718
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.11011459890383658,
+          "t_interval": [
+            0.01752394561741108,
+            0.2027052521902621
+          ],
+          "p": 0.03613457719633922,
+          "per_seed": [
+            0.13502740408570008,
+            0.12805181863477827,
+            0.06726457399103142
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.09400431821956486,
+          "t_interval": [
+            0.0686281986874294,
+            0.1193804377517003
+          ],
+          "p": 0.003913156306321643,
+          "per_seed": [
+            0.10413552566018933,
+            0.08370702541106129,
+            0.09417040358744394
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.09500083042683942,
+          "t_interval": [
+            -0.06871920030071947,
+            0.2587208611543983
+          ],
+          "p": 0.12989284398600337,
+          "per_seed": [
+            0.13502740408570008,
+            0.13104135525660188,
+            0.01893373193821629
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.0785583790068095,
+          "t_interval": [
+            0.06863073209531673,
+            0.08848602591830226
+          ],
+          "p": 0.0008615361491516735,
+          "per_seed": [
+            0.07822620827105131,
+            0.08271051320378675,
+            0.07473841554559041
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.09549908653047666,
+          "t_interval": [
+            -0.024977492081320593,
+            0.2159756651422739
+          ],
+          "p": 0.0762632054804985,
+          "per_seed": [
+            0.13153961136023917,
+            0.11459890383657195,
+            0.04035874439461884
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.06610197641587774,
+          "t_interval": [
+            0.0374106790408314,
+            0.09479327379092409
+          ],
+          "p": 0.01002375729485411,
+          "per_seed": [
+            0.06776283009466866,
+            0.0538116591928251,
+            0.07673143996013948
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.060787244643746886,
+          "t_interval": [
+            -0.030327333957493423,
+            0.1519018232449872
+          ],
+          "p": 0.10295734275112056,
+          "per_seed": [
+            0.08171400099651221,
+            0.08221225710014946,
+            0.018435475834578996
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.0765653545922604,
+          "t_interval": [
+            0.07045974405617335,
+            0.08267096512834744
+          ],
+          "p": 0.0003433185838882665,
+          "per_seed": [
+            0.07374190333831587,
+            0.07772795216741402,
+            0.07822620827105131
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.1260587942202292,
+          "t_interval": [
+            -0.08006433227130075,
+            0.3321819207117591
+          ],
+          "p": 0.11915460437655802,
+          "per_seed": [
+            0.19033383158943695,
+            0.1554559043348281,
+            0.03238664673642255
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.09134695233349942,
+          "t_interval": [
+            0.007159618485228517,
+            0.1755342861817703
+          ],
+          "p": 0.04294693989031232,
+          "per_seed": [
+            0.1225710014947683,
+            0.09616342800199301,
+            0.05530642750373693
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.1077894037535293,
+          "t_interval": [
+            -0.0042536942588692755,
+            0.2198325017659279
+          ],
+          "p": 0.05370559058213411,
+          "per_seed": [
+            0.11559541604384654,
+            0.14848031888390628,
+            0.059292476332835076
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.07938880584620495,
+          "t_interval": [
+            0.05462375797791317,
+            0.10415385371449673
+          ],
+          "p": 0.005215300954512549,
+          "per_seed": [
+            0.07972097658196314,
+            0.08918784255107126,
+            0.06925759840558043
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.032054476000664335,
+          "t_interval": [
+            -0.07741586092050187,
+            0.14152481292183056
+          ],
+          "p": 0.3348109219860524,
+          "per_seed": [
+            0.04882909815645242,
+            0.06527154957648229,
+            -0.0179372197309417
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.06942368377345955,
+          "t_interval": [
+            0.05607371095197284,
+            0.08277365659494625
+          ],
+          "p": 0.0019914711843232492,
+          "per_seed": [
+            0.06327852516193322,
+            0.0717488789237668,
+            0.07324364723467863
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.08619830592924765,
+          "t_interval": [
+            -0.1026569651743405,
+            0.27505357703283584
+          ],
+          "p": 0.18851452266128252,
+          "per_seed": [
+            0.1265570503238665,
+            0.13353263577478824,
+            -0.001494768310911776
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.08653047666500581,
+          "t_interval": [
+            0.023693744594592295,
+            0.1493672087354193
+          ],
+          "p": 0.027322959229203202,
+          "per_seed": [
+            0.10712506228201296,
+            0.09417040358744394,
+            0.05829596412556054
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.07938880584620496,
+          "t_interval": [
+            -0.04350501437491576,
+            0.20228262606732567
+          ],
+          "p": 0.10873308306825445,
+          "per_seed": [
+            0.10014947683109121,
+            0.11509715994020925,
+            0.022919780767314435
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.06743065935891046,
+          "t_interval": [
+            0.056903831164461294,
+            0.07795748755335963
+          ],
+          "p": 0.0013138660868925486,
+          "per_seed": [
+            0.06726457399103136,
+            0.0717488789237668,
+            0.06327852516193322
+          ]
+        }
+      },
+      "with mined paths, contrasts": {
+        "ours - documented + frequent paths, text title, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.07274539113104132,
+          "t_interval": [
+            0.045599704355786405,
+            0.09989107790629624
+          ],
+          "p": 0.00743792170010763,
+          "per_seed": [
+            0.06078724464374685,
+            0.07523667164922765,
+            0.08221225710014946
+          ]
+        },
+        "ours - documented + frequent paths, text title, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.07955489121408404,
+          "t_interval": [
+            0.010759288374917284,
+            0.1483504940532508
+          ],
+          "p": 0.03810024838268592,
+          "per_seed": [
+            0.05929247633283513,
+            0.1111111111111111,
+            0.0682610861983059
+          ]
+        },
+        "ours - documented + frequent paths, text title, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.07407407407407403,
+          "t_interval": [
+            0.04900162865656431,
+            0.09914651949158375
+          ],
+          "p": 0.006131680997283288,
+          "per_seed": [
+            0.06278026905829592,
+            0.07722969606377672,
+            0.08221225710014946
+          ]
+        },
+        "ours - documented + frequent paths, text title, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.07905663511044676,
+          "t_interval": [
+            0.008328524574392579,
+            0.14978474564650096
+          ],
+          "p": 0.040618909762334045,
+          "per_seed": [
+            0.058794220229197836,
+            0.11160936721474835,
+            0.06676631788739412
+          ]
+        },
+        "ours - documented + frequent paths, text title, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.07440624480983223,
+          "t_interval": [
+            0.04711047707456428,
+            0.10170201254510017
+          ],
+          "p": 0.007191093460584987,
+          "per_seed": [
+            0.06228201295465874,
+            0.07722969606377672,
+            0.08370702541106123
+          ]
+        },
+        "ours - documented + frequent paths, text title, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.07905663511044676,
+          "t_interval": [
+            0.009299067043083517,
+            0.14881420317781002
+          ],
+          "p": 0.03957664491187967,
+          "per_seed": [
+            0.058794220229197836,
+            0.1111111111111111,
+            0.06726457399103136
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.06361069589769142,
+          "t_interval": [
+            0.03671067649910387,
+            0.09051071529627897
+          ],
+          "p": 0.009522138460317003,
+          "per_seed": [
+            0.0717488789237668,
+            0.06776283009466866,
+            0.05132037867463879
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.07556884238498589,
+          "t_interval": [
+            0.03496176897805479,
+            0.116175915791917
+          ],
+          "p": 0.01524147745590043,
+          "per_seed": [
+            0.08320876930742405,
+            0.0866965620328849,
+            0.05680119581464871
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.07340973260255768,
+          "t_interval": [
+            0.04673849144268273,
+            0.10008097376243262
+          ],
+          "p": 0.007054913660125828,
+          "per_seed": [
+            0.06128550074738415,
+            0.07722969606377672,
+            0.08171400099651216
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.07839229363893041,
+          "t_interval": [
+            0.0052679892378433985,
+            0.15151659804001744
+          ],
+          "p": 0.04392696810355849,
+          "per_seed": [
+            0.0577977080219233,
+            0.11210762331838564,
+            0.06527154957648229
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.07573492775286494,
+          "t_interval": [
+            0.04362525883883629,
+            0.1078445966668936
+          ],
+          "p": 0.009570550756642385,
+          "per_seed": [
+            0.06128550074738415,
+            0.07972097658196309,
+            0.0861983059292476
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.0798870619498422,
+          "t_interval": [
+            0.006407461832894187,
+            0.15336666206679023
+          ],
+          "p": 0.04278749121823414,
+          "per_seed": [
+            0.05829596412556054,
+            0.11360239162929742,
+            0.06776283009466866
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.04750041521341967,
+          "t_interval": [
+            0.012179707118294643,
+            0.08282112330854469
+          ],
+          "p": 0.0285922331289555,
+          "per_seed": [
+            0.052815146985550565,
+            0.058295964125560484,
+            0.03139013452914796
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.0719149642916459,
+          "t_interval": [
+            0.030375416543120648,
+            0.11345451204017115
+          ],
+          "p": 0.017549368211915387,
+          "per_seed": [
+            0.07673143996013954,
+            0.08570004982561036,
+            0.053313403089187805
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.07058628134861318,
+          "t_interval": [
+            0.06005945315416402,
+            0.08111310954306233
+          ],
+          "p": 0.001199223423343574,
+          "per_seed": [
+            0.07473841554559046,
+            0.07075236671649221,
+            0.06626806178375688
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.07789403753529313,
+          "t_interval": [
+            0.018465483929649612,
+            0.13732259114093665
+          ],
+          "p": 0.030032705709839545,
+          "per_seed": [
+            0.06826108619830595,
+            0.10513203786746383,
+            0.06028898854010961
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.0719149642916459,
+          "t_interval": [
+            0.04464727381503641,
+            0.09918265476825538
+          ],
+          "p": 0.007676482855128825,
+          "per_seed": [
+            0.059292476332835076,
+            0.07722969606377672,
+            0.0792227204783259
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.07855837900680951,
+          "t_interval": [
+            0.00570694049269882,
+            0.1514098175209202
+          ],
+          "p": 0.04344843298766083,
+          "per_seed": [
+            0.0577977080219233,
+            0.11210762331838564,
+            0.06576980568011959
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.04301611028068423,
+          "t_interval": [
+            -0.005655963905150364,
+            0.09168818446651883
+          ],
+          "p": 0.06271935693553886,
+          "per_seed": [
+            0.020926756352765308,
+            0.0498256103637269,
+            0.058295964125560484
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.04318219564856337,
+          "t_interval": [
+            -0.03233327372422153,
+            0.11869766502134826
+          ],
+          "p": 0.13301538067090043,
+          "per_seed": [
+            0.012456402590931781,
+            0.07324364723467863,
+            0.04384653712007969
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.04434479322371695,
+          "t_interval": [
+            -0.0024442764281518634,
+            0.09113386287558575
+          ],
+          "p": 0.055203118143433115,
+          "per_seed": [
+            0.02291978076731438,
+            0.051818634778275974,
+            0.058295964125560484
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.04268393954492609,
+          "t_interval": [
+            -0.03405906781596472,
+            0.1194269469058169
+          ],
+          "p": 0.13909006904413873,
+          "per_seed": [
+            0.011958146487294485,
+            0.07374190333831587,
+            0.04235176880916791
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.044676963959475145,
+          "t_interval": [
+            -0.004214944350230718,
+            0.09356887226918101
+          ],
+          "p": 0.0590205704962828,
+          "per_seed": [
+            0.022421524663677195,
+            0.051818634778275974,
+            0.05979073243647226
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.04268393954492609,
+          "t_interval": [
+            -0.033437710820547216,
+            0.11880558991039938
+          ],
+          "p": 0.13728754053692163,
+          "per_seed": [
+            0.011958146487294485,
+            0.07324364723467863,
+            0.04285002491280515
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.03388141504733433,
+          "t_interval": [
+            0.01482669956541761,
+            0.052936130529251044
+          ],
+          "p": 0.016659046311842774,
+          "per_seed": [
+            0.03188839063278526,
+            0.04235176880916791,
+            0.02740408570004982
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.039196146819465205,
+          "t_interval": [
+            0.01788933115760581,
+            0.0605029624813246
+          ],
+          "p": 0.015589378084212764,
+          "per_seed": [
+            0.036372695565520696,
+            0.04882909815645242,
+            0.0323866467364225
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.04368045175220059,
+          "t_interval": [
+            -0.004770790883443621,
+            0.0921316943878448
+          ],
+          "p": 0.060492564557162724,
+          "per_seed": [
+            0.021425012456402603,
+            0.051818634778275974,
+            0.05779770802192319
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.042019598073409735,
+          "t_interval": [
+            -0.03661647320473866,
+            0.12065566935155814
+          ],
+          "p": 0.1482350496379791,
+          "per_seed": [
+            0.01096163428001995,
+            0.07424015944195317,
+            0.04085700049825608
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.04600564690250786,
+          "t_interval": [
+            -0.007794391894667248,
+            0.09980568569968296
+          ],
+          "p": 0.0665778566232836,
+          "per_seed": [
+            0.021425012456402603,
+            0.05430991529646234,
+            0.06228201295465863
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.043514366384321525,
+          "t_interval": [
+            -0.03632045530974131,
+            0.12334918807838435
+          ],
+          "p": 0.14365365645494535,
+          "per_seed": [
+            0.01145989038365719,
+            0.07573492775286494,
+            0.04334828101644245
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.017771134363062584,
+          "t_interval": [
+            -0.015448515565344694,
+            0.05099078429146986
+          ],
+          "p": 0.14797142184667225,
+          "per_seed": [
+            0.012954658694569021,
+            0.03288490284005974,
+            0.007473841554558991
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.035542268726125224,
+          "t_interval": [
+            0.009072830524653026,
+            0.06201170692759742
+          ],
+          "p": 0.0286765195533063,
+          "per_seed": [
+            0.029895366218236186,
+            0.047832585949177886,
+            0.028898854010961594
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.0408570004982561,
+          "t_interval": [
+            0.027468830251575226,
+            0.054245170744936975
+          ],
+          "p": 0.00575013981637664,
+          "per_seed": [
+            0.03487792725460892,
+            0.04534130543099146,
+            0.04235176880916791
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.04152134196977245,
+          "t_interval": [
+            -0.016696161386291083,
+            0.09973884532583599
+          ],
+          "p": 0.09180333695369526,
+          "per_seed": [
+            0.021425012456402603,
+            0.06726457399103136,
+            0.0358744394618834
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.04218568344128881,
+          "t_interval": [
+            -0.006956259697307739,
+            0.09132762657988536
+          ],
+          "p": 0.06611335436007637,
+          "per_seed": [
+            0.019431988041853532,
+            0.051818634778275974,
+            0.05530642750373693
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.04218568344128883,
+          "t_interval": [
+            -0.03643090336711307,
+            0.12080227024969073
+          ],
+          "p": 0.1472572121869226,
+          "per_seed": [
+            0.01096163428001995,
+            0.07424015944195317,
+            0.041355256601893375
+          ]
+        }
+      }
+    },
+    "test": {
+      "alone": {
+        "mined paths": [
+          0.5140342135857832,
+          0.3702042850024913
+        ],
+        "documented + frequent paths, text title, routing fix none": [
+          0.40740740740740744,
+          0.258761003155622
+        ],
+        "documented + frequent paths, text title, routing fix moved": [
+          0.4285002491280518,
+          0.2795216741405082
+        ],
+        "documented + frequent paths, text title, routing fix all": [
+          0.4206942368377346,
+          0.28649725959143
+        ],
+        "documented + frequent paths, text instructions, routing fix none": [
+          0.46420860322205615,
+          0.2785251619332337
+        ],
+        "documented + frequent paths, text instructions, routing fix moved": [
+          0.40142833416376017,
+          0.2615844544095665
+        ],
+        "documented + frequent paths, text instructions, routing fix all": [
+          0.408403919614682,
+          0.27088523501079553
+        ],
+        "documented + frequent paths, text guideline, routing fix none": [
+          0.4833084205281515,
+          0.28716160106294636
+        ],
+        "documented + frequent paths, text guideline, routing fix moved": [
+          0.4318219564856336,
+          0.2665670154459392
+        ],
+        "documented + frequent paths, text guideline, routing fix all": [
+          0.43414715163594086,
+          0.2851685766483973
+        ],
+        "ours": [
+          0.5719980069755854,
+          0.4452748712838399
+        ],
+        "unrepaired skills": [
+          0.5050656037203123,
+          0.3334994187012124
+        ]
+      },
+      "with mined paths": {
+        "documented + frequent paths, text title, routing fix none": [
+          0.515861152632453,
+          0.3702042850024913
+        ],
+        "documented + frequent paths, text title, routing fix moved": [
+          0.5155289818966948,
+          0.37020428500249125
+        ],
+        "documented + frequent paths, text title, routing fix all": [
+          0.5148646404251785,
+          0.3698721142667331
+        ],
+        "documented + frequent paths, text instructions, routing fix none": [
+          0.5271549576482312,
+          0.37335990699219396
+        ],
+        "documented + frequent paths, text instructions, routing fix moved": [
+          0.5151968111609367,
+          0.369706028898854
+        ],
+        "documented + frequent paths, text instructions, routing fix all": [
+          0.5143663843215412,
+          0.3693738581630958
+        ],
+        "documented + frequent paths, text guideline, routing fix none": [
+          0.5399435309749211,
+          0.37884072413220393
+        ],
+        "documented + frequent paths, text guideline, routing fix moved": [
+          0.5168576648397276,
+          0.369706028898854
+        ],
+        "documented + frequent paths, text guideline, routing fix all": [
+          0.5161933233682112,
+          0.3698721142667331
+        ],
+        "ours": [
+          0.58578309250955,
+          0.4580634446105298
+        ],
+        "unrepaired skills": [
+          0.5583790068095,
+          0.41604384653712007
+        ]
+      },
+      "alone, contrasts": {
+        "mined paths - documented + frequent paths, text title, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.10662680617837571,
+          "t_interval": [
+            0.07332271564021242,
+            0.139930896716539
+          ],
+          "p": 0.005228454156864197,
+          "per_seed": [
+            0.11758844045839562,
+            0.09167912306925763,
+            0.11061285500747386
+          ]
+        },
+        "mined paths - documented + frequent paths, text title, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.1114432818468693,
+          "t_interval": [
+            0.004614814073893178,
+            0.2182717496198454
+          ],
+          "p": 0.046221431904787294,
+          "per_seed": [
+            0.14598903836571997,
+            0.06327852516193327,
+            0.12506228201295466
+          ]
+        },
+        "mined paths - documented + frequent paths, text title, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.08553396445773132,
+          "t_interval": [
+            0.03473646700927943,
+            0.1363314619061832
+          ],
+          "p": 0.01852402553237905,
+          "per_seed": [
+            0.10762331838565026,
+            0.08171400099651227,
+            0.06726457399103142
+          ]
+        },
+        "mined paths - documented + frequent paths, text title, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.09068261086198308,
+          "t_interval": [
+            0.018606359645578455,
+            0.1627588620783877
+          ],
+          "p": 0.032471350917887803,
+          "per_seed": [
+            0.11808669656203286,
+            0.06028898854010967,
+            0.0936721474838067
+          ]
+        },
+        "mined paths - documented + frequent paths, text title, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.09333997674804854,
+          "t_interval": [
+            0.04531749118096271,
+            0.14136246231513439
+          ],
+          "p": 0.01399866963842142,
+          "per_seed": [
+            0.11559541604384654,
+            0.08071748878923773,
+            0.08370702541106134
+          ]
+        },
+        "mined paths - documented + frequent paths, text title, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.08370702541106129,
+          "t_interval": [
+            -0.009147984311364377,
+            0.17656203513348695
+          ],
+          "p": 0.0604990705180898,
+          "per_seed": [
+            0.10961634280019927,
+            0.040857000498256135,
+            0.10064773293472845
+          ]
+        },
+        "mined paths - documented + frequent paths, text instructions, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.04982561036372698,
+          "t_interval": [
+            0.020094152711361696,
+            0.07955706801609226
+          ],
+          "p": 0.01869566004537115,
+          "per_seed": [
+            0.06327852516193322,
+            0.040358744394618895,
+            0.045839561534628814
+          ]
+        },
+        "mined paths - documented + frequent paths, text instructions, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.09167912306925759,
+          "t_interval": [
+            0.017404602682990766,
+            0.1659536434555244
+          ],
+          "p": 0.03367350767589984,
+          "per_seed": [
+            0.11908320876930739,
+            0.05979073243647237,
+            0.09616342800199301
+          ]
+        },
+        "mined paths - documented + frequent paths, text instructions, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.11260587942202294,
+          "t_interval": [
+            0.016699248022248633,
+            0.20851251082179723
+          ],
+          "p": 0.037021191748617684,
+          "per_seed": [
+            0.15346287992027902,
+            0.10762331838565026,
+            0.07673143996013954
+          ]
+        },
+        "mined paths - documented + frequent paths, text instructions, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.10861983059292478,
+          "t_interval": [
+            -0.006156482475419889,
+            0.22339614366126945
+          ],
+          "p": 0.05535310073754995,
+          "per_seed": [
+            0.1619332336821126,
+            0.08021923268560044,
+            0.08370702541106129
+          ]
+        },
+        "mined paths - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.10563029397110117,
+          "t_interval": [
+            0.07928655609521071,
+            0.13197403184699164
+          ],
+          "p": 0.003342899072659528,
+          "per_seed": [
+            0.09616342800199301,
+            0.11709018435475838,
+            0.10363726955655211
+          ]
+        },
+        "mined paths - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.09931904999169573,
+          "t_interval": [
+            0.052279624102978685,
+            0.14635847588041279
+          ],
+          "p": 0.011900886259745754,
+          "per_seed": [
+            0.11808669656203286,
+            0.08021923268560044,
+            0.09965122072745392
+          ]
+        },
+        "mined paths - documented + frequent paths, text guideline, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.03072579305763166,
+          "t_interval": [
+            0.02786736241172603,
+            0.03358422370353729
+          ],
+          "p": 0.0004671669500768973,
+          "per_seed": [
+            0.03139013452914802,
+            0.029397110114598946,
+            0.03139013452914802
+          ]
+        },
+        "mined paths - documented + frequent paths, text guideline, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.08304268393954495,
+          "t_interval": [
+            0.013714691023108683,
+            0.1523706768559812
+          ],
+          "p": 0.03564711324415684,
+          "per_seed": [
+            0.09965122072745392,
+            0.05082212257100155,
+            0.09865470852017938
+          ]
+        },
+        "mined paths - documented + frequent paths, text guideline, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.08221225710014951,
+          "t_interval": [
+            0.006436883455080852,
+            0.15798763074521815
+          ],
+          "p": 0.042954130882442806,
+          "per_seed": [
+            0.11410064773293477,
+            0.0792227204783259,
+            0.05331340308918786
+          ]
+        },
+        "mined paths - documented + frequent paths, text guideline, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.10363726955655209,
+          "t_interval": [
+            -0.010536820025566523,
+            0.2178113591386707
+          ],
+          "p": 0.05974393602582823,
+          "per_seed": [
+            0.15595416043846536,
+            0.06975585450921779,
+            0.08520179372197312
+          ]
+        },
+        "mined paths - documented + frequent paths, text guideline, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.07988706194984226,
+          "t_interval": [
+            0.07378145141375517,
+            0.08599267248592934
+          ],
+          "p": 0.000315374969231315,
+          "per_seed": [
+            0.07872446437468861,
+            0.0827105132037868,
+            0.07822620827105137
+          ]
+        },
+        "mined paths - documented + frequent paths, text guideline, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.08503570835409402,
+          "t_interval": [
+            0.019806471326566294,
+            0.15026494538162175
+          ],
+          "p": 0.030344767319413747,
+          "per_seed": [
+            0.10662680617837567,
+            0.05580468360737423,
+            0.09267563527653216
+          ]
+        },
+        "ours - documented + frequent paths, text title, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.16459059956817804,
+          "t_interval": [
+            0.12824382457839237,
+            0.2009373745579637
+          ],
+          "p": 0.0026238392253859297,
+          "per_seed": [
+            0.18136522172396613,
+            0.15445939212755355,
+            0.1579471848530144
+          ]
+        },
+        "ours - documented + frequent paths, text title, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.1865138681282179,
+          "t_interval": [
+            0.12574700068996092,
+            0.2472807355664749
+          ],
+          "p": 0.0056849039856850725,
+          "per_seed": [
+            0.21375186846038863,
+            0.16641753861484804,
+            0.17937219730941706
+          ]
+        },
+        "ours - documented + frequent paths, text title, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.14349775784753363,
+          "t_interval": [
+            0.07291419704470439,
+            0.21408131865036287
+          ],
+          "p": 0.012818314000384985,
+          "per_seed": [
+            0.17140009965122077,
+            0.1444942700548082,
+            0.11459890383657195
+          ]
+        },
+        "ours - documented + frequent paths, text title, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.16575319714333167,
+          "t_interval": [
+            0.1184539427600704,
+            0.21305245152659294
+          ],
+          "p": 0.00436976662549576,
+          "per_seed": [
+            0.1858495266567015,
+            0.16342800199302443,
+            0.1479820627802691
+          ]
+        },
+        "ours - documented + frequent paths, text title, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.15130377013785087,
+          "t_interval": [
+            0.08896884243452775,
+            0.213638697841174
+          ],
+          "p": 0.009044151053514556,
+          "per_seed": [
+            0.17937219730941706,
+            0.14349775784753366,
+            0.13104135525660188
+          ]
+        },
+        "ours - documented + frequent paths, text title, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.1587776116924099,
+          "t_interval": [
+            0.11650689227183586,
+            0.20104833111298392
+          ],
+          "p": 0.0038066489369689214,
+          "per_seed": [
+            0.17737917289486793,
+            0.1439960139511709,
+            0.15495764823119085
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.1077894037535293,
+          "t_interval": [
+            0.06453349897213984,
+            0.15104530853491877
+          ],
+          "p": 0.008587048502122567,
+          "per_seed": [
+            0.12705530642750373,
+            0.10313901345291482,
+            0.09317389138016935
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.1667497093506062,
+          "t_interval": [
+            0.12083095381942278,
+            0.21266846488178964
+          ],
+          "p": 0.0040711678837856416,
+          "per_seed": [
+            0.18684603886397605,
+            0.16292974588938713,
+            0.1504733432984554
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.17056967281182525,
+          "t_interval": [
+            0.054840732573031806,
+            0.2862986130506187
+          ],
+          "p": 0.023975455578258965,
+          "per_seed": [
+            0.21723966118584953,
+            0.17040358744394618,
+            0.12406576980568007
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.18369041687427337,
+          "t_interval": [
+            0.06981639112130814,
+            0.2975644426272386
+          ],
+          "p": 0.020134057089711836,
+          "per_seed": [
+            0.22969606377678126,
+            0.1833582461385152,
+            0.13801694070752368
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.1635940873609035,
+          "t_interval": [
+            0.126849075367178,
+            0.200339099354629
+          ],
+          "p": 0.0027140518395196243,
+          "per_seed": [
+            0.15994020926756353,
+            0.1798704534130543,
+            0.15097159940209265
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.17438963627304435,
+          "t_interval": [
+            0.13033246567046466,
+            0.21844680687562404
+          ],
+          "p": 0.003429891764354043,
+          "per_seed": [
+            0.1858495266567015,
+            0.1833582461385152,
+            0.1539611360239163
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.08868958644743398,
+          "t_interval": [
+            0.06693215944370925,
+            0.1104470134511587
+          ],
+          "p": 0.0032350855074961015,
+          "per_seed": [
+            0.09516691579471853,
+            0.09217737917289487,
+            0.07872446437468855
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.15811327022089355,
+          "t_interval": [
+            0.13806600969870012,
+            0.178160530743087
+          ],
+          "p": 0.0008672326062190244,
+          "per_seed": [
+            0.16741405082212257,
+            0.1539611360239163,
+            0.15296462381664178
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.14017605048995183,
+          "t_interval": [
+            0.04417096459073337,
+            0.23618113638917027
+          ],
+          "p": 0.024413701292965693,
+          "per_seed": [
+            0.17787742899850528,
+            0.14200298953662183,
+            0.1006477329347284
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.1787078558379007,
+          "t_interval": [
+            0.07337410476773955,
+            0.28404160690806185
+          ],
+          "p": 0.018253896220748685,
+          "per_seed": [
+            0.223716990533134,
+            0.17289486796213255,
+            0.13951170901843551
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.13785085533964458,
+          "t_interval": [
+            0.11115090969667114,
+            0.16455080098261804
+          ],
+          "p": 0.0020202800977937798,
+          "per_seed": [
+            0.14250124564025912,
+            0.14549078226208273,
+            0.1255605381165919
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.16010629463544263,
+          "t_interval": [
+            0.12597676439333674,
+            0.1942358248775485
+          ],
+          "p": 0.0024455458535584482,
+          "per_seed": [
+            0.17438963627304432,
+            0.158943697060289,
+            0.14698555057299456
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.0976581963129048,
+          "t_interval": [
+            -0.003223045972353372,
+            0.19853943859816298
+          ],
+          "p": 0.05309221486131112,
+          "per_seed": [
+            0.12705530642750368,
+            0.11459890383657201,
+            0.051320378674638734
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.07473841554559042,
+          "t_interval": [
+            0.02890871465440918,
+            0.12056811643677166
+          ],
+          "p": 0.019712528849063365,
+          "per_seed": [
+            0.09516691579471848,
+            0.059292476332835076,
+            0.06975585450921773
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.07656535459226042,
+          "t_interval": [
+            -0.07180998176572732,
+            0.22494069095024816
+          ],
+          "p": 0.15656415037703572,
+          "per_seed": [
+            0.11709018435475832,
+            0.10463378176382665,
+            0.007972097658196287
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.0539777445607042,
+          "t_interval": [
+            0.01773649609282591,
+            0.0902189930285825
+          ],
+          "p": 0.023495512369131777,
+          "per_seed": [
+            0.06726457399103136,
+            0.05630293971101147,
+            0.03836571998006977
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.08437136688257764,
+          "t_interval": [
+            -0.04733181386474471,
+            0.21607454762989997
+          ],
+          "p": 0.11027407676303597,
+          "per_seed": [
+            0.1250622820129546,
+            0.10363726955655211,
+            0.02441454907822621
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.047002159109782414,
+          "t_interval": [
+            0.019538530612534733,
+            0.0744657876070301
+          ],
+          "p": 0.017947013961682634,
+          "per_seed": [
+            0.05879422022919778,
+            0.036870951669157936,
+            0.04534130543099152
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.04085700049825608,
+          "t_interval": [
+            -0.07657154355313996,
+            0.1582855445496521
+          ],
+          "p": 0.27307325918690956,
+          "per_seed": [
+            0.07274539113104128,
+            0.06327852516193327,
+            -0.013452914798206317
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.054974256767978714,
+          "t_interval": [
+            0.020889643672216865,
+            0.08905886986374056
+          ],
+          "p": 0.0201395285790409,
+          "per_seed": [
+            0.0682610861983059,
+            0.05580468360737417,
+            0.04085700049825608
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.10363726955655204,
+          "t_interval": [
+            -0.08611629620905815,
+            0.29339083532216226
+          ],
+          "p": 0.14318849701288636,
+          "per_seed": [
+            0.16292974588938708,
+            0.13054309915296464,
+            0.017438963627304405
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.0719149642916459,
+          "t_interval": [
+            -0.031236368189532224,
+            0.17506629677282404
+          ],
+          "p": 0.09548131644497349,
+          "per_seed": [
+            0.1111111111111111,
+            0.07623318385650224,
+            0.028400597907324354
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.09666168410563027,
+          "t_interval": [
+            -0.023717364922644993,
+            0.21704073313390554
+          ],
+          "p": 0.07453111916095002,
+          "per_seed": [
+            0.10563029397110107,
+            0.14000996512207275,
+            0.04434479322371698
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.06261418369041687,
+          "t_interval": [
+            0.02176261932673946,
+            0.10346574805409428
+          ],
+          "p": 0.02222938192919012,
+          "per_seed": [
+            0.06726457399103136,
+            0.07623318385650224,
+            0.04434479322371698
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.021757183192160762,
+          "t_interval": [
+            -0.086020720417755,
+            0.12953508680207654
+          ],
+          "p": 0.47664855393866984,
+          "per_seed": [
+            0.04085700049825608,
+            0.052316890881913325,
+            -0.027902341803687114
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.046337817638266075,
+          "t_interval": [
+            0.03944639091985769,
+            0.05322924435667446
+          ],
+          "p": 0.001192606268085379,
+          "per_seed": [
+            0.04882909815645242,
+            0.04683607374190335,
+            0.04334828101644245
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.07324364723467862,
+          "t_interval": [
+            -0.09925530063548259,
+            0.2457425951048398
+          ],
+          "p": 0.20923920542036864,
+          "per_seed": [
+            0.12356751370204283,
+            0.10214250124564028,
+            -0.0059790732436472704
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.0669324032552732,
+          "t_interval": [
+            -0.026550188234828895,
+            0.1604149947453753
+          ],
+          "p": 0.09118678203320103,
+          "per_seed": [
+            0.10513203786746386,
+            0.06576980568011959,
+            0.029895366218236186
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.07091845208437136,
+          "t_interval": [
+            -0.042995926705859236,
+            0.18483283087460195
+          ],
+          "p": 0.11568043466967266,
+          "per_seed": [
+            0.08819133034379667,
+            0.10563029397110119,
+            0.018933731938216236
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.04833084205281515,
+          "t_interval": [
+            0.02423467860530824,
+            0.07242700550032205
+          ],
+          "p": 0.013162352588080876,
+          "per_seed": [
+            0.05580468360737417,
+            0.05181863477827603,
+            0.03736920777279523
+          ]
+        }
+      },
+      "with mined paths, contrasts": {
+        "ours - documented + frequent paths, text title, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.06992193987709687,
+          "t_interval": [
+            0.044485520569964104,
+            0.09535835918422964
+          ],
+          "p": 0.00707271012629426,
+          "per_seed": [
+            0.059292476332835076,
+            0.07075236671649232,
+            0.0797209765819632
+          ]
+        },
+        "ours - documented + frequent paths, text title, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.08785915960803851,
+          "t_interval": [
+            0.0345885254989421,
+            0.14112979371713494
+          ],
+          "p": 0.01928513156136554,
+          "per_seed": [
+            0.07473841554559041,
+            0.11260587942202288,
+            0.07623318385650224
+          ]
+        },
+        "ours - documented + frequent paths, text title, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.07025411061285507,
+          "t_interval": [
+            0.04417337837029851,
+            0.09633484285541162
+          ],
+          "p": 0.007362185389007033,
+          "per_seed": [
+            0.059292476332835076,
+            0.07125062282012962,
+            0.0802192326856005
+          ]
+        },
+        "ours - documented + frequent paths, text title, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.08785915960803853,
+          "t_interval": [
+            0.03349259021324914,
+            0.14222572900282793
+          ],
+          "p": 0.020062831539698955,
+          "per_seed": [
+            0.07424015944195317,
+            0.11310413552566018,
+            0.07623318385650224
+          ]
+        },
+        "ours - documented + frequent paths, text title, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.07091845208437138,
+          "t_interval": [
+            0.04424721092449621,
+            0.09758969324424654
+          ],
+          "p": 0.007553580282246253,
+          "per_seed": [
+            0.05979073243647226,
+            0.07174887892376691,
+            0.08121574489287497
+          ]
+        },
+        "ours - documented + frequent paths, text title, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.08819133034379668,
+          "t_interval": [
+            0.03349232651779322,
+            0.14289033416980015
+          ],
+          "p": 0.02015343441729897,
+          "per_seed": [
+            0.07473841554559041,
+            0.11360239162929742,
+            0.07623318385650224
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.058628134861318716,
+          "t_interval": [
+            0.047814158665971405,
+            0.06944211105666603
+          ],
+          "p": 0.0018326979649596813,
+          "per_seed": [
+            0.05979073243647226,
+            0.06228201295465874,
+            0.053811659192825156
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.08470353761833582,
+          "t_interval": [
+            0.04825854688303893,
+            0.12114852835363271
+          ],
+          "p": 0.00985245702332569,
+          "per_seed": [
+            0.0931738913801694,
+            0.0931738913801694,
+            0.06776283009466866
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.07058628134861318,
+          "t_interval": [
+            0.04582123348032141,
+            0.09535132921690495
+          ],
+          "p": 0.006583544916635859,
+          "per_seed": [
+            0.06078724464374685,
+            0.07025411061285503,
+            0.08071748878923768
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.08835741571167577,
+          "t_interval": [
+            0.03404723343946866,
+            0.14266759798388287
+          ],
+          "p": 0.019803941180393147,
+          "per_seed": [
+            0.07573492775286494,
+            0.11360239162929742,
+            0.07573492775286494
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.07141670818800867,
+          "t_interval": [
+            0.0441771239107355,
+            0.09865629246528185
+          ],
+          "p": 0.0077668691557055336,
+          "per_seed": [
+            0.060288988540109556,
+            0.07174887892376691,
+            0.08221225710014957
+          ]
+        },
+        "ours - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.08868958644743397,
+          "t_interval": [
+            0.03401859747798051,
+            0.14336057541688743
+          ],
+          "p": 0.01991452595650161,
+          "per_seed": [
+            0.07573492775286494,
+            0.11410064773293471,
+            0.07623318385650224
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.045839561534628835,
+          "t_interval": [
+            0.023117734692382298,
+            0.06856138837687537
+          ],
+          "p": 0.013013393611228812,
+          "per_seed": [
+            0.03936223218734425,
+            0.056302939711011524,
+            0.04185351270553073
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.07922272047832585,
+          "t_interval": [
+            0.05207703370307091,
+            0.1063684072535808
+          ],
+          "p": 0.006282347053375118,
+          "per_seed": [
+            0.08171400099651221,
+            0.08868958644743397,
+            0.06726457399103136
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.0689254276698223,
+          "t_interval": [
+            0.05963552807062889,
+            0.07821532726901571
+          ],
+          "p": 0.0009798325042420723,
+          "per_seed": [
+            0.06676631788739407,
+            0.06676631788739418,
+            0.07324364723467869
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.08835741571167578,
+          "t_interval": [
+            0.04594197443177064,
+            0.13077285699158092
+          ],
+          "p": 0.012220008531510618,
+          "per_seed": [
+            0.08420528151469853,
+            0.10712506228201296,
+            0.07374190333831587
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.0695897691413387,
+          "t_interval": [
+            0.04501100509711437,
+            0.09416853318556304
+          ],
+          "p": 0.006671045593047245,
+          "per_seed": [
+            0.05879422022919778,
+            0.07174887892376691,
+            0.07822620827105142
+          ]
+        },
+        "ours - documented + frequent paths, text guideline, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.08819133034379668,
+          "t_interval": [
+            0.03243819198728041,
+            0.14394446870031297
+          ],
+          "p": 0.02091326126827543,
+          "per_seed": [
+            0.07473841554559041,
+            0.11410064773293471,
+            0.07573492775286494
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.04251785417704701,
+          "t_interval": [
+            0.023289728539722727,
+            0.06174597981437129
+          ],
+          "p": 0.01086760370093211,
+          "per_seed": [
+            0.03388141504733433,
+            0.04484304932735428,
+            0.04882909815645242
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.045839561534628794,
+          "t_interval": [
+            0.004103782176062734,
+            0.08757534089319485
+          ],
+          "p": 0.0419784718915568,
+          "per_seed": [
+            0.03139013452914796,
+            0.06427503736920775,
+            0.04185351270553067
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.04285002491280521,
+          "t_interval": [
+            0.02293053663257345,
+            0.06276951319303696
+          ],
+          "p": 0.011472485612407279,
+          "per_seed": [
+            0.03388141504733433,
+            0.045341305430991574,
+            0.04932735426008972
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.045839561534628814,
+          "t_interval": [
+            0.0028917005314902863,
+            0.08878742253776734
+          ],
+          "p": 0.04429016173106765,
+          "per_seed": [
+            0.03089187842551072,
+            0.06477329347284505,
+            0.04185351270553067
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.043514366384321525,
+          "t_interval": [
+            0.023088584202482703,
+            0.06394014856616034
+          ],
+          "p": 0.011693630176323787,
+          "per_seed": [
+            0.034379671150971514,
+            0.04583956153462887,
+            0.0503238664673642
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text title, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.04617173227038698,
+          "t_interval": [
+            0.003075498473326173,
+            0.08926796606744777
+          ],
+          "p": 0.04397897215526292,
+          "per_seed": [
+            0.03139013452914796,
+            0.06527154957648229,
+            0.04185351270553067
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.031224049161268863,
+          "t_interval": [
+            0.013188167204220613,
+            0.04925993111831711
+          ],
+          "p": 0.01754981425542474,
+          "per_seed": [
+            0.034379671150971514,
+            0.036372695565520696,
+            0.02291978076731438
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.04268393954492611,
+          "t_interval": [
+            0.021739716705364096,
+            0.06362816238448812
+          ],
+          "p": 0.01275715869863183,
+          "per_seed": [
+            0.04982561036372696,
+            0.04484304932735428,
+            0.03338315894369709
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.04318219564856333,
+          "t_interval": [
+            0.02506157141462418,
+            0.061302819882502475
+          ],
+          "p": 0.009378238079288352,
+          "per_seed": [
+            0.035376183358246105,
+            0.04434479322371698,
+            0.0498256103637269
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.046337817638266054,
+          "t_interval": [
+            0.00410940218653482,
+            0.08856623308999728
+          ],
+          "p": 0.042051263118235205,
+          "per_seed": [
+            0.0323866467364225,
+            0.06527154957648229,
+            0.041355256601893375
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.04401262248795882,
+          "t_interval": [
+            0.02321520675823056,
+            0.06481003821768708
+          ],
+          "p": 0.011847317636924619,
+          "per_seed": [
+            0.03487792725460881,
+            0.04583956153462887,
+            0.05132037867463879
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.04666998837402425,
+          "t_interval": [
+            0.003930714621414914,
+            0.08940926212663358
+          ],
+          "p": 0.0424379695837595,
+          "per_seed": [
+            0.0323866467364225,
+            0.06576980568011959,
+            0.04185351270553067
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix none, complete": {
+          "n": 3,
+          "mean": 0.01843547583457898,
+          "t_interval": [
+            -0.0075569964856786465,
+            0.044427948154836604
+          ],
+          "p": 0.09269020486850756,
+          "per_seed": [
+            0.013951170901843502,
+            0.03039362232187348,
+            0.01096163428001995
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix none, exact": {
+          "n": 3,
+          "mean": 0.037203122404916134,
+          "t_interval": [
+            0.027589059586253992,
+            0.04681718522357828
+          ],
+          "p": 0.003587899966327296,
+          "per_seed": [
+            0.03836571998006977,
+            0.04035874439461884,
+            0.03288490284005979
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix moved, complete": {
+          "n": 3,
+          "mean": 0.04152134196977245,
+          "t_interval": [
+            0.039630667812524466,
+            0.04341201612702044
+          ],
+          "p": 0.00011198118751162927,
+          "per_seed": [
+            0.04135525660189332,
+            0.040857000498256135,
+            0.04235176880916791
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix moved, exact": {
+          "n": 3,
+          "mean": 0.046337817638266075,
+          "t_interval": [
+            0.019475792636322743,
+            0.0731998426402094
+          ],
+          "p": 0.017672617243689025,
+          "per_seed": [
+            0.04085700049825608,
+            0.058794220229197836,
+            0.039362232187344304
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.04218568344128885,
+          "t_interval": [
+            0.023157786713664974,
+            0.06121358016891272
+          ],
+          "p": 0.01081162301596386,
+          "per_seed": [
+            0.03338315894369703,
+            0.04583956153462887,
+            0.047334329845540646
+          ]
+        },
+        "unrepaired skills - documented + frequent paths, text guideline, routing fix all, exact": {
+          "n": 3,
+          "mean": 0.04617173227038698,
+          "t_interval": [
+            0.0022306239626985747,
+            0.09011284057807538
+          ],
+          "p": 0.045602903164757055,
+          "per_seed": [
+            0.03139013452914796,
+            0.06576980568011959,
+            0.041355256601893375
+          ]
+        }
+      }
+    }
+  },
+  "half of the guidelines missing": {
+    "chosen on dev": {
+      "names known": "documented + frequent paths, names known, text instructions, routing fix all",
+      "names unknown": "documented + frequent paths, names unknown, text guideline, routing fix all"
+    },
+    "dev": {
+      "means": {
+        "documented + frequent paths, names known, text title, routing fix none": [
+          0.38874919510761563,
+          0.29617613288818817
+        ],
+        "documented + frequent paths, names known, text title, routing fix moved": [
+          0.4448190914317134,
+          0.34211401763060073
+        ],
+        "documented + frequent paths, names known, text title, routing fix all": [
+          0.45641063660179,
+          0.34994690419257446
+        ],
+        "documented + frequent paths, names known, text instructions, routing fix none": [
+          0.4401000605385988,
+          0.35016018672813026
+        ],
+        "documented + frequent paths, names known, text instructions, routing fix moved": [
+          0.4578401222657839,
+          0.3477985861184645
+        ],
+        "documented + frequent paths, names known, text instructions, routing fix all": [
+          0.47102853925133736,
+          0.3587212904592719
+        ],
+        "documented + frequent paths, names known, text guideline, routing fix none": [
+          0.4361355678049725,
+          0.33072092303134654
+        ],
+        "documented + frequent paths, names known, text guideline, routing fix moved": [
+          0.4622472076850228,
+          0.3542410790488722
+        ],
+        "documented + frequent paths, names known, text guideline, routing fix all": [
+          0.4671870992343876,
+          0.3572374104364332
+        ],
+        "documented + frequent paths, names unknown, text title, routing fix none": [
+          0.35335525571951376,
+          0.26050847992283627
+        ],
+        "documented + frequent paths, names unknown, text title, routing fix moved": [
+          0.4312658924256502,
+          0.3156918603782231
+        ],
+        "documented + frequent paths, names unknown, text title, routing fix all": [
+          0.4527849619237401,
+          0.35124885313219706
+        ],
+        "documented + frequent paths, names unknown, text instructions, routing fix none": [
+          0.3734267025355176,
+          0.2887999405514203
+        ],
+        "documented + frequent paths, names unknown, text instructions, routing fix moved": [
+          0.4488500570269395,
+          0.3377026806554479
+        ],
+        "documented + frequent paths, names unknown, text instructions, routing fix all": [
+          0.4599275874174814,
+          0.35288330764885634
+        ],
+        "documented + frequent paths, names unknown, text guideline, routing fix none": [
+          0.41240667297786093,
+          0.31619112442272135
+        ],
+        "documented + frequent paths, names unknown, text guideline, routing fix moved": [
+          0.44452856619680103,
+          0.3373115725075619
+        ],
+        "documented + frequent paths, names unknown, text guideline, routing fix all": [
+          0.4806559641564491,
+          0.37048093583160563
+        ],
+        "mined paths": [
+          0.7589161194056638,
+          0.6463204063013118
+        ],
+        "guidelines only, repaired": [
+          0.5367304093435727,
+          0.31758342775482934
+        ],
+        "messages + guidelines, repaired": [
+          0.48583701704390075,
+          0.2774788905930537
+        ],
+        "placement, repaired": [
+          0.4715072431926745,
+          0.27773581402406317
+        ]
+      },
+      "contrasts": {
+        "guidelines only, repaired - documented + frequent paths, names known, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.06570187009223537,
+          "t_interval": [
+            0.01596731661531388,
+            0.11543642356915686
+          ],
+          "p": 0.029585267831373382,
+          "per_seed": [
+            0.05299313052011784,
+            0.08878048780487802,
+            0.055331991951710235
+          ]
+        },
+        "guidelines only, repaired - documented + frequent paths, names known, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": -0.041137862704442564,
+          "t_interval": [
+            -0.054253053994656714,
+            -0.028022671414228414
+          ],
+          "p": 0.0054454591892187385,
+          "per_seed": [
+            -0.04710500490677133,
+            -0.037073170731707294,
+            -0.039235412474849074
+          ]
+        },
+        "guidelines only, repaired - documented + frequent paths, names unknown, text guideline, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.0560744451871236,
+          "t_interval": [
+            -0.000567605203726694,
+            0.11271649557797389
+          ],
+          "p": 0.050940928248210476,
+          "per_seed": [
+            0.05103042198233565,
+            0.08097560975609752,
+            0.03621730382293764
+          ]
+        },
+        "guidelines only, repaired - documented + frequent paths, names unknown, text guideline, routing fix all, exact": {
+          "n": 3,
+          "mean": -0.05289750807677631,
+          "t_interval": [
+            -0.11889801027644112,
+            0.01310299412288849
+          ],
+          "p": 0.07478086753191181,
+          "per_seed": [
+            -0.027477919528949957,
+            -0.05073170731707316,
+            -0.08048289738430581
+          ]
+        },
+        "guidelines only, repaired - mined paths, complete": {
+          "n": 3,
+          "mean": -0.22218571006209112,
+          "t_interval": [
+            -0.302034574810725,
+            -0.14233684531345725
+          ],
+          "p": 0.0069042535316688755,
+          "per_seed": [
+            -0.22178606476938167,
+            -0.19024390243902445,
+            -0.25452716297786726
+          ]
+        },
+        "guidelines only, repaired - mined paths, exact": {
+          "n": 3,
+          "mean": -0.32873697854648254,
+          "t_interval": [
+            -0.3818560042177764,
+            -0.2756179528751887
+          ],
+          "p": 0.0014073849716047463,
+          "per_seed": [
+            -0.31992149165848865,
+            -0.3131707317073171,
+            -0.35311871227364183
+          ]
+        },
+        "messages + guidelines, repaired - documented + frequent paths, names known, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.014808477792563427,
+          "t_interval": [
+            -0.017074835600861822,
+            0.04669179118598867
+          ],
+          "p": 0.1837207960664683,
+          "per_seed": [
+            0.0009813542688911214,
+            0.02634146341463417,
+            0.01710261569416499
+          ]
+        },
+        "messages + guidelines, repaired - documented + frequent paths, names known, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": -0.08124239986621822,
+          "t_interval": [
+            -0.1714857838767096,
+            0.00900098414427318
+          ],
+          "p": 0.060648796927450004,
+          "per_seed": [
+            -0.0902845927379784,
+            -0.1121951219512195,
+            -0.04124748490945673
+          ]
+        },
+        "messages + guidelines, repaired - documented + frequent paths, names unknown, text guideline, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.005181052887451669,
+          "t_interval": [
+            -0.023579563695994118,
+            0.033941669470897454
+          ],
+          "p": 0.5193768441942574,
+          "per_seed": [
+            -0.000981354268891066,
+            0.018536585365853675,
+            -0.0020120724346076035
+          ]
+        },
+        "messages + guidelines, repaired - documented + frequent paths, names unknown, text guideline, routing fix all, exact": {
+          "n": 3,
+          "mean": -0.09300204523855195,
+          "t_interval": [
+            -0.16518976862123835,
+            -0.020814321855865542
+          ],
+          "p": 0.0310367405046913,
+          "per_seed": [
+            -0.07065750736015702,
+            -0.12585365853658537,
+            -0.08249496981891347
+          ]
+        },
+        "messages + guidelines, repaired - mined paths, complete": {
+          "n": 3,
+          "mean": -0.2730791023617631,
+          "t_interval": [
+            -0.3228772995757077,
+            -0.22328090514781845
+          ],
+          "p": 0.0017914696647160855,
+          "per_seed": [
+            -0.2737978410206084,
+            -0.2526829268292683,
+            -0.2927565392354125
+          ]
+        },
+        "messages + guidelines, repaired - mined paths, exact": {
+          "n": 3,
+          "mean": -0.3688415157082582,
+          "t_interval": [
+            -0.41184238647963084,
+            -0.3258406449368855
+          ],
+          "p": 0.0007333720598138117,
+          "per_seed": [
+            -0.3631010794896957,
+            -0.3882926829268293,
+            -0.3551307847082495
+          ]
+        },
+        "placement, repaired - documented + frequent paths, names known, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.0004787039413371626,
+          "t_interval": [
+            -0.11674747730567675,
+            0.11770488518835107
+          ],
+          "p": 0.9875768946742607,
+          "per_seed": [
+            -0.04121687929342488,
+            0.05170731707317078,
+            -0.00905432595573441
+          ]
+        },
+        "placement, repaired - documented + frequent paths, names known, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": -0.08098547643520874,
+          "t_interval": [
+            -0.1837657990485288,
+            0.021794846178111296
+          ],
+          "p": 0.07707815228263241,
+          "per_seed": [
+            -0.12561334641805694,
+            -0.04390243902439023,
+            -0.07344064386317908
+          ]
+        },
+        "placement, repaired - documented + frequent paths, names unknown, text guideline, routing fix all, complete": {
+          "n": 3,
+          "mean": -0.009148720963774596,
+          "t_interval": [
+            -0.12479189549646076,
+            0.10649445356891156
+          ],
+          "p": 0.7659909437031022,
+          "per_seed": [
+            -0.04317958783120707,
+            0.04390243902439028,
+            -0.028169014084507005
+          ]
+        },
+        "placement, repaired - documented + frequent paths, names unknown, text guideline, routing fix all, exact": {
+          "n": 3,
+          "mean": -0.09274512180754249,
+          "t_interval": [
+            -0.16920548165143895,
+            -0.01628476196364602
+          ],
+          "p": 0.034807338535077906,
+          "per_seed": [
+            -0.10598626104023556,
+            -0.05756097560975609,
+            -0.11468812877263582
+          ]
+        },
+        "placement, repaired - mined paths, complete": {
+          "n": 3,
+          "mean": -0.28740887621298933,
+          "t_interval": [
+            -0.4167367312279632,
+            -0.15808102119801548
+          ],
+          "p": 0.010761099080752994,
+          "per_seed": [
+            -0.3159960745829244,
+            -0.2273170731707317,
+            -0.3189134808853119
+          ]
+        },
+        "placement, repaired - mined paths, exact": {
+          "n": 3,
+          "mean": -0.3685845922772487,
+          "t_interval": [
+            -0.47401223233287787,
+            -0.26315695222161956
+          ],
+          "p": 0.004390304584560084,
+          "per_seed": [
+            -0.39842983316977426,
+            -0.32,
+            -0.38732394366197187
+          ]
+        }
+      }
+    },
+    "test": {
+      "means": {
+        "documented + frequent paths, names known, text title, routing fix none": [
+          0.382476928157422,
+          0.29520527779841965
+        ],
+        "documented + frequent paths, names known, text title, routing fix moved": [
+          0.44784982504070436,
+          0.3503619751010431
+        ],
+        "documented + frequent paths, names known, text title, routing fix all": [
+          0.46914292732788376,
+          0.36867810531699896
+        ],
+        "documented + frequent paths, names known, text instructions, routing fix none": [
+          0.4314708015600404,
+          0.3395682192117897
+        ],
+        "documented + frequent paths, names known, text instructions, routing fix moved": [
+          0.4630217431189818,
+          0.3587164709376118
+        ],
+        "documented + frequent paths, names known, text instructions, routing fix all": [
+          0.478169606932868,
+          0.37256600454671185
+        ],
+        "documented + frequent paths, names known, text guideline, routing fix none": [
+          0.4475217222416654,
+          0.3404276566954966
+        ],
+        "documented + frequent paths, names known, text guideline, routing fix moved": [
+          0.466011697172672,
+          0.37187595441883853
+        ],
+        "documented + frequent paths, names known, text guideline, routing fix all": [
+          0.47169171679750993,
+          0.3670321617747526
+        ],
+        "documented + frequent paths, names unknown, text title, routing fix none": [
+          0.3495995615137485,
+          0.26060203116944003
+        ],
+        "documented + frequent paths, names unknown, text title, routing fix moved": [
+          0.4292790699052016,
+          0.32126279911531547
+        ],
+        "documented + frequent paths, names unknown, text title, routing fix all": [
+          0.4638303834672588,
+          0.365679502066453
+        ],
+        "documented + frequent paths, names unknown, text instructions, routing fix none": [
+          0.38294447858713754,
+          0.2965776538484439
+        ],
+        "documented + frequent paths, names unknown, text instructions, routing fix moved": [
+          0.45407685507638007,
+          0.3515610095464318
+        ],
+        "documented + frequent paths, names unknown, text instructions, routing fix all": [
+          0.46045933884581175,
+          0.3597915873934657
+        ],
+        "documented + frequent paths, names unknown, text guideline, routing fix none": [
+          0.41738210268014814,
+          0.32179284664640706
+        ],
+        "documented + frequent paths, names unknown, text guideline, routing fix moved": [
+          0.4477191778289675,
+          0.34079504609295674
+        ],
+        "documented + frequent paths, names unknown, text guideline, routing fix all": [
+          0.4782000333940742,
+          0.3771821858009238
+        ],
+        "mined paths": [
+          0.7528177023075767,
+          0.6350420722472656
+        ],
+        "guidelines only, repaired": [
+          0.5290254813866885,
+          0.3159242912897573
+        ],
+        "messages + guidelines, repaired": [
+          0.4630510933669708,
+          0.25815062262161337
+        ],
+        "placement, repaired": [
+          0.45377974156723777,
+          0.27807172739557734
+        ]
+      },
+      "contrasts": {
+        "guidelines only, repaired - documented + frequent paths, names known, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.05085587445382054,
+          "t_interval": [
+            0.0020766825345707313,
+            0.09963506637307035
+          ],
+          "p": 0.04627309684337537,
+          "per_seed": [
+            0.04317958783120701,
+            0.07317073170731703,
+            0.036217303822937585
+          ]
+        },
+        "guidelines only, repaired - documented + frequent paths, names known, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": -0.056641713256954586,
+          "t_interval": [
+            -0.08151094743607981,
+            -0.03177247907782936
+          ],
+          "p": 0.010253210122318186,
+          "per_seed": [
+            -0.0451422963689892,
+            -0.06341463414634141,
+            -0.06136820925553316
+          ]
+        },
+        "guidelines only, repaired - documented + frequent paths, names unknown, text guideline, routing fix all, complete": {
+          "n": 3,
+          "mean": 0.05082544799261429,
+          "t_interval": [
+            -0.0049384270226239535,
+            0.10658932300785254
+          ],
+          "p": 0.059298760304520304,
+          "per_seed": [
+            0.04317958783120701,
+            0.07609756097560971,
+            0.03319919517102615
+          ]
+        },
+        "guidelines only, repaired - documented + frequent paths, names unknown, text guideline, routing fix all, exact": {
+          "n": 3,
+          "mean": -0.0612578945111665,
+          "t_interval": [
+            -0.10495731513763595,
+            -0.017558473884697043
+          ],
+          "p": 0.026404830233123885,
+          "per_seed": [
+            -0.041216879293424935,
+            -0.07414634146341459,
+            -0.06841046277665996
+          ]
+        },
+        "guidelines only, repaired - mined paths, complete": {
+          "n": 3,
+          "mean": -0.22379222092088827,
+          "t_interval": [
+            -0.30334139033888696,
+            -0.14424305150288957
+          ],
+          "p": 0.006756008095237825,
+          "per_seed": [
+            -0.23258096172718357,
+            -0.18829268292682932,
+            -0.2505030181086519
+          ]
+        },
+        "guidelines only, repaired - mined paths, exact": {
+          "n": 3,
+          "mean": -0.31911778095750837,
+          "t_interval": [
+            -0.3562247270446222,
+            -0.2820108348703945
+          ],
+          "p": 0.0007295589031884731,
+          "per_seed": [
+            -0.31697742885181546,
+            -0.3053658536585366,
+            -0.33501006036217307
+          ]
+        },
+        "messages + guidelines, repaired - documented + frequent paths, names known, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": -0.015118513565897163,
+          "t_interval": [
+            -0.11075079164798893,
+            0.0805137645161946
+          ],
+          "p": 0.5665522053297364,
+          "per_seed": [
+            -0.05004906771344453,
+            -0.02146341463414636,
+            0.0261569416498994
+          ]
+        },
+        "messages + guidelines, repaired - documented + frequent paths, names known, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": -0.11441538192509852,
+          "t_interval": [
+            -0.2247757378839958,
+            -0.004055025966201234
+          ],
+          "p": 0.046758913968292126,
+          "per_seed": [
+            -0.11776251226692835,
+            -0.1570731707317073,
+            -0.06841046277665991
+          ]
+        },
+        "messages + guidelines, repaired - documented + frequent paths, names unknown, text guideline, routing fix all, complete": {
+          "n": 3,
+          "mean": -0.015148940027103411,
+          "t_interval": [
+            -0.10634502587349946,
+            0.07604714581929263
+          ],
+          "p": 0.5489415274765121,
+          "per_seed": [
+            -0.05004906771344453,
+            -0.018536585365853675,
+            0.023138832997987968
+          ]
+        },
+        "messages + guidelines, repaired - documented + frequent paths, names unknown, text guideline, routing fix all, exact": {
+          "n": 3,
+          "mean": -0.11903156317931042,
+          "t_interval": [
+            -0.23428236378825354,
+            -0.003780762570367302
+          ],
+          "p": 0.047091400619218945,
+          "per_seed": [
+            -0.11383709519136409,
+            -0.16780487804878047,
+            -0.07545271629778671
+          ]
+        },
+        "messages + guidelines, repaired - mined paths, complete": {
+          "n": 3,
+          "mean": -0.28976660894060596,
+          "t_interval": [
+            -0.372131969962774,
+            -0.20740124791843798
+          ],
+          "p": 0.004335988631407653,
+          "per_seed": [
+            -0.3258096172718351,
+            -0.2829268292682927,
+            -0.26056338028169007
+          ]
+        },
+        "messages + guidelines, repaired - mined paths, exact": {
+          "n": 3,
+          "mean": -0.3768914496256523,
+          "t_interval": [
+            -0.4527508461134274,
+            -0.3010320531378772
+          ],
+          "p": 0.002181176881184248,
+          "per_seed": [
+            -0.3895976447497546,
+            -0.39902439024390246,
+            -0.3420523138832998
+          ]
+        },
+        "placement, repaired - documented + frequent paths, names known, text instructions, routing fix all, complete": {
+          "n": 3,
+          "mean": -0.024389865365630203,
+          "t_interval": [
+            -0.1260946150525114,
+            0.07731488432125101
+          ],
+          "p": 0.41059520802788707,
+          "per_seed": [
+            -0.06771344455348383,
+            0.013658536585365866,
+            -0.01911468812877265
+          ]
+        },
+        "placement, repaired - documented + frequent paths, names known, text instructions, routing fix all, exact": {
+          "n": 3,
+          "mean": -0.09449427715113452,
+          "t_interval": [
+            -0.14761368803828095,
+            -0.04137486626398809
+          ],
+          "p": 0.01664459996015439,
+          "per_seed": [
+            -0.11678115799803729,
+            -0.07414634146341459,
+            -0.09255533199195168
+          ]
+        },
+        "placement, repaired - documented + frequent paths, names unknown, text guideline, routing fix all, complete": {
+          "n": 3,
+          "mean": -0.024420291826836454,
+          "t_interval": [
+            -0.12924080240765795,
+            0.08040021875398504
+          ],
+          "p": 0.42172724137159967,
+          "per_seed": [
+            -0.06771344455348383,
+            0.01658536585365855,
+            -0.022132796780684083
+          ]
+        },
+        "placement, repaired - documented + frequent paths, names unknown, text guideline, routing fix all, exact": {
+          "n": 3,
+          "mean": -0.09911045840534642,
+          "t_interval": [
+            -0.13387647679505896,
+            -0.06434444001563389
+          ],
+          "p": 0.006581041807203521,
+          "per_seed": [
+            -0.11285574092247302,
+            -0.08487804878048777,
+            -0.09959758551307848
+          ]
+        },
+        "placement, repaired - mined paths, complete": {
+          "n": 3,
+          "mean": -0.299037960740339,
+          "t_interval": [
+            -0.4187619268415683,
+            -0.1793139946391097
+          ],
+          "p": 0.008547533297251766,
+          "per_seed": [
+            -0.3434739941118744,
+            -0.24780487804878049,
+            -0.3058350100603621
+          ]
+        },
+        "placement, repaired - mined paths, exact": {
+          "n": 3,
+          "mean": -0.3569703448516883,
+          "t_interval": [
+            -0.44920489081544074,
+            -0.2647357988879359
+          ],
+          "p": 0.003586814019523078,
+          "per_seed": [
+            -0.38861629048086355,
+            -0.31609756097560976,
+            -0.3661971830985916
+          ]
+        }
+      }
+    }
+  }
+}

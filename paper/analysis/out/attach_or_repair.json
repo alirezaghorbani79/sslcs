@@ -1,0 +1,2814 @@
+{
+  "dev": {
+    "means": {
+      "all types logged: Sonnet, guidelines only: unrepaired": [
+        0.45756518850689254,
+        0.32095997342634114
+      ],
+      "all types logged: Sonnet, guidelines only: repaired": [
+        0.5699219398770968,
+        0.4049161268892211
+      ],
+      "all types logged: Sonnet, guidelines only: attached, equal size": [
+        0.561119415379505,
+        0.43854841388473675
+      ],
+      "all types logged: Sonnet, guidelines only: attached": [
+        0.7217239661185849,
+        0.6024746719813985
+      ],
+      "all types logged: Sonnet, guidelines only: repaired and attached": [
+        0.7268726125228367,
+        0.6125228367380834
+      ],
+      "all types logged: Sonnet, guidelines only, with extra-step pass: unrepaired": [
+        0.4600564690250789,
+        0.3245308088357416
+      ],
+      "all types logged: Sonnet, guidelines only, with extra-step pass: repaired": [
+        0.5759840558046836,
+        0.44593921275535625
+      ],
+      "all types logged: Sonnet, guidelines only, with extra-step pass: attached, equal size": [
+        0.5874439461883408,
+        0.47218070088025244
+      ],
+      "all types logged: Sonnet, guidelines only, with extra-step pass: attached": [
+        0.7241322039528317,
+        0.6058794220229198
+      ],
+      "all types logged: Sonnet, guidelines only, with extra-step pass: repaired and attached": [
+        0.7242982893207108,
+        0.6130210928417206
+      ],
+      "all types logged: Sonnet, messages + guidelines: unrepaired": [
+        0.5025743232021259,
+        0.3279355588772629
+      ],
+      "all types logged: Sonnet, messages + guidelines: repaired": [
+        0.5821292144162099,
+        0.37825942534462714
+      ],
+      "all types logged: Sonnet, messages + guidelines: attached, equal size": [
+        0.6101976415877761,
+        0.4698555057299452
+      ],
+      "all types logged: Sonnet, messages + guidelines: attached": [
+        0.7556053811659192,
+        0.6412556053811659
+      ],
+      "all types logged: Sonnet, messages + guidelines: repaired and attached": [
+        0.7365886065437635,
+        0.6309583125726623
+      ],
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass: unrepaired": [
+        0.5173559209433649,
+        0.33947849194485963
+      ],
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass: repaired": [
+        0.5945856170071416,
+        0.4504235176880917
+      ],
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass: attached, equal size": [
+        0.6425842883241987,
+        0.5072247135027405
+      ],
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass: attached": [
+        0.7555223384819797,
+        0.6405912639096496
+      ],
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass: repaired and attached": [
+        0.7384155455904335,
+        0.6359408736090351
+      ],
+      "all types logged: Sonnet, placement: unrepaired": [
+        0.4694402923102475,
+        0.33117422355090514
+      ],
+      "all types logged: Sonnet, placement: repaired": [
+        0.57116758013619,
+        0.40076399269224383
+      ],
+      "all types logged: Sonnet, placement: attached, equal size": [
+        0.5786414216907491,
+        0.4496761335326358
+      ],
+      "all types logged: Sonnet, placement: attached": [
+        0.7414050822122571,
+        0.6279687759508388
+      ],
+      "all types logged: Sonnet, placement: repaired and attached": [
+        0.7179870453413054,
+        0.598903836571998
+      ],
+      "all types logged: Sonnet, placement, with extra-step pass: unrepaired": [
+        0.4480983225377844,
+        0.32154127221391793
+      ],
+      "all types logged: Sonnet, placement, with extra-step pass: repaired": [
+        0.5754857997010464,
+        0.4421192492941372
+      ],
+      "all types logged: Sonnet, placement, with extra-step pass: attached, equal size": [
+        0.5879422022919781,
+        0.46769639594751705
+      ],
+      "all types logged: Sonnet, placement, with extra-step pass: attached": [
+        0.7445607042019599,
+        0.6256435808005315
+      ],
+      "all types logged: Sonnet, placement, with extra-step pass: repaired and attached": [
+        0.7181531307091845,
+        0.6057133366550407
+      ],
+      "all types logged: Haiku, guidelines only: unrepaired": [
+        0.3255273210430161,
+        0.24630460056469025
+      ],
+      "all types logged: Haiku, guidelines only: repaired": [
+        0.5140342135857832,
+        0.34479322371699056
+      ],
+      "all types logged: Haiku, guidelines only: attached, equal size": [
+        0.4587277860820462,
+        0.3540940043182196
+      ],
+      "all types logged: Haiku, guidelines only: attached": [
+        0.7500415213419698,
+        0.6331174223550905
+      ],
+      "all types logged: Haiku, guidelines only: repaired and attached": [
+        0.7362564358080054,
+        0.6214914466035543
+      ],
+      "all types logged: Haiku, guidelines only, with extra-step pass: unrepaired": [
+        0.3255273210430161,
+        0.24630460056469025
+      ],
+      "all types logged: Haiku, guidelines only, with extra-step pass: repaired": [
+        0.5166915794718485,
+        0.384487626640093
+      ],
+      "all types logged: Haiku, guidelines only, with extra-step pass: attached, equal size": [
+        0.5090516525494104,
+        0.3964457731273875
+      ],
+      "all types logged: Haiku, guidelines only, with extra-step pass: attached": [
+        0.7500415213419698,
+        0.6331174223550905
+      ],
+      "all types logged: Haiku, guidelines only, with extra-step pass: repaired and attached": [
+        0.7387477163261916,
+        0.6317887394120578
+      ],
+      "all types logged: Haiku, messages + guidelines: unrepaired": [
+        0.2750373692077728,
+        0.19863809998339146
+      ],
+      "all types logged: Haiku, messages + guidelines: repaired": [
+        0.4351436638432154,
+        0.3122404916126889
+      ],
+      "all types logged: Haiku, messages + guidelines: attached, equal size": [
+        0.47234678624813153,
+        0.3667164922770304
+      ],
+      "all types logged: Haiku, messages + guidelines: attached": [
+        0.7684769971765487,
+        0.6668327520345457
+      ],
+      "all types logged: Haiku, messages + guidelines: repaired and attached": [
+        0.7538614848031888,
+        0.6490616176714831
+      ],
+      "all types logged: Haiku, messages + guidelines, with extra-step pass: unrepaired": [
+        0.2750373692077728,
+        0.19863809998339146
+      ],
+      "all types logged: Haiku, messages + guidelines, with extra-step pass: repaired": [
+        0.4356419199468527,
+        0.3328350772296961
+      ],
+      "all types logged: Haiku, messages + guidelines, with extra-step pass: attached, equal size": [
+        0.46072081049659525,
+        0.35924265072247136
+      ],
+      "all types logged: Haiku, messages + guidelines, with extra-step pass: attached": [
+        0.7684769971765487,
+        0.6668327520345457
+      ],
+      "all types logged: Haiku, messages + guidelines, with extra-step pass: repaired and attached": [
+        0.7543597409068261,
+        0.6498920445108786
+      ],
+      "all types logged: Haiku, placement: unrepaired": [
+        0.38266068759342303,
+        0.2883241986381
+      ],
+      "all types logged: Haiku, placement: repaired": [
+        0.5057299451918286,
+        0.35276532137518685
+      ],
+      "all types logged: Haiku, placement: attached, equal size": [
+        0.5090516525494104,
+        0.39196146819465205
+      ],
+      "all types logged: Haiku, placement: attached": [
+        0.752200631124398,
+        0.6387643248629795
+      ],
+      "all types logged: Haiku, placement: repaired and attached": [
+        0.7272878259425344,
+        0.6176714831423351
+      ],
+      "all types logged: Haiku, placement, with extra-step pass: unrepaired": [
+        0.38266068759342303,
+        0.2883241986381
+      ],
+      "all types logged: Haiku, placement, with extra-step pass: repaired": [
+        0.5060621159275868,
+        0.38232851685766484
+      ],
+      "all types logged: Haiku, placement, with extra-step pass: attached, equal size": [
+        0.5090516525494104,
+        0.39196146819465205
+      ],
+      "all types logged: Haiku, placement, with extra-step pass: attached": [
+        0.752200631124398,
+        0.6387643248629795
+      ],
+      "all types logged: Haiku, placement, with extra-step pass: repaired and attached": [
+        0.7267895698388972,
+        0.6183358246138515
+      ],
+      "half the types logged: Sonnet, messages + guidelines, all passes: unrepaired": [
+        0.5173559209433649,
+        0.33947849194485963
+      ],
+      "half the types logged: Sonnet, messages + guidelines, all passes: repaired": [
+        0.5744892874937718,
+        0.438133200465039
+      ],
+      "half the types logged: Sonnet, messages + guidelines, all passes: attached, equal size": [
+        0.608204617173227,
+        0.4421192492941372
+      ],
+      "half the types logged: Sonnet, messages + guidelines, all passes: attached": [
+        0.6648397276199967,
+        0.5087194818136522
+      ],
+      "half the types logged: Sonnet, messages + guidelines, all passes: repaired and attached": [
+        0.6530476665005813,
+        0.5176880916791231
+      ],
+      "half the guidelines missing: Sonnet, guidelines only: unrepaired": [
+        0.24113482381479412,
+        0.09697823793812445
+      ],
+      "half the guidelines missing: Sonnet, guidelines only: repaired": [
+        0.5367304093435727,
+        0.31758342775482934
+      ],
+      "half the guidelines missing: Sonnet, guidelines only: attached, equal size": [
+        0.5120341320765012,
+        0.37653150863822443
+      ],
+      "half the guidelines missing: Sonnet, guidelines only: attached": [
+        0.7064995656217878,
+        0.5753449434329073
+      ],
+      "half the guidelines missing: Sonnet, guidelines only: repaired and attached": [
+        0.730312437507514,
+        0.6141902857662342
+      ],
+      "half the guidelines missing: Sonnet, messages + guidelines: unrepaired": [
+        0.2886781698512641,
+        0.15156362655536207
+      ],
+      "half the guidelines missing: Sonnet, messages + guidelines: repaired": [
+        0.48583701704390075,
+        0.2774788905930537
+      ],
+      "half the guidelines missing: Sonnet, messages + guidelines: attached, equal size": [
+        0.6217973627607014,
+        0.498706646318146
+      ],
+      "half the guidelines missing: Sonnet, messages + guidelines: attached": [
+        0.7511598263476035,
+        0.6476022818738227
+      ],
+      "half the guidelines missing: Sonnet, messages + guidelines: repaired and attached": [
+        0.730606646332594,
+        0.6185203394264757
+      ],
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass: unrepaired": [
+        0.4015613526054481,
+        0.12936071152976403
+      ],
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass: repaired": [
+        0.5636679015988589,
+        0.3558202472853509
+      ],
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass: attached, equal size": [
+        0.6520467987721602,
+        0.5238748931672966
+      ],
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass: attached": [
+        0.7545335647127537,
+        0.636205206377289
+      ],
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass: repaired and attached": [
+        0.7411362031143113,
+        0.6335331532506271
+      ]
+    },
+    "paths": {
+      "all types logged: Sonnet, guidelines only: unrepaired": 4.746636771300448,
+      "all types logged: Sonnet, guidelines only: repaired": 6.997010463378176,
+      "all types logged: Sonnet, guidelines only: attached, equal size": 6.201793721973094,
+      "all types logged: Sonnet, guidelines only: attached": 19.126640093007804,
+      "all types logged: Sonnet, guidelines only: repaired and attached": 21.692243813320047,
+      "all types logged: Sonnet, guidelines only, with extra-step pass: unrepaired": 4.93622321873443,
+      "all types logged: Sonnet, guidelines only, with extra-step pass: repaired": 7.635442617505397,
+      "all types logged: Sonnet, guidelines only, with extra-step pass: attached, equal size": 7.081049659524996,
+      "all types logged: Sonnet, guidelines only, with extra-step pass: attached": 19.050656037203122,
+      "all types logged: Sonnet, guidelines only, with extra-step pass: repaired and attached": 21.167081880086364,
+      "all types logged: Sonnet, messages + guidelines: unrepaired": 6.2092675635276535,
+      "all types logged: Sonnet, messages + guidelines: repaired": 8.668825776449095,
+      "all types logged: Sonnet, messages + guidelines: attached, equal size": 8.190001660853678,
+      "all types logged: Sonnet, messages + guidelines: attached": 25.774373027736257,
+      "all types logged: Sonnet, messages + guidelines: repaired and attached": 26.12946354426175,
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass: unrepaired": 6.261584454409567,
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass: repaired": 10.324198638099984,
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass: attached, equal size": 9.149476831091182,
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass: attached": 26.08719481813652,
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass: repaired and attached": 26.946188340807176,
+      "all types logged: Sonnet, placement: unrepaired": 4.600232519515031,
+      "all types logged: Sonnet, placement: repaired": 6.255854509217738,
+      "all types logged: Sonnet, placement: attached, equal size": 5.935475834578973,
+      "all types logged: Sonnet, placement: attached": 20.175884404583954,
+      "all types logged: Sonnet, placement: repaired and attached": 18.34288324198638,
+      "all types logged: Sonnet, placement, with extra-step pass: unrepaired": 4.537784421192493,
+      "all types logged: Sonnet, placement, with extra-step pass: repaired": 6.696229862149145,
+      "all types logged: Sonnet, placement, with extra-step pass: attached, equal size": 6.24813153961136,
+      "all types logged: Sonnet, placement, with extra-step pass: attached": 19.245474173725295,
+      "all types logged: Sonnet, placement, with extra-step pass: repaired and attached": 16.982062780269057,
+      "all types logged: Haiku, guidelines only: unrepaired": 5.609699385484139,
+      "all types logged: Haiku, guidelines only: repaired": 9.444112273708686,
+      "all types logged: Haiku, guidelines only: attached, equal size": 6.428500249128052,
+      "all types logged: Haiku, guidelines only: attached": 27.52350107955489,
+      "all types logged: Haiku, guidelines only: repaired and attached": 31.13486131871782,
+      "all types logged: Haiku, guidelines only, with extra-step pass: unrepaired": 5.609699385484139,
+      "all types logged: Haiku, guidelines only, with extra-step pass: repaired": 11.389968443780104,
+      "all types logged: Haiku, guidelines only, with extra-step pass: attached, equal size": 8.101976415877761,
+      "all types logged: Haiku, guidelines only, with extra-step pass: attached": 27.52350107955489,
+      "all types logged: Haiku, guidelines only, with extra-step pass: repaired and attached": 32.72562697226374,
+      "all types logged: Haiku, messages + guidelines: unrepaired": 5.832752034545757,
+      "all types logged: Haiku, messages + guidelines: repaired": 7.534960969938548,
+      "all types logged: Haiku, messages + guidelines: attached, equal size": 7.273210430161103,
+      "all types logged: Haiku, messages + guidelines: attached": 36.45308088357416,
+      "all types logged: Haiku, messages + guidelines: repaired and attached": 33.187012124231856,
+      "all types logged: Haiku, messages + guidelines, with extra-step pass: unrepaired": 5.832752034545757,
+      "all types logged: Haiku, messages + guidelines, with extra-step pass: repaired": 7.901013120744063,
+      "all types logged: Haiku, messages + guidelines, with extra-step pass: attached, equal size": 7.3190499916957314,
+      "all types logged: Haiku, messages + guidelines, with extra-step pass: attached": 36.45308088357416,
+      "all types logged: Haiku, messages + guidelines, with extra-step pass: repaired and attached": 33.389304102308586,
+      "all types logged: Haiku, placement: unrepaired": 8.300116259757516,
+      "all types logged: Haiku, placement: repaired": 8.246968942036206,
+      "all types logged: Haiku, placement: attached, equal size": 9.008304268393955,
+      "all types logged: Haiku, placement: attached": 29.813320046503904,
+      "all types logged: Haiku, placement: repaired and attached": 27.006477329347284,
+      "all types logged: Haiku, placement, with extra-step pass: unrepaired": 8.300116259757516,
+      "all types logged: Haiku, placement, with extra-step pass: repaired": 8.517854177047003,
+      "all types logged: Haiku, placement, with extra-step pass: attached, equal size": 9.008304268393955,
+      "all types logged: Haiku, placement, with extra-step pass: attached": 29.813320046503904,
+      "all types logged: Haiku, placement, with extra-step pass: repaired and attached": 27.0333831589437,
+      "half the types logged: Sonnet, messages + guidelines, all passes: unrepaired": 6.261584454409567,
+      "half the types logged: Sonnet, messages + guidelines, all passes: repaired": 10.433482810164424,
+      "half the types logged: Sonnet, messages + guidelines, all passes: attached, equal size": 8.684437801029729,
+      "half the types logged: Sonnet, messages + guidelines, all passes: attached": 16.3756851021425,
+      "half the types logged: Sonnet, messages + guidelines, all passes: repaired and attached": 18.733931240657697,
+      "half the guidelines missing: Sonnet, guidelines only: unrepaired": 4.148314233516027,
+      "half the guidelines missing: Sonnet, guidelines only: repaired": 7.463378176382661,
+      "half the guidelines missing: Sonnet, guidelines only: attached, equal size": 5.556884238498588,
+      "half the guidelines missing: Sonnet, guidelines only: attached": 17.444610529812323,
+      "half the guidelines missing: Sonnet, guidelines only: repaired and attached": 21.811160936721475,
+      "half the guidelines missing: Sonnet, messages + guidelines: unrepaired": 5.3341637601727285,
+      "half the guidelines missing: Sonnet, messages + guidelines: repaired": 12.017106792891546,
+      "half the guidelines missing: Sonnet, messages + guidelines: attached, equal size": 8.752532801860156,
+      "half the guidelines missing: Sonnet, messages + guidelines: attached": 25.53795050656037,
+      "half the guidelines missing: Sonnet, messages + guidelines: repaired and attached": 31.61102806842717,
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass: unrepaired": 6.228865636937386,
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass: repaired": 11.239993356585286,
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass: attached, equal size": 10.603388141504734,
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass: attached": 26.623318385650226,
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass: repaired and attached": 28.811327022089355
+    },
+    "equal size": {
+      "all types logged: Sonnet, guidelines only, complete": {
+        "n": 6,
+        "mean": 0.00880252449759176,
+        "t_interval": [
+          -0.04085107186560548,
+          0.058456120860788996
+        ],
+        "p": 0.6677069326537526,
+        "per_seed": [
+          0.013452914798206317,
+          -0.08370702541106123,
+          0.03338315894369703,
+          0.022421524663677084,
+          0.01644245142002987,
+          0.05082212257100149
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, guidelines only, exact": {
+        "n": 6,
+        "mean": -0.0336322869955157,
+        "t_interval": [
+          -0.09007195448434559,
+          0.022807380493314183
+        ],
+        "p": 0.1861379346945992,
+        "per_seed": [
+          -0.07822620827105131,
+          -0.10563029397110113,
+          -0.007972097658196342,
+          -0.04035874439461884,
+          -0.014947683109118093,
+          0.04534130543099152
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, guidelines only, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.011459890383657209,
+        "t_interval": [
+          -0.16724272156849454,
+          0.1443229408011801
+        ],
+        "p": 0.7815919759133793,
+        "per_seed": [
+          0.015944195316392684,
+          -0.08320876930742405,
+          0.03288490284005974
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, guidelines only, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.0262414881248962,
+        "t_interval": [
+          -0.1389117996826975,
+          0.0864288234329051
+        ],
+        "p": 0.42183856852040036,
+        "per_seed": [
+          -0.02491280518186345,
+          -0.0722471350274041,
+          0.01843547583457894
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, messages + guidelines, complete": {
+        "n": 6,
+        "mean": -0.028068427171566195,
+        "t_interval": [
+          -0.07668030168388786,
+          0.02054344734075546
+        ],
+        "p": 0.19786444481466287,
+        "per_seed": [
+          0.0358744394618834,
+          -0.004484304932735439,
+          -0.08918784255107126,
+          -0.014947683109118093,
+          -0.07424015944195317,
+          -0.021425012456402603
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, messages + guidelines, exact": {
+        "n": 6,
+        "mean": -0.09159608038531807,
+        "t_interval": [
+          -0.14491054512110363,
+          -0.03828161564953249
+        ],
+        "p": 0.006915489213776977,
+        "per_seed": [
+          -0.016940707523667164,
+          -0.0717488789237668,
+          -0.13951170901843551,
+          -0.10014947683109116,
+          -0.1544593921275536,
+          -0.06676631788739412
+        ],
+        "p_holm": 0.22129565484086328
+      },
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.047998671317056964,
+        "t_interval": [
+          -0.14105419942028224,
+          0.04505685678616831
+        ],
+        "p": 0.15666705456950786,
+        "per_seed": [
+          -0.014947683109118093,
+          -0.04035874439461884,
+          -0.08868958644743397
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.05680119581464874,
+        "t_interval": [
+          -0.10781937853275891,
+          -0.005783013096538565
+        ],
+        "p": 0.040921264959645876,
+        "per_seed": [
+          -0.04833084205281518,
+          -0.041853512705530616,
+          -0.08021923268560044
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, placement, complete": {
+        "n": 6,
+        "mean": -0.007473841554559065,
+        "t_interval": [
+          -0.05686168633701167,
+          0.041914003227893536
+        ],
+        "p": 0.7132872248789017,
+        "per_seed": [
+          0.015944195316392573,
+          -0.0797209765819632,
+          0.04384653712007969,
+          -0.029895366218236186,
+          -0.028898854010961594,
+          0.03388141504733433
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, placement, exact": {
+        "n": 6,
+        "mean": -0.04891214084039197,
+        "t_interval": [
+          -0.11625343358616788,
+          0.01842915190538394
+        ],
+        "p": 0.12086362728886561,
+        "per_seed": [
+          -0.07274539113104134,
+          -0.13851519681116098,
+          0.028898854010961594,
+          -0.07125062282012956,
+          -0.06327852516193322,
+          0.023418036870951675
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, placement, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.012456402590931726,
+        "t_interval": [
+          -0.19818292006090743,
+          0.17327011487904398
+        ],
+        "p": 0.8000682317340058,
+        "per_seed": [
+          0.015445939212755389,
+          -0.09715994020926755,
+          0.04434479322371698
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, placement, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.025577146653379845,
+        "t_interval": [
+          -0.23486937142490072,
+          0.18371507811814103
+        ],
+        "p": 0.6514998593530676,
+        "per_seed": [
+          -0.017438963627304405,
+          -0.11360239162929747,
+          0.05430991529646234
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, guidelines only, complete": {
+        "n": 3,
+        "mean": 0.05530642750373695,
+        "t_interval": [
+          -0.11080873086345275,
+          0.22142158587092667
+        ],
+        "p": 0.28835918302127156,
+        "per_seed": [
+          0.12805181863477827,
+          -0.0034877927254608476,
+          0.04135525660189343
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, guidelines only, exact": {
+        "n": 3,
+        "mean": -0.00930078060122902,
+        "t_interval": [
+          -0.06709571067704585,
+          0.048494149474587814
+        ],
+        "p": 0.5602666757305579,
+        "per_seed": [
+          0.016940707523667164,
+          -0.02740408570004982,
+          -0.017438963627304405
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, guidelines only, with extra-step pass, complete": {
+        "n": 3,
+        "mean": 0.007639926922438145,
+        "t_interval": [
+          -0.2946982363937239,
+          0.3099780902386002
+        ],
+        "p": 0.9233454693399965,
+        "per_seed": [
+          0.13452914798206278,
+          -0.0034877927254608476,
+          -0.1081215744892875
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, guidelines only, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.011958146487294485,
+        "t_interval": [
+          -0.2533866289853975,
+          0.22947033601080852
+        ],
+        "p": 0.8509881950897131,
+        "per_seed": [
+          0.08918784255107126,
+          -0.020428500249128068,
+          -0.10463378176382665
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, messages + guidelines, complete": {
+        "n": 3,
+        "mean": -0.03720312240491611,
+        "t_interval": [
+          -0.16214916076525218,
+          0.08774291595541994
+        ],
+        "p": 0.3286247596583907,
+        "per_seed": [
+          -0.05979073243647237,
+          -0.07224713502740404,
+          0.020428500249128068
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, messages + guidelines, exact": {
+        "n": 3,
+        "mean": -0.054476000664341474,
+        "t_interval": [
+          -0.17458962366865266,
+          0.06563762233996973
+        ],
+        "p": 0.19027894384747907,
+        "per_seed": [
+          -0.07673143996013954,
+          -0.08769307424015943,
+          0.0009965122072745358
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, messages + guidelines, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.025078890549742532,
+        "t_interval": [
+          -0.2187415221624169,
+          0.16858374106293186
+        ],
+        "p": 0.6334357542331015,
+        "per_seed": [
+          0.019431988041853532,
+          -0.11509715994020919,
+          0.020428500249128068
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, messages + guidelines, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.026407573492775283,
+        "t_interval": [
+          -0.1562873930967868,
+          0.10347224611123623
+        ],
+        "p": 0.47392219453687284,
+        "per_seed": [
+          0.006477329347284511,
+          -0.0866965620328849,
+          0.0009965122072745358
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, placement, complete": {
+        "n": 3,
+        "mean": -0.0033217073575818232,
+        "t_interval": [
+          -0.0941275077317821,
+          0.08748409301661847
+        ],
+        "p": 0.8893895990693927,
+        "per_seed": [
+          0.03836571998006971,
+          -0.018435475834578996,
+          -0.029895366218236186
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, placement, exact": {
+        "n": 3,
+        "mean": -0.039196146819465205,
+        "t_interval": [
+          -0.11388546825098382,
+          0.03549317461205341
+        ],
+        "p": 0.15250351994247552,
+        "per_seed": [
+          -0.024912805181863507,
+          -0.018933731938216236,
+          -0.07374190333831587
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, placement, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.002989536621823626,
+        "t_interval": [
+          -0.09405365952269205,
+          0.08807458627904481
+        ],
+        "p": 0.9006146565274091,
+        "per_seed": [
+          0.03886397608370701,
+          -0.018435475834578996,
+          -0.02939711011459889
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, placement, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.009632951336987217,
+        "t_interval": [
+          -0.1137231065798913,
+          0.09445720390591687
+        ],
+        "p": 0.7289778805825935,
+        "per_seed": [
+          0.03338315894369703,
+          -0.011958146487294485,
+          -0.0503238664673642
+        ],
+        "p_holm": 1.0
+      },
+      "half the types logged: Sonnet, messages + guidelines, all passes, complete": {
+        "n": 3,
+        "mean": -0.03371532967945523,
+        "t_interval": [
+          -0.06275162498975838,
+          -0.004679034369152086
+        ],
+        "p": 0.03780662525424806,
+        "per_seed": [
+          -0.04683607374190335,
+          -0.029895366218236075,
+          -0.024414549078226266
+        ],
+        "p_holm": 1.0
+      },
+      "half the types logged: Sonnet, messages + guidelines, all passes, exact": {
+        "n": 3,
+        "mean": -0.0039860488290981615,
+        "t_interval": [
+          -0.036357066011035534,
+          0.02838496835283921
+        ],
+        "p": 0.6491767922771877,
+        "per_seed": [
+          -0.018933731938216236,
+          0.0019930244145490716,
+          0.004982561036372679
+        ],
+        "p_holm": 1.0
+      },
+      "half the guidelines missing: Sonnet, guidelines only, complete": {
+        "n": 3,
+        "mean": 0.024696277267071503,
+        "t_interval": [
+          -0.0048480497049448006,
+          0.0542406042390878
+        ],
+        "p": 0.06935937852049498,
+        "per_seed": [
+          0.03729146221786073,
+          0.013658536585365866,
+          0.023138832997987913
+        ],
+        "p_holm": 1.0
+      },
+      "half the guidelines missing: Sonnet, guidelines only, exact": {
+        "n": 3,
+        "mean": -0.05894808088339507,
+        "t_interval": [
+          -0.13584900676769845,
+          0.017952845000908303
+        ],
+        "p": 0.08092638873454093,
+        "per_seed": [
+          -0.05495583905789986,
+          -0.0917073170731707,
+          -0.030181086519114664
+        ],
+        "p_holm": 1.0
+      },
+      "half the guidelines missing: Sonnet, messages + guidelines, complete": {
+        "n": 3,
+        "mean": -0.1359603457168006,
+        "t_interval": [
+          -0.39902135999544247,
+          0.12710066856184127
+        ],
+        "p": 0.15618043492716965,
+        "per_seed": [
+          -0.15603532875368004,
+          -0.02146341463414636,
+          -0.2303822937625754
+        ],
+        "p_holm": 1.0
+      },
+      "half the guidelines missing: Sonnet, messages + guidelines, exact": {
+        "n": 3,
+        "mean": -0.22122775572509226,
+        "t_interval": [
+          -0.3686020068073441,
+          -0.0738535046428404
+        ],
+        "p": 0.023142407053668487,
+        "per_seed": [
+          -0.26202158979391554,
+          -0.15317073170731704,
+          -0.24849094567404423
+        ],
+        "p_holm": 0.6942722116100546
+      },
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.08837889717330123,
+        "t_interval": [
+          -0.12823375647422122,
+          -0.04852403787238125
+        ],
+        "p": 0.010807068669467533,
+        "per_seed": [
+          -0.07654563297350336,
+          -0.08195121951219508,
+          -0.10663983903420526
+        ],
+        "p_holm": 0.33501912875349354
+      },
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.16805464588194574,
+        "t_interval": [
+          -0.43243515746587113,
+          0.09632586570197965
+        ],
+        "p": 0.11172381515755635,
+        "per_seed": [
+          -0.2904808635917566,
+          -0.11609756097560975,
+          -0.09758551307847085
+        ],
+        "p_holm": 1.0
+      }
+    },
+    "both": {
+      "all types logged: Sonnet, guidelines only, complete": {
+        "n": 6,
+        "mean": 0.005148646404251778,
+        "t_interval": [
+          -0.005641945323605818,
+          0.015939238132109373
+        ],
+        "p": 0.27460243327814987,
+        "per_seed": [
+          0.0004982561036372957,
+          -0.004982561036372735,
+          0.014947683109118093,
+          0.020926756352765308,
+          -0.0009965122072745913,
+          0.0004982561036372957
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, guidelines only, exact": {
+        "n": 6,
+        "mean": 0.010048164756684944,
+        "t_interval": [
+          -0.0006750711619833046,
+          0.020771400675353192
+        ],
+        "p": 0.06095786169776825,
+        "per_seed": [
+          0.01743896362730446,
+          -0.0019930244145490716,
+          0.01195814648729443,
+          0.02491280518186345,
+          0.0004982561036372957,
+          0.007473841554559102
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, guidelines only, with extra-step pass, complete": {
+        "n": 3,
+        "mean": 0.00016608536787909856,
+        "t_interval": [
+          -0.023620798280543333,
+          0.02395296901630153
+        ],
+        "p": 0.9787618270329379,
+        "per_seed": [
+          -0.001494768310911776,
+          -0.008470353761833582,
+          0.010463378176382654
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, guidelines only, with extra-step pass, exact": {
+        "n": 3,
+        "mean": 0.007141670818800831,
+        "t_interval": [
+          -0.01582604620892151,
+          0.030109387846523172
+        ],
+        "p": 0.3127692678709504,
+        "per_seed": [
+          0.015944195316392573,
+          -0.0024912805181863673,
+          0.007972097658196287
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, messages + guidelines, complete": {
+        "n": 6,
+        "mean": -0.019016774622155803,
+        "t_interval": [
+          -0.02707275319151906,
+          -0.010960796052792546
+        ],
+        "p": 0.0017551575617692256,
+        "per_seed": [
+          -0.022421524663677195,
+          -0.004484304932735439,
+          -0.02291978076731438,
+          -0.02291978076731438,
+          -0.01644245142002998,
+          -0.02491280518186345
+        ],
+        "p_holm": 0.05265472685307677
+      },
+      "all types logged: Sonnet, messages + guidelines, exact": {
+        "n": 6,
+        "mean": -0.010297292808503536,
+        "t_interval": [
+          -0.018680907688080867,
+          -0.001913677928926204
+        ],
+        "p": 0.02516991705824604,
+        "per_seed": [
+          -0.014947683109118093,
+          -0.009965122072745358,
+          0.004982561036372735,
+          -0.015944195316392573,
+          -0.009965122072745358,
+          -0.015944195316392573
+        ],
+        "p_holm": 0.654417843514397
+      },
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.017106792891546225,
+        "t_interval": [
+          -0.04211806104322059,
+          0.007904475260128146
+        ],
+        "p": 0.09867324312505743,
+        "per_seed": [
+          -0.02291978076731438,
+          -0.005480817140009919,
+          -0.02291978076731438
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.0046503903006145,
+        "t_interval": [
+          -0.0313216314604896,
+          0.022020850859260598
+        ],
+        "p": 0.5313766510967977,
+        "per_seed": [
+          -0.012954658694569021,
+          -0.008470353761833582,
+          0.007473841554559102
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, placement, complete": {
+        "n": 6,
+        "mean": -0.023418036870951658,
+        "t_interval": [
+          -0.03242628593022596,
+          -0.01440978781167736
+        ],
+        "p": 0.0011341251930918892,
+        "per_seed": [
+          -0.02840059790732441,
+          -0.02291978076731438,
+          -0.027902341803687114,
+          -0.006477329347284511,
+          -0.028898854010961594,
+          -0.02590931738913793
+        ],
+        "p_holm": 0.035157880985848565
+      },
+      "all types logged: Sonnet, placement, exact": {
+        "n": 6,
+        "mean": -0.02906493937884071,
+        "t_interval": [
+          -0.038653432171210825,
+          -0.0194764465864706
+        ],
+        "p": 0.0005575866182283904,
+        "per_seed": [
+          -0.015944195316392684,
+          -0.0284005979073243,
+          -0.02491280518186345,
+          -0.026905829596412523,
+          -0.0358744394618834,
+          -0.04235176880916791
+        ],
+        "p_holm": 0.01784277178330849
+      },
+      "all types logged: Sonnet, placement, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.0264075734927753,
+        "t_interval": [
+          -0.03259625737855096,
+          -0.020218889606999642
+        ],
+        "p": 0.0029535181760373427,
+        "per_seed": [
+          -0.028898854010961705,
+          -0.02391629297458897,
+          -0.026407573492775227
+        ],
+        "p_holm": 0.08565202710508293
+      },
+      "all types logged: Sonnet, placement, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.01993024414549079,
+        "t_interval": [
+          -0.037258559025662365,
+          -0.002601929265319214
+        ],
+        "p": 0.03849117030368542,
+        "per_seed": [
+          -0.011958146487294541,
+          -0.02491280518186345,
+          -0.02291978076731438
+        ],
+        "p_holm": 0.9237880872884501
+      },
+      "all types logged: Haiku, guidelines only, complete": {
+        "n": 3,
+        "mean": -0.013785085533964403,
+        "t_interval": [
+          -0.03130390769797729,
+          0.003733736630048487
+        ],
+        "p": 0.07726500474832002,
+        "per_seed": [
+          -0.009466865969108063,
+          -0.021923268560039788,
+          -0.009965122072745358
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, guidelines only, exact": {
+        "n": 3,
+        "mean": -0.01162597575153627,
+        "t_interval": [
+          -0.03350044193749872,
+          0.010248490434426187
+        ],
+        "p": 0.14949779507017638,
+        "per_seed": [
+          -0.001494768310911776,
+          -0.01743896362730446,
+          -0.015944195316392573
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, guidelines only, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.01129380501577811,
+        "t_interval": [
+          -0.03856149549238767,
+          0.015973885460831443
+        ],
+        "p": 0.2166813481070454,
+        "per_seed": [
+          -0.003986048829098143,
+          -0.02391629297458897,
+          -0.005979073243647215
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, guidelines only, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.0013286829430326774,
+        "t_interval": [
+          -0.032868716011655856,
+          0.0302113501255905
+        ],
+        "p": 0.8728716547672581,
+        "per_seed": [
+          0.004982561036372735,
+          -0.015944195316392573,
+          0.006975585450921806
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, messages + guidelines, complete": {
+        "n": 3,
+        "mean": -0.014615512373359932,
+        "t_interval": [
+          -0.03384363801068406,
+          0.004612613263964194
+        ],
+        "p": 0.08213742066996757,
+        "per_seed": [
+          -0.016940707523667164,
+          -0.005979073243647326,
+          -0.020926756352765308
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, messages + guidelines, exact": {
+        "n": 3,
+        "mean": -0.017771134363062657,
+        "t_interval": [
+          -0.04562250385987823,
+          0.010080235133752922
+        ],
+        "p": 0.11101476558124682,
+        "per_seed": [
+          -0.025909317389138042,
+          -0.004982561036372735,
+          -0.022421524663677195
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, messages + guidelines, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.014117256269722636,
+        "t_interval": [
+          -0.03542407193158198,
+          0.007189559392136705
+        ],
+        "p": 0.10417062207527829,
+        "per_seed": [
+          -0.016940707523667164,
+          -0.004484304932735439,
+          -0.020926756352765308
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, messages + guidelines, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.016940707523667203,
+        "t_interval": [
+          -0.047183052352149674,
+          0.013301637304815265
+        ],
+        "p": 0.1375113079658696,
+        "per_seed": [
+          -0.025411061285500747,
+          -0.002989536621823663,
+          -0.022421524663677195
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, placement, complete": {
+        "n": 3,
+        "mean": -0.024912805181863524,
+        "t_interval": [
+          -0.053272917540583775,
+          0.0034473071768567273
+        ],
+        "p": 0.06341418841830612,
+        "per_seed": [
+          -0.022421524663677195,
+          -0.014947683109118093,
+          -0.03736920777279529
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, placement, exact": {
+        "n": 3,
+        "mean": -0.021092841720644406,
+        "t_interval": [
+          -0.03533129850523973,
+          -0.006854384936049085
+        ],
+        "p": 0.023741015449083587,
+        "per_seed": [
+          -0.020926756352765308,
+          -0.026905829596412523,
+          -0.015445939212755389
+        ],
+        "p_holm": 0.6410074171252569
+      },
+      "all types logged: Haiku, placement, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.025411061285500785,
+        "t_interval": [
+          -0.052725531159129785,
+          0.0019034085881282116
+        ],
+        "p": 0.057117111336684775,
+        "per_seed": [
+          -0.024414549078226266,
+          -0.014947683109118093,
+          -0.03687095166915799
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, placement, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.02042850024912805,
+        "t_interval": [
+          -0.035021201637274256,
+          -0.005835798860981846
+        ],
+        "p": 0.02647332776917564,
+        "per_seed": [
+          -0.018933731938216236,
+          -0.026905829596412523,
+          -0.015445939212755389
+        ],
+        "p_holm": 0.661833194229391
+      },
+      "half the types logged: Sonnet, messages + guidelines, all passes, complete": {
+        "n": 3,
+        "mean": -0.011792061119415368,
+        "t_interval": [
+          -0.02419004067505579,
+          0.000605918436225053
+        ],
+        "p": 0.05484437446680262,
+        "per_seed": [
+          -0.011459890383657245,
+          -0.006975585450921695,
+          -0.016940707523667164
+        ],
+        "p_holm": 1.0
+      },
+      "half the types logged: Sonnet, messages + guidelines, all passes, exact": {
+        "n": 3,
+        "mean": 0.008968609865470859,
+        "t_interval": [
+          -0.01660795606324674,
+          0.03454517579418846
+        ],
+        "p": 0.270403493407797,
+        "per_seed": [
+          0.020428500249128012,
+          0.0004982561036372957,
+          0.0059790732436472704
+        ],
+        "p_holm": 1.0
+      },
+      "half the guidelines missing: Sonnet, guidelines only, complete": {
+        "n": 3,
+        "mean": 0.02381287188572608,
+        "t_interval": [
+          -0.00793205358979714,
+          0.0555577973612493
+        ],
+        "p": 0.08406768337441063,
+        "per_seed": [
+          0.011776251226692791,
+          0.022439024390243922,
+          0.037223340040241526
+        ],
+        "p_holm": 1.0
+      },
+      "half the guidelines missing: Sonnet, guidelines only, exact": {
+        "n": 3,
+        "mean": 0.03884534233332689,
+        "t_interval": [
+          0.015450634514087135,
+          0.062240050152566645
+        ],
+        "p": 0.019034663199809395,
+        "per_seed": [
+          0.028459273797840967,
+          0.04682926829268297,
+          0.04124748490945673
+        ],
+        "p_holm": 0.532970569594663
+      },
+      "half the guidelines missing: Sonnet, messages + guidelines, complete": {
+        "n": 3,
+        "mean": -0.020553180015009498,
+        "t_interval": [
+          -0.058021165477504535,
+          0.01691480544748554
+        ],
+        "p": 0.14219832192605475,
+        "per_seed": [
+          -0.007850834151128527,
+          -0.01658536585365855,
+          -0.037223340040241415
+        ],
+        "p_holm": 1.0
+      },
+      "half the guidelines missing: Sonnet, messages + guidelines, exact": {
+        "n": 3,
+        "mean": -0.029081942447347114,
+        "t_interval": [
+          -0.08394036904990597,
+          0.025776484155211738
+        ],
+        "p": 0.15010108475338438,
+        "per_seed": [
+          -0.003925417075564375,
+          -0.03804878048780491,
+          -0.04527162977867205
+        ],
+        "p_holm": 1.0
+      },
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.01339736159844244,
+        "t_interval": [
+          -0.06687472353957195,
+          0.04008000034268707
+        ],
+        "p": 0.39380676635164386,
+        "per_seed": [
+          -0.001962708537782132,
+          0.0,
+          -0.03822937625754519
+        ],
+        "p_holm": 1.0
+      },
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.0026720531266618552,
+        "t_interval": [
+          -0.014798494223817977,
+          0.009454387970494266
+        ],
+        "p": 0.4431556943379366,
+        "per_seed": [
+          -0.004906771344455385,
+          0.0029268292682926855,
+          -0.006036217303822866
+        ],
+        "p_holm": 1.0
+      }
+    }
+  },
+  "test": {
+    "means": {
+      "all types logged: Sonnet, guidelines only: unrepaired": [
+        0.44485965786414217,
+        0.30900182693904665
+      ],
+      "all types logged: Sonnet, guidelines only: repaired": [
+        0.5654376349443614,
+        0.3976914133864806
+      ],
+      "all types logged: Sonnet, guidelines only: attached, equal size": [
+        0.5538947018767646,
+        0.42866633449593095
+      ],
+      "all types logged: Sonnet, guidelines only: attached": [
+        0.7100149476831091,
+        0.5982394951004817
+      ],
+      "all types logged: Sonnet, guidelines only: repaired and attached": [
+        0.71715661850191,
+        0.6129380501577811
+      ],
+      "all types logged: Sonnet, guidelines only, with extra-step pass: unrepaired": [
+        0.4482644079056635,
+        0.314233516027238
+      ],
+      "all types logged: Sonnet, guidelines only, with extra-step pass: repaired": [
+        0.5726623484471018,
+        0.4348114931074572
+      ],
+      "all types logged: Sonnet, guidelines only, with extra-step pass: attached, equal size": [
+        0.5788075070586282,
+        0.46454077395781435
+      ],
+      "all types logged: Sonnet, guidelines only, with extra-step pass: attached": [
+        0.7121740574655373,
+        0.5985716658362398
+      ],
+      "all types logged: Sonnet, guidelines only, with extra-step pass: repaired and attached": [
+        0.7219730941704036,
+        0.6190001660853679
+      ],
+      "all types logged: Sonnet, messages + guidelines: unrepaired": [
+        0.4850523168908819,
+        0.3172230526490616
+      ],
+      "all types logged: Sonnet, messages + guidelines: repaired": [
+        0.5685932569340642,
+        0.37443946188340804
+      ],
+      "all types logged: Sonnet, messages + guidelines: attached, equal size": [
+        0.5984055804683608,
+        0.46013951170901846
+      ],
+      "all types logged: Sonnet, messages + guidelines: attached": [
+        0.7414050822122571,
+        0.6351104467696396
+      ],
+      "all types logged: Sonnet, messages + guidelines: repaired and attached": [
+        0.7251287161601063,
+        0.6291313735259924
+      ],
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass: unrepaired": [
+        0.5050656037203123,
+        0.3334994187012124
+      ],
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass: repaired": [
+        0.5806344461052981,
+        0.4447766151802026
+      ],
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass: attached, equal size": [
+        0.6329513369872114,
+        0.5015778109948513
+      ],
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass: attached": [
+        0.7480484969274207,
+        0.6394286663344959
+      ],
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass: repaired and attached": [
+        0.7274539113104136,
+        0.6344461052981232
+      ],
+      "all types logged: Sonnet, placement: unrepaired": [
+        0.45424348114931073,
+        0.32095997342634114
+      ],
+      "all types logged: Sonnet, placement: repaired": [
+        0.5670154459392127,
+        0.3978574987543597
+      ],
+      "all types logged: Sonnet, placement: attached, equal size": [
+        0.5657698056801196,
+        0.4379671150971599
+      ],
+      "all types logged: Sonnet, placement: attached": [
+        0.7306925759840558,
+        0.6249792393290151
+      ],
+      "all types logged: Sonnet, placement: repaired and attached": [
+        0.7093506062115927,
+        0.6020594585617007
+      ],
+      "all types logged: Sonnet, placement, with extra-step pass: unrepaired": [
+        0.43464540773957816,
+        0.31523002823451257
+      ],
+      "all types logged: Sonnet, placement, with extra-step pass: repaired": [
+        0.5695067264573991,
+        0.4386314565686763
+      ],
+      "all types logged: Sonnet, placement, with extra-step pass: attached, equal size": [
+        0.5731606045507391,
+        0.456568676299618
+      ],
+      "all types logged: Sonnet, placement, with extra-step pass: attached": [
+        0.7344294967613353,
+        0.6221557880750707
+      ],
+      "all types logged: Sonnet, placement, with extra-step pass: repaired and attached": [
+        0.7106792891546255,
+        0.6070420195980735
+      ],
+      "all types logged: Haiku, guidelines only: unrepaired": [
+        0.31988041853512705,
+        0.24647068593256935
+      ],
+      "all types logged: Haiku, guidelines only: repaired": [
+        0.512041189171234,
+        0.34446105298123236
+      ],
+      "all types logged: Haiku, guidelines only: attached, equal size": [
+        0.44909483474505896,
+        0.3522670652715496
+      ],
+      "all types logged: Haiku, guidelines only: attached": [
+        0.7369207772795217,
+        0.6256435808005315
+      ],
+      "all types logged: Haiku, guidelines only: repaired and attached": [
+        0.730111277196479,
+        0.6273044344793224
+      ],
+      "all types logged: Haiku, guidelines only, with extra-step pass: unrepaired": [
+        0.31988041853512705,
+        0.24647068593256935
+      ],
+      "all types logged: Haiku, guidelines only, with extra-step pass: repaired": [
+        0.5148646404251785,
+        0.3841554559043348
+      ],
+      "all types logged: Haiku, guidelines only, with extra-step pass: attached, equal size": [
+        0.5004152134196977,
+        0.39727619996678293
+      ],
+      "all types logged: Haiku, guidelines only, with extra-step pass: attached": [
+        0.7369207772795217,
+        0.6256435808005315
+      ],
+      "all types logged: Haiku, guidelines only, with extra-step pass: repaired and attached": [
+        0.7321043016110281,
+        0.6359408736090351
+      ],
+      "all types logged: Haiku, messages + guidelines: unrepaired": [
+        0.2668991861816974,
+        0.1966450755688424
+      ],
+      "all types logged: Haiku, messages + guidelines: repaired": [
+        0.4323202125892709,
+        0.3207108453745225
+      ],
+      "all types logged: Haiku, messages + guidelines: attached, equal size": [
+        0.4627138349111443,
+        0.3584122238830759
+      ],
+      "all types logged: Haiku, messages + guidelines: attached": [
+        0.7598405580468361,
+        0.656203288490284
+      ],
+      "all types logged: Haiku, messages + guidelines: repaired and attached": [
+        0.7415711675801362,
+        0.6410895200132869
+      ],
+      "all types logged: Haiku, messages + guidelines, with extra-step pass: unrepaired": [
+        0.2668991861816974,
+        0.1966450755688424
+      ],
+      "all types logged: Haiku, messages + guidelines, with extra-step pass: repaired": [
+        0.43315063942866633,
+        0.341969772463046
+      ],
+      "all types logged: Haiku, messages + guidelines, with extra-step pass: attached, equal size": [
+        0.45175220063112437,
+        0.3532635774788241
+      ],
+      "all types logged: Haiku, messages + guidelines, with extra-step pass: attached": [
+        0.7598405580468361,
+        0.656203288490284
+      ],
+      "all types logged: Haiku, messages + guidelines, with extra-step pass: repaired and attached": [
+        0.7428998505231689,
+        0.6425842883241987
+      ],
+      "all types logged: Haiku, placement: unrepaired": [
+        0.36754691911642584,
+        0.2768643082544428
+      ],
+      "all types logged: Haiku, placement: repaired": [
+        0.5087194818136522,
+        0.3569174555721641
+      ],
+      "all types logged: Haiku, placement: attached, equal size": [
+        0.49410396944029233,
+        0.3864806510546421
+      ],
+      "all types logged: Haiku, placement: attached": [
+        0.7417372529480153,
+        0.6372695565520677
+      ],
+      "all types logged: Haiku, placement: repaired and attached": [
+        0.7262913137352599,
+        0.6238166417538614
+      ],
+      "all types logged: Haiku, placement, with extra-step pass: unrepaired": [
+        0.36754691911642584,
+        0.2768643082544428
+      ],
+      "all types logged: Haiku, placement, with extra-step pass: repaired": [
+        0.5090516525494104,
+        0.386314565686763
+      ],
+      "all types logged: Haiku, placement, with extra-step pass: attached, equal size": [
+        0.49410396944029233,
+        0.3864806510546421
+      ],
+      "all types logged: Haiku, placement, with extra-step pass: attached": [
+        0.7417372529480153,
+        0.6372695565520677
+      ],
+      "all types logged: Haiku, placement, with extra-step pass: repaired and attached": [
+        0.7257930576316226,
+        0.6254774954326524
+      ],
+      "half the types logged: Sonnet, messages + guidelines, all passes: unrepaired": [
+        0.5050656037203123,
+        0.3334994187012124
+      ],
+      "half the types logged: Sonnet, messages + guidelines, all passes: repaired": [
+        0.5719980069755854,
+        0.4452748712838399
+      ],
+      "half the types logged: Sonnet, messages + guidelines, all passes: attached, equal size": [
+        0.5967447267895698,
+        0.43746885899352267
+      ],
+      "half the types logged: Sonnet, messages + guidelines, all passes: attached": [
+        0.6508885567181532,
+        0.5080551403421358
+      ],
+      "half the types logged: Sonnet, messages + guidelines, all passes: repaired and attached": [
+        0.6474007639926922,
+        0.5218402258761002
+      ],
+      "half the guidelines missing: Sonnet, guidelines only: unrepaired": [
+        0.22295927716100733,
+        0.10055086512918114
+      ],
+      "half the guidelines missing: Sonnet, guidelines only: repaired": [
+        0.5290254813866885,
+        0.3159242912897573
+      ],
+      "half the guidelines missing: Sonnet, guidelines only: attached, equal size": [
+        0.48766227915535687,
+        0.3689714106623673
+      ],
+      "half the guidelines missing: Sonnet, guidelines only: attached": [
+        0.7040417200218151,
+        0.5808624776576193
+      ],
+      "half the guidelines missing: Sonnet, guidelines only: repaired and attached": [
+        0.7232814620716151,
+        0.6126515082741356
+      ],
+      "half the guidelines missing: Sonnet, messages + guidelines: unrepaired": [
+        0.27388132716931574,
+        0.14625682720753058
+      ],
+      "half the guidelines missing: Sonnet, messages + guidelines: repaired": [
+        0.4630510933669708,
+        0.25815062262161337
+      ],
+      "half the guidelines missing: Sonnet, messages + guidelines: attached, equal size": [
+        0.5950053930257948,
+        0.4808744614459056
+      ],
+      "half the guidelines missing: Sonnet, messages + guidelines: attached": [
+        0.7405079957553149,
+        0.6360316538322943
+      ],
+      "half the guidelines missing: Sonnet, messages + guidelines: repaired and attached": [
+        0.7197911080419342,
+        0.612721367418791
+      ],
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass: unrepaired": [
+        0.3836199407604342,
+        0.13455708311799838
+      ],
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass: repaired": [
+        0.5494830225839908,
+        0.35170999957956406
+      ],
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass: attached, equal size": [
+        0.6232504159530373,
+        0.5167537742792715
+      ],
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass: attached": [
+        0.7414575766911481,
+        0.631853164512338
+      ],
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass: repaired and attached": [
+        0.7342508365655448,
+        0.6315151253628668
+      ]
+    },
+    "paths": {
+      "all types logged: Sonnet, guidelines only: unrepaired": 4.75186846038864,
+      "all types logged: Sonnet, guidelines only: repaired": 7.082378342468028,
+      "all types logged: Sonnet, guidelines only: attached, equal size": 6.2075236671649225,
+      "all types logged: Sonnet, guidelines only: attached": 19.431738913801695,
+      "all types logged: Sonnet, guidelines only: repaired and attached": 22.097824281680783,
+      "all types logged: Sonnet, guidelines only, with extra-step pass: unrepaired": 4.938216243148979,
+      "all types logged: Sonnet, guidelines only, with extra-step pass: repaired": 7.691911642584288,
+      "all types logged: Sonnet, guidelines only, with extra-step pass: attached, equal size": 7.08387311077894,
+      "all types logged: Sonnet, guidelines only, with extra-step pass: attached": 19.230526490616178,
+      "all types logged: Sonnet, guidelines only, with extra-step pass: repaired and attached": 21.502574323202126,
+      "all types logged: Sonnet, messages + guidelines: unrepaired": 6.213336655040691,
+      "all types logged: Sonnet, messages + guidelines: repaired": 8.656369373858164,
+      "all types logged: Sonnet, messages + guidelines: attached, equal size": 8.185766483972762,
+      "all types logged: Sonnet, messages + guidelines: attached": 25.938797541936555,
+      "all types logged: Sonnet, messages + guidelines: repaired and attached": 26.06925759840558,
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass: unrepaired": 6.24813153961136,
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass: repaired": 10.362232187344295,
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass: attached, equal size": 9.128550074738415,
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass: attached": 26.229363893041025,
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass: repaired and attached": 26.849858827437302,
+      "all types logged: Sonnet, placement: unrepaired": 4.5942534462713835,
+      "all types logged: Sonnet, placement: repaired": 6.317306095333001,
+      "all types logged: Sonnet, placement: attached, equal size": 5.935641919946852,
+      "all types logged: Sonnet, placement: attached": 20.500581298787576,
+      "all types logged: Sonnet, placement: repaired and attached": 18.537701378508554,
+      "all types logged: Sonnet, placement, with extra-step pass: unrepaired": 4.556718153130709,
+      "all types logged: Sonnet, placement, with extra-step pass: repaired": 6.704700215910978,
+      "all types logged: Sonnet, placement, with extra-step pass: attached, equal size": 6.276199966782927,
+      "all types logged: Sonnet, placement, with extra-step pass: attached": 19.559541604384652,
+      "all types logged: Sonnet, placement, with extra-step pass: repaired and attached": 16.99983391463212,
+      "all types logged: Haiku, guidelines only: unrepaired": 5.7299451918286,
+      "all types logged: Haiku, guidelines only: repaired": 9.640923434645408,
+      "all types logged: Haiku, guidelines only: attached, equal size": 6.5492443115761505,
+      "all types logged: Haiku, guidelines only: attached": 28.449260920112938,
+      "all types logged: Haiku, guidelines only: repaired and attached": 31.588274373027737,
+      "all types logged: Haiku, guidelines only, with extra-step pass: unrepaired": 5.7299451918286,
+      "all types logged: Haiku, guidelines only, with extra-step pass: repaired": 11.655871117754526,
+      "all types logged: Haiku, guidelines only, with extra-step pass: attached, equal size": 8.223550905165254,
+      "all types logged: Haiku, guidelines only, with extra-step pass: attached": 28.449260920112938,
+      "all types logged: Haiku, guidelines only, with extra-step pass: repaired and attached": 33.228533466201625,
+      "all types logged: Haiku, messages + guidelines: unrepaired": 5.816309583125727,
+      "all types logged: Haiku, messages + guidelines: repaired": 7.4789902009632945,
+      "all types logged: Haiku, messages + guidelines: attached, equal size": 7.2559375519016776,
+      "all types logged: Haiku, messages + guidelines: attached": 36.84454409566517,
+      "all types logged: Haiku, messages + guidelines: repaired and attached": 32.922272047832585,
+      "all types logged: Haiku, messages + guidelines, with extra-step pass: unrepaired": 5.816309583125727,
+      "all types logged: Haiku, messages + guidelines, with extra-step pass: repaired": 7.8241155954160435,
+      "all types logged: Haiku, messages + guidelines, with extra-step pass: attached, equal size": 7.302109284172064,
+      "all types logged: Haiku, messages + guidelines, with extra-step pass: attached": 36.84454409566517,
+      "all types logged: Haiku, messages + guidelines, with extra-step pass: repaired and attached": 33.11310413552566,
+      "all types logged: Haiku, placement: unrepaired": 8.131373525992359,
+      "all types logged: Haiku, placement: repaired": 8.309417040358744,
+      "all types logged: Haiku, placement: attached, equal size": 8.840225876100316,
+      "all types logged: Haiku, placement: attached": 30.11692409898688,
+      "all types logged: Haiku, placement: repaired and attached": 27.27786082046172,
+      "all types logged: Haiku, placement, with extra-step pass: unrepaired": 8.131373525992359,
+      "all types logged: Haiku, placement, with extra-step pass: repaired": 8.557382494602226,
+      "all types logged: Haiku, placement, with extra-step pass: attached, equal size": 8.840225876100316,
+      "all types logged: Haiku, placement, with extra-step pass: attached": 30.11692409898688,
+      "all types logged: Haiku, placement, with extra-step pass: repaired and attached": 27.283839893705366,
+      "half the types logged: Sonnet, messages + guidelines, all passes: unrepaired": 6.24813153961136,
+      "half the types logged: Sonnet, messages + guidelines, all passes: repaired": 10.43614017605049,
+      "half the types logged: Sonnet, messages + guidelines, all passes: attached, equal size": 8.694901179206113,
+      "half the types logged: Sonnet, messages + guidelines, all passes: attached": 16.415379505065605,
+      "half the types logged: Sonnet, messages + guidelines, all passes: repaired and attached": 18.848364059126393,
+      "half the guidelines missing: Sonnet, guidelines only: unrepaired": 4.1307091845208435,
+      "half the guidelines missing: Sonnet, guidelines only: repaired": 7.504899518352433,
+      "half the guidelines missing: Sonnet, guidelines only: attached, equal size": 5.542102640757349,
+      "half the guidelines missing: Sonnet, guidelines only: attached": 17.838398937053647,
+      "half the guidelines missing: Sonnet, guidelines only: repaired and attached": 22.128217904002657,
+      "half the guidelines missing: Sonnet, messages + guidelines: unrepaired": 5.368875602059458,
+      "half the guidelines missing: Sonnet, messages + guidelines: repaired": 11.895034047500415,
+      "half the guidelines missing: Sonnet, messages + guidelines: attached, equal size": 8.781597741238997,
+      "half the guidelines missing: Sonnet, messages + guidelines: attached": 25.852848364059128,
+      "half the guidelines missing: Sonnet, messages + guidelines: repaired and attached": 31.325693406410895,
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass: unrepaired": 6.2974588938714495,
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass: repaired": 11.508387311077895,
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass: attached, equal size": 10.677462215578808,
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass: attached": 27.010131207440626,
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass: repaired and attached": 28.92177379172895
+    },
+    "equal size": {
+      "all types logged: Sonnet, guidelines only, complete": {
+        "n": 6,
+        "mean": 0.011542933067596758,
+        "t_interval": [
+          -0.028969786948511295,
+          0.052055653083704814
+        ],
+        "p": 0.49679037576161184,
+        "per_seed": [
+          0.011459890383657245,
+          -0.06278026905829603,
+          0.026407573492775338,
+          0.03188839063278526,
+          0.014947683109118093,
+          0.047334329845540646
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, guidelines only, exact": {
+        "n": 6,
+        "mean": -0.03097492110945027,
+        "t_interval": [
+          -0.08875286980898897,
+          0.026803027590088437
+        ],
+        "p": 0.22665137730681695,
+        "per_seed": [
+          -0.08021923268560038,
+          -0.09965122072745397,
+          -0.020428500249128068,
+          -0.02740408570004982,
+          -0.014449427005480853,
+          0.05630293971101147
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, guidelines only, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.0061451586115263135,
+        "t_interval": [
+          -0.12525334319800538,
+          0.11296302597495275
+        ],
+        "p": 0.8449301674539148,
+        "per_seed": [
+          0.013452914798206317,
+          -0.06078724464374685,
+          0.028898854010961594
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, guidelines only, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.029729280850357104,
+        "t_interval": [
+          -0.11775084567684922,
+          0.05829228397613502
+        ],
+        "p": 0.2833403695703004,
+        "per_seed": [
+          -0.02740408570004982,
+          -0.06626806178375688,
+          0.0044843049327353834
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, messages + guidelines, complete": {
+        "n": 6,
+        "mean": -0.029812323534296636,
+        "t_interval": [
+          -0.08078936153033113,
+          0.021164714461737857
+        ],
+        "p": 0.19307753321732654,
+        "per_seed": [
+          0.03039362232187348,
+          -0.0034877927254609586,
+          -0.10612855007473843,
+          -0.012954658694569021,
+          -0.06576980568011959,
+          -0.020926756352765308
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, messages + guidelines, exact": {
+        "n": 6,
+        "mean": -0.08570004982561037,
+        "t_interval": [
+          -0.13790194959721602,
+          -0.033498150054004715
+        ],
+        "p": 0.0083267369191089,
+        "per_seed": [
+          -0.014947683109118093,
+          -0.06278026905829598,
+          -0.14299950174389636,
+          -0.09167912306925763,
+          -0.1400099651220727,
+          -0.06178375685102144
+        ],
+        "p_holm": 0.24980210757326698
+      },
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.052316890881913304,
+        "t_interval": [
+          -0.17264502352892028,
+          0.06801124176509366
+        ],
+        "p": 0.20229131256538407,
+        "per_seed": [
+          -0.009965122072745358,
+          -0.04185351270553073,
+          -0.10513203786746383
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.05680119581464871,
+        "t_interval": [
+          -0.12219072549407728,
+          0.008588333864779862
+        ],
+        "p": 0.0647145856092916,
+        "per_seed": [
+          -0.041355256601893375,
+          -0.041853512705530616,
+          -0.08719481813652213
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, placement, complete": {
+        "n": 6,
+        "mean": 0.0012456402590931652,
+        "t_interval": [
+          -0.05244324180576528,
+          0.05493452232395161
+        ],
+        "p": 0.9547524818931056,
+        "per_seed": [
+          0.02291978076731438,
+          -0.07972097658196309,
+          0.05331340308918786,
+          -0.025411061285500747,
+          -0.013951170901843613,
+          0.0503238664673642
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, placement, exact": {
+        "n": 6,
+        "mean": -0.04010961634280019,
+        "t_interval": [
+          -0.11342119624471607,
+          0.033201963559115685
+        ],
+        "p": 0.21861070946008035,
+        "per_seed": [
+          -0.06776283009466866,
+          -0.1370204285002491,
+          0.03786746387643247,
+          -0.058794220229197836,
+          -0.06078724464374685,
+          0.045839561534628814
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, placement, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.003653878093339983,
+        "t_interval": [
+          -0.19057398865182562,
+          0.18326623246514567
+        ],
+        "p": 0.9406319723535375,
+        "per_seed": [
+          0.023418036870951675,
+          -0.08868958644743397,
+          0.05430991529646234
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, placement, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.017937219730941718,
+        "t_interval": [
+          -0.24642289239584445,
+          0.210548452933961
+        ],
+        "p": 0.7676887467979918,
+        "per_seed": [
+          -0.003986048829098143,
+          -0.11609367214748384,
+          0.06626806178375683
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, guidelines only, complete": {
+        "n": 3,
+        "mean": 0.06294635442617502,
+        "t_interval": [
+          -0.10366760559835231,
+          0.22956031445070235
+        ],
+        "p": 0.24555711140601397,
+        "per_seed": [
+          0.13153961136023912,
+          -0.0024912805181863673,
+          0.059790732436472316
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, guidelines only, exact": {
+        "n": 3,
+        "mean": -0.0078060122903172435,
+        "t_interval": [
+          -0.06907502461661152,
+          0.05346300003597703
+        ],
+        "p": 0.6385791415009459,
+        "per_seed": [
+          0.016940707523667164,
+          -0.03238664673642255,
+          -0.007972097658196342
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, guidelines only, with extra-step pass, complete": {
+        "n": 3,
+        "mean": 0.014449427005480816,
+        "t_interval": [
+          -0.2713257417936599,
+          0.3002245958046215
+        ],
+        "p": 0.8479562263045175,
+        "per_seed": [
+          0.13702042850024915,
+          -0.0024912805181863673,
+          -0.09118086696562033
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, guidelines only, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.01312074406244812,
+        "t_interval": [
+          -0.25478178408649044,
+          0.22854029596159417
+        ],
+        "p": 0.8370226124512902,
+        "per_seed": [
+          0.08868958644743397,
+          -0.022919780767314435,
+          -0.10513203786746389
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, messages + guidelines, complete": {
+        "n": 3,
+        "mean": -0.030393622321873443,
+        "t_interval": [
+          -0.1896196913597837,
+          0.1288324467160368
+        ],
+        "p": 0.4977963654604607,
+        "per_seed": [
+          -0.0577977080219233,
+          -0.07623318385650224,
+          0.04285002491280521
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, messages + guidelines, exact": {
+        "n": 3,
+        "mean": -0.037701378508553395,
+        "t_interval": [
+          -0.1926971280739843,
+          0.11729437105687748
+        ],
+        "p": 0.40513308195439657,
+        "per_seed": [
+          -0.05829596412556054,
+          -0.08719481813652213,
+          0.0323866467364225
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, messages + guidelines, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.01860156120245804,
+        "t_interval": [
+          -0.23070043773933194,
+          0.19349731533441586
+        ],
+        "p": 0.7421913096330984,
+        "per_seed": [
+          0.01743896362730446,
+          -0.11609367214748378,
+          0.04285002491280521
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, messages + guidelines, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.011293805015778091,
+        "t_interval": [
+          -0.1588927263868966,
+          0.13630511635534043
+        ],
+        "p": 0.7732653027180256,
+        "per_seed": [
+          0.01145989038365719,
+          -0.07872446437468855,
+          0.03338315894369709
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, placement, complete": {
+        "n": 3,
+        "mean": 0.014615512373359896,
+        "t_interval": [
+          -0.037226798629256874,
+          0.06645782337597667
+        ],
+        "p": 0.3489514162929032,
+        "per_seed": [
+          0.03786746387643247,
+          0.008470353761833582,
+          -0.0024912805181863673
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, placement, exact": {
+        "n": 3,
+        "mean": -0.02956319548247799,
+        "t_interval": [
+          -0.08847391853421079,
+          0.029347527569254808
+        ],
+        "p": 0.16346141640829387,
+        "per_seed": [
+          -0.03388141504733433,
+          -0.003986048829098143,
+          -0.05082212257100149
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, placement, with extra-step pass, complete": {
+        "n": 3,
+        "mean": 0.014947683109118074,
+        "t_interval": [
+          -0.03324464378589573,
+          0.06314001000413187
+        ],
+        "p": 0.31367662381916883,
+        "per_seed": [
+          0.03687095166915788,
+          0.007972097658196342,
+          0.0
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, placement, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.00016608536787909856,
+        "t_interval": [
+          -0.056156861128825376,
+          0.05582469039306718
+        ],
+        "p": 0.9909755966033282,
+        "per_seed": [
+          0.020926756352765308,
+          0.0024912805181863673,
+          -0.02391629297458897
+        ],
+        "p_holm": 1.0
+      },
+      "half the types logged: Sonnet, messages + guidelines, all passes, complete": {
+        "n": 3,
+        "mean": -0.02474671981398439,
+        "t_interval": [
+          -0.03199919548189256,
+          -0.017494244146076216
+        ],
+        "p": 0.0046073918223563945,
+        "per_seed": [
+          -0.021425012456402603,
+          -0.026905829596412523,
+          -0.025909317389138042
+        ],
+        "p_holm": 0.14743653831540462
+      },
+      "half the types logged: Sonnet, messages + guidelines, all passes, exact": {
+        "n": 3,
+        "mean": 0.007806012290317225,
+        "t_interval": [
+          -0.0009752336683129569,
+          0.01658725824894741
+        ],
+        "p": 0.06206120052684267,
+        "per_seed": [
+          0.003986048829098143,
+          0.01096163428001995,
+          0.008470353761833582
+        ],
+        "p_holm": 1.0
+      },
+      "half the guidelines missing: Sonnet, guidelines only, complete": {
+        "n": 3,
+        "mean": 0.04136320223133161,
+        "t_interval": [
+          -0.01777528350200202,
+          0.10050168796466524
+        ],
+        "p": 0.0949525060636861,
+        "per_seed": [
+          0.06869479882237484,
+          0.030243902439024417,
+          0.02515090543259557
+        ],
+        "p_holm": 1.0
+      },
+      "half the guidelines missing: Sonnet, guidelines only, exact": {
+        "n": 3,
+        "mean": -0.053047119372610065,
+        "t_interval": [
+          -0.1595385091177223,
+          0.05344427037250216
+        ],
+        "p": 0.16532497700389912,
+        "per_seed": [
+          -0.025515210991167825,
+          -0.10243902439024388,
+          -0.031187122736418493
+        ],
+        "p_holm": 1.0
+      },
+      "half the guidelines missing: Sonnet, messages + guidelines, complete": {
+        "n": 3,
+        "mean": -0.13195429965882402,
+        "t_interval": [
+          -0.34659184287940226,
+          0.08268324356175424
+        ],
+        "p": 0.11812571280494935,
+        "per_seed": [
+          -0.1805691854759568,
+          -0.03219512195121954,
+          -0.1830985915492957
+        ],
+        "p_holm": 1.0
+      },
+      "half the guidelines missing: Sonnet, messages + guidelines, exact": {
+        "n": 3,
+        "mean": -0.22272383882429225,
+        "t_interval": [
+          -0.3417162317336948,
+          -0.10373144591488968
+        ],
+        "p": 0.01507049789018074,
+        "per_seed": [
+          -0.2630029440628066,
+          -0.1697560975609756,
+          -0.23541247484909456
+        ],
+        "p_holm": 0.43704443881524146
+      },
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.07376739336904643,
+        "t_interval": [
+          -0.09946690854821595,
+          -0.048067878189876914
+        ],
+        "p": 0.00649236466912651,
+        "per_seed": [
+          -0.06182531894013732,
+          -0.07999999999999996,
+          -0.07947686116700203
+        ],
+        "p_holm": 0.2012633047429218
+      },
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.1650437746997074,
+        "t_interval": [
+          -0.3824464319003979,
+          0.052358882500983084
+        ],
+        "p": 0.0823183051884157,
+        "per_seed": [
+          -0.2630029440628067,
+          -0.1375609756097561,
+          -0.09456740442655942
+        ],
+        "p_holm": 1.0
+      }
+    },
+    "both": {
+      "all types logged: Sonnet, guidelines only, complete": {
+        "n": 6,
+        "mean": 0.007141670818800849,
+        "t_interval": [
+          -0.004071395795174166,
+          0.018354737432775867
+        ],
+        "p": 0.16251106698033949,
+        "per_seed": [
+          0.017937219730941645,
+          0.002989536621823663,
+          0.009965122072745358,
+          0.019930244145490716,
+          -0.0009965122072744803,
+          -0.006975585450921806
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, guidelines only, exact": {
+        "n": 6,
+        "mean": 0.014698555057299464,
+        "t_interval": [
+          0.0003110642285906254,
+          0.029086045886008303
+        ],
+        "p": 0.046749203220911244,
+        "per_seed": [
+          0.026905829596412634,
+          0.012954658694569021,
+          0.01843547583457894,
+          0.030891878425510777,
+          0.004484304932735439,
+          -0.00548081714001003
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, guidelines only, with extra-step pass, complete": {
+        "n": 3,
+        "mean": 0.00979903670486626,
+        "t_interval": [
+          -0.007980195111819258,
+          0.027578268521551777
+        ],
+        "p": 0.14113081140907838,
+        "per_seed": [
+          0.017937219730941645,
+          0.004484304932735439,
+          0.006975585450921695
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, guidelines only, with extra-step pass, exact": {
+        "n": 3,
+        "mean": 0.02042850024912805,
+        "t_interval": [
+          0.005218936095021762,
+          0.03563806440323434
+        ],
+        "p": 0.028661440681233257,
+        "per_seed": [
+          0.02740408570004982,
+          0.015944195316392573,
+          0.017937219730941756
+        ],
+        "p_holm": 0.7165360170308315
+      },
+      "all types logged: Sonnet, messages + guidelines, complete": {
+        "n": 6,
+        "mean": -0.016276366052150788,
+        "t_interval": [
+          -0.025011356193926616,
+          -0.007541375910374959
+        ],
+        "p": 0.004927355321422331,
+        "per_seed": [
+          -0.030891878425510666,
+          -0.01843547583457894,
+          -0.012954658694569021,
+          -0.017937219730941645,
+          -0.008470353761833582,
+          -0.008968609865470878
+        ],
+        "p_holm": 0.13796594899982528
+      },
+      "all types logged: Sonnet, messages + guidelines, exact": {
+        "n": 6,
+        "mean": -0.005979073243647215,
+        "t_interval": [
+          -0.014403896153871576,
+          0.0024457496665771464
+        ],
+        "p": 0.1276949759252233,
+        "per_seed": [
+          -0.018933731938216236,
+          -0.007972097658196287,
+          0.0019930244145490716,
+          -0.010463378176382654,
+          0.0004982561036372957,
+          -0.0009965122072744803
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.02059458561700715,
+        "t_interval": [
+          -0.04116982673486546,
+          -1.9344499148837846e-05
+        ],
+        "p": 0.0499130262339901,
+        "per_seed": [
+          -0.02939711011459889,
+          -0.019431988041853532,
+          -0.012954658694569021
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, messages + guidelines, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.004982561036372735,
+        "t_interval": [
+          -0.03285225983395279,
+          0.02288713776120732
+        ],
+        "p": 0.5221815174325016,
+        "per_seed": [
+          -0.015944195316392684,
+          -0.00548081714001003,
+          0.006477329347284511
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, placement, complete": {
+        "n": 6,
+        "mean": -0.021341969772463037,
+        "t_interval": [
+          -0.0317652437479056,
+          -0.010918695797020476
+        ],
+        "p": 0.0032897809362763364,
+        "per_seed": [
+          -0.01843547583457905,
+          -0.020428500249128012,
+          -0.03786746387643247,
+          -0.007473841554558991,
+          -0.02491280518186345,
+          -0.018933731938216236
+        ],
+        "p_holm": 0.0986934280882901
+      },
+      "all types logged: Sonnet, placement, exact": {
+        "n": 6,
+        "mean": -0.022919780767314435,
+        "t_interval": [
+          -0.033440094433382445,
+          -0.012399467101246424
+        ],
+        "p": 0.002507567017497711,
+        "per_seed": [
+          -0.014449427005480908,
+          -0.01743896362730446,
+          -0.02391629297458897,
+          -0.015445939212755389,
+          -0.02491280518186345,
+          -0.04135525660189343
+        ],
+        "p_holm": 0.07773457754242903
+      },
+      "all types logged: Sonnet, placement, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.023750207606709834,
+        "t_interval": [
+          -0.05214630997021369,
+          0.0046458947567940174
+        ],
+        "p": 0.06928730567839908,
+        "per_seed": [
+          -0.015944195316392684,
+          -0.01843547583457894,
+          -0.03687095166915788
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Sonnet, placement, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.015113768476997191,
+        "t_interval": [
+          -0.031827034707238064,
+          0.0015994977532436776
+        ],
+        "p": 0.060156041320333704,
+        "per_seed": [
+          -0.008470353761833582,
+          -0.014947683109118093,
+          -0.0219232685600399
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, guidelines only, complete": {
+        "n": 3,
+        "mean": -0.00680950008304267,
+        "t_interval": [
+          -0.06599264911549896,
+          0.05237364894941362
+        ],
+        "p": 0.6696018573630228,
+        "per_seed": [
+          0.0024912805181863673,
+          -0.03388141504733433,
+          0.01096163428001995
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, guidelines only, exact": {
+        "n": 3,
+        "mean": 0.0016608536787909116,
+        "t_interval": [
+          -0.032736947740792416,
+          0.036058655098374234
+        ],
+        "p": 0.8546597599343495,
+        "per_seed": [
+          0.012456402590931726,
+          -0.013951170901843502,
+          0.006477329347284511
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, guidelines only, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.004816475668493562,
+        "t_interval": [
+          -0.07097849460349276,
+          0.06134554326650563
+        ],
+        "p": 0.7837566419969041,
+        "per_seed": [
+          0.007473841554559102,
+          -0.035376183358246105,
+          0.013452914798206317
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, guidelines only, with extra-step pass, exact": {
+        "n": 3,
+        "mean": 0.010297292808503592,
+        "t_interval": [
+          -0.03797973068418214,
+          0.05857431630118932
+        ],
+        "p": 0.4556374754585013,
+        "per_seed": [
+          0.018933731938216236,
+          -0.01195814648729443,
+          0.02391629297458897
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, messages + guidelines, complete": {
+        "n": 3,
+        "mean": -0.018269390466699915,
+        "t_interval": [
+          -0.020160064623947906,
+          -0.016378716309451924
+        ],
+        "p": 0.0005780108653513744,
+        "per_seed": [
+          -0.01843547583457905,
+          -0.018933731938216236,
+          -0.01743896362730446
+        ],
+        "p_holm": 0.018496347691243982
+      },
+      "all types logged: Haiku, messages + guidelines, exact": {
+        "n": 3,
+        "mean": -0.015113768476997155,
+        "t_interval": [
+          -0.027511748032637562,
+          -0.00271578892135675
+        ],
+        "p": 0.03447936197983451,
+        "per_seed": [
+          -0.018933731938216236,
+          -0.009466865969108063,
+          -0.016940707523667164
+        ],
+        "p_holm": 0.8275046875160283
+      },
+      "all types logged: Haiku, messages + guidelines, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.016940707523667203,
+        "t_interval": [
+          -0.02140343093922762,
+          -0.012477984108106783
+        ],
+        "p": 0.0037276115393148567,
+        "per_seed": [
+          -0.01843547583457905,
+          -0.014947683109118093,
+          -0.01743896362730446
+        ],
+        "p_holm": 0.10810073464013084
+      },
+      "all types logged: Haiku, messages + guidelines, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.01361900016608534,
+        "t_interval": [
+          -0.03236298340259252,
+          0.00512498307042184
+        ],
+        "p": 0.08888888888889,
+        "per_seed": [
+          -0.018933731938216236,
+          -0.004982561036372624,
+          -0.016940707523667164
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, placement, complete": {
+        "n": 3,
+        "mean": -0.015445939212755389,
+        "t_interval": [
+          -0.03691986971432458,
+          0.006027991288813803
+        ],
+        "p": 0.0904618290794217,
+        "per_seed": [
+          -0.00548081714001003,
+          -0.020926756352765308,
+          -0.019930244145490827
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, placement, exact": {
+        "n": 3,
+        "mean": -0.013452914798206317,
+        "t_interval": [
+          -0.04059860157346139,
+          0.013692771977048757
+        ],
+        "p": 0.16662961869163853,
+        "per_seed": [
+          -0.003986048829098143,
+          -0.025411061285500858,
+          -0.01096163428001995
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, placement, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.015944195316392646,
+        "t_interval": [
+          -0.03349214272439418,
+          0.001603752091608887
+        ],
+        "p": 0.05963664098522577,
+        "per_seed": [
+          -0.007972097658196398,
+          -0.021425012456402603,
+          -0.01843547583457894
+        ],
+        "p_holm": 1.0
+      },
+      "all types logged: Haiku, placement, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.011792061119415406,
+        "t_interval": [
+          -0.04271897298807437,
+          0.019134850749243565
+        ],
+        "p": 0.24257779057972648,
+        "per_seed": [
+          -0.0009965122072744803,
+          -0.025411061285500858,
+          -0.008968609865470878
+        ],
+        "p_holm": 1.0
+      },
+      "half the types logged: Sonnet, messages + guidelines, all passes, complete": {
+        "n": 3,
+        "mean": -0.0034877927254609586,
+        "t_interval": [
+          -0.0056316157098903,
+          -0.0013439697410316176
+        ],
+        "p": 0.019803941180394365,
+        "per_seed": [
+          -0.0024912805181863673,
+          -0.003986048829098254,
+          -0.003986048829098254
+        ],
+        "p_holm": 0.5149024706902535
+      },
+      "half the types logged: Sonnet, messages + guidelines, all passes, exact": {
+        "n": 3,
+        "mean": 0.013785085533964403,
+        "t_interval": [
+          -0.016642435415684685,
+          0.04421260648361349
+        ],
+        "p": 0.19058088962302036,
+        "per_seed": [
+          0.027902341803687003,
+          0.005979073243647215,
+          0.007473841554558991
+        ],
+        "p_holm": 1.0
+      },
+      "half the guidelines missing: Sonnet, guidelines only, complete": {
+        "n": 3,
+        "mean": 0.019239742049799984,
+        "t_interval": [
+          -0.015144707373235245,
+          0.05362419147283522
+        ],
+        "p": 0.13775506252936326,
+        "per_seed": [
+          0.011776251226692902,
+          0.01073170731707318,
+          0.03521126760563387
+        ],
+        "p_holm": 1.0
+      },
+      "half the guidelines missing: Sonnet, guidelines only, exact": {
+        "n": 3,
+        "mean": 0.0317890306165162,
+        "t_interval": [
+          -0.012366905109811976,
+          0.07594496634284438
+        ],
+        "p": 0.09032249022663193,
+        "per_seed": [
+          0.02158979391560345,
+          0.02146341463414636,
+          0.0523138832997988
+        ],
+        "p_holm": 1.0
+      },
+      "half the guidelines missing: Sonnet, messages + guidelines, complete": {
+        "n": 3,
+        "mean": -0.020716887713380688,
+        "t_interval": [
+          -0.028640912998397668,
+          -0.01279286242836371
+        ],
+        "p": 0.007810141966898589,
+        "per_seed": [
+          -0.01864573110893042,
+          -0.024390243902439046,
+          -0.019114688128772594
+        ],
+        "p_holm": 0.2108738331062619
+      },
+      "half the guidelines missing: Sonnet, messages + guidelines, exact": {
+        "n": 3,
+        "mean": -0.023310286413503228,
+        "t_interval": [
+          -0.042517287869265015,
+          -0.00410328495774144
+        ],
+        "p": 0.03477188864136909,
+        "per_seed": [
+          -0.01962708537782132,
+          -0.03219512195121954,
+          -0.01810865191146882
+        ],
+        "p_holm": 0.8275046875160283
+      },
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass, complete": {
+        "n": 3,
+        "mean": -0.007206740125603295,
+        "t_interval": [
+          -0.038247122586519515,
+          0.023833642335312925
+        ],
+        "p": 0.4230502400294006,
+        "per_seed": [
+          -0.02158979391560356,
+          0.0009756097560975618,
+          -0.001006036217303885
+        ],
+        "p_holm": 1.0
+      },
+      "half the guidelines wrong: Sonnet, messages + guidelines, with extra-step pass, exact": {
+        "n": 3,
+        "mean": -0.00033803914947116986,
+        "t_interval": [
+          -0.027238556992480033,
+          0.026562478693537693
+        ],
+        "p": 0.9617958547863371,
+        "per_seed": [
+          -0.011776251226692902,
+          0.009756097560975618,
+          0.001006036217303774
+        ],
+        "p_holm": 1.0
+      }
+    }
+  }
+}

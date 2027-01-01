@@ -1,0 +1,26 @@
+{
+  "exact": {
+    "raw guideline, routed": 0.29,
+    "raw guideline, true type": 0.44,
+    "raw guideline + 5 similar": 0.45,
+    "similar only (5)": 0.28,
+    "skills alone": 0.2,
+    "skills + log 200": 0.26
+  },
+  "tests": {
+    "raw guideline + 5 similar - skills + log 200": {
+      "both": 23,
+      "only_first": 22,
+      "only_second": 3,
+      "neither": 52,
+      "p_value": 0.00015652179718017475
+    },
+    "raw guideline, routed - skills alone": {
+      "both": 8,
+      "only_first": 21,
+      "only_second": 12,
+      "neither": 59,
+      "p_value": 0.16275565745309015
+    }
+  }
+}

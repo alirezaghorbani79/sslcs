@@ -57,7 +57,8 @@ added. Answer with its id."""
 CONDITIONS_NOTE: Final = """A path may end with its conditions in brackets: the branch \
 conditions the procedure checks, in order, to go that way; "or" separates alternative ways to \
 reach the same path (exists($x): the value x is known; nl("..."): a judgement about the \
-conversation). Use them to tell apart paths of the same procedure."""
+conversation; otherwise: none of that step's earlier branches applied). Use them to tell apart \
+paths of the same procedure."""
 GUIDELINES_SYSTEM: Final = """You read a finished customer-service conversation between a \
 customer and an agent of an online clothing store. The agent clicked buttons in the company's \
 system during the conversation (looking up accounts, verifying identity, issuing refunds, and so \

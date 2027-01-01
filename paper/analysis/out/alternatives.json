@@ -1,0 +1,197 @@
+{
+  "differences": {
+    "Sonnet, removed procedures: half removed, repaired - half removed, unrepaired, complete": {
+      "mean": 29.55955855287786,
+      "t_interval": [
+        20.652583397947076,
+        38.466533707808644
+      ],
+      "per_seed": [
+        32.87536800785084,
+        30.048780487804873,
+        25.75452716297787
+      ]
+    },
+    "Sonnet, removed procedures: half removed, repaired - full guidelines, unrepaired, complete": {
+      "mean": 4.676181072167466,
+      "t_interval": [
+        -10.007861032030593,
+        19.360223176365526
+      ],
+      "per_seed": [
+        7.458292443572134,
+        8.68292682926829,
+        -2.1126760563380254
+      ]
+    },
+    "Sonnet, removed procedures: half removed, repaired - half removed, unrepaired, exact": {
+      "mean": 22.060518981670487,
+      "t_interval": [
+        14.20327166669782,
+        29.917766296643155
+      ],
+      "per_seed": [
+        20.80471050049068,
+        25.658536585365855,
+        19.71830985915493
+      ]
+    },
+    "Sonnet, removed procedures: half removed, repaired - full guidelines, unrepaired, exact": {
+      "mean": -1.6215169697264775,
+      "t_interval": [
+        -15.56804012460137,
+        12.325006185148418
+      ],
+      "per_seed": [
+        4.317958783120707,
+        -2.341463414634143,
+        -6.841046277665996
+      ]
+    },
+    "Haiku, removed procedures: half removed, repaired - half removed, unrepaired, complete": {
+      "mean": 26.756070286419284,
+      "t_interval": [
+        11.832041712695009,
+        41.68009886014356
+      ],
+      "per_seed": [
+        26.889106967615312,
+        20.682926829268293,
+        32.69617706237425
+      ]
+    },
+    "Haiku, removed procedures: half removed, repaired - full guidelines, unrepaired, complete": {
+      "mean": 3.289631563766861,
+      "t_interval": [
+        -19.119312608791155,
+        25.698575736324877
+      ],
+      "per_seed": [
+        1.1776251226692847,
+        -4.487804878048779,
+        13.179074446680078
+      ]
+    },
+    "Haiku, removed procedures: half removed, repaired - half removed, unrepaired, exact": {
+      "mean": 12.943137109194657,
+      "t_interval": [
+        4.425085226091067,
+        21.461188992298247
+      ],
+      "per_seed": [
+        9.028459273797843,
+        15.414634146341461,
+        14.386317907444667
+      ]
+    },
+    "Haiku, removed procedures: half removed, repaired - full guidelines, unrepaired, exact": {
+      "mean": -5.8912331790113575,
+      "t_interval": [
+        -14.138735342351897,
+        2.356268984329181
+      ],
+      "per_seed": [
+        -8.341511285574091,
+        -7.219512195121952,
+        -2.112676056338028
+      ]
+    },
+    "test, 0.5 logged: selector + ours - selector, unrepaired skills, complete": {
+      "mean": 2.7404085700049854,
+      "t_interval": [
+        1.9875226809598523,
+        3.4932944590501185
+      ],
+      "per_seed": [
+        2.5411061285500747,
+        2.5909317389138042,
+        3.0891878425510777
+      ]
+    },
+    "test, 0.5 logged: selector + ours - selector, unrepaired skills, exact": {
+      "mean": 4.201959807340971,
+      "t_interval": [
+        2.445710615614942,
+        5.958208999067001
+      ],
+      "per_seed": [
+        4.334828101644245,
+        4.833084205281512,
+        3.437967115097157
+      ]
+    },
+    "test, 0.5 logged: selector + ours - mining alone, complete": {
+      "mean": 7.17488789237668,
+      "t_interval": [
+        3.5599335951793147,
+        10.789842189574046
+      ],
+      "per_seed": [
+        5.829596412556048,
+        6.975585450921773,
+        8.71948181365222
+      ]
+    },
+    "test, 0.5 logged: selector + ours - mining alone, exact": {
+      "mean": 8.78591596080385,
+      "t_interval": [
+        3.2445954571038333,
+        14.327236464503866
+      ],
+      "per_seed": [
+        7.424015944195316,
+        11.36023916292974,
+        7.5734927752864944
+      ]
+    },
+    "test, 1.0 logged: selector + ours - selector, unrepaired skills, complete": {
+      "mean": -2.1923268560039864,
+      "t_interval": [
+        -3.4300636331591043,
+        -0.9545900788488684
+      ],
+      "per_seed": [
+        -2.6905829596412523,
+        -2.19232685600399,
+        -1.6940707523667164
+      ]
+    },
+    "test, 1.0 logged: selector + ours - selector, unrepaired skills, exact": {
+      "mean": -0.8636439129712681,
+      "t_interval": [
+        -7.474054481088474,
+        5.7467666551459375
+      ],
+      "per_seed": [
+        -3.936223218734425,
+        0.6477329347284511,
+        0.6975585450921695
+      ]
+    },
+    "test, 1.0 logged: selector + ours - mining alone, complete": {
+      "mean": -6.327852516193318,
+      "t_interval": [
+        -8.3654244076871,
+        -4.2902806246995375
+      ],
+      "per_seed": [
+        -7.274539113104128,
+        -5.879422022919778,
+        -5.829596412556048
+      ]
+    },
+    "test, 1.0 logged: selector + ours - mining alone, exact": {
+      "mean": -4.56734761667497,
+      "t_interval": [
+        -11.571596400977539,
+        2.4369011676275996
+      ],
+      "per_seed": [
+        -7.822620827105132,
+        -2.9895366218236075,
+        -2.8898854010961705
+      ]
+    }
+  },
+  "dev_sequences_seen_in_build": 0.8056801195814649
+}

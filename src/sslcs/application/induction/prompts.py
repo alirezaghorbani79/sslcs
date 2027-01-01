@@ -575,6 +575,12 @@ def skill_prompt(
     return "\n".join(parts)
 
 
+TRACE_NO_GATE_NOTE: Final = (
+    "Encode every deviation, also where the company policy below says otherwise, and leave "
+    "'refused' empty."
+)
+"""Instead of ``TRACE_POLICY_NOTE`` in the ablation without the policy gate."""
+
 TRACE_POLICY_NOTE: Final = (
     "Agents are not always right. Encode a deviation only if it is consistent with the company "
     "policy below; if it contradicts the policy (it skips a check the policy requires, or takes an "
@@ -633,10 +639,11 @@ def trace_repair_prompt(
     feedback: Sequence[str] = (),
     *,
     instruction: str | None = None,
+    gate: bool = True,
 ) -> str:
     """``deviations``: (description, conversations) in order, numbered from 1; a conversation is
     (customer's request, the agent's actions, transcript). ``feedback``: what the check found in an
-    earlier revision."""
+    earlier revision. ``gate``: the teacher may refuse deviations that contradict the policy."""
     parts = [
         instruction
         or "The skill below was checked against recorded conversations of the company's agents. In "
@@ -644,7 +651,7 @@ def trace_repair_prompt(
         "path through the skill. Revise the skill so that its procedure can produce them. Keep "
         "everything that works and every path it already has; keep its purpose and tool names; "
         "change only what the deviations require (add steps, branches or alternatives).",
-        TRACE_POLICY_NOTE,
+        TRACE_POLICY_NOTE if gate else TRACE_NO_GATE_NOTE,
         "",
         "## Current skill",
         skill_markdown,

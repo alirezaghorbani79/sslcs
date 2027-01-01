@@ -1,0 +1,76 @@
+{
+  "rows": [
+    {
+      "seed": 0,
+      "conversations": 500,
+      "before": 0.192,
+      "after": 0.236,
+      "p": 0.0009406740282429508,
+      "claude before": 0.3,
+      "claude after": 0.31
+    },
+    {
+      "seed": 1,
+      "conversations": 500,
+      "before": 0.21,
+      "after": 0.216,
+      "p": 0.8151212352250139,
+      "claude before": 0.358,
+      "claude after": 0.364
+    },
+    {
+      "seed": 2,
+      "conversations": 500,
+      "before": 0.19,
+      "after": 0.202,
+      "p": 0.4050322461407623,
+      "claude before": 0.312,
+      "claude after": 0.346
+    },
+    {
+      "seed": 3,
+      "conversations": 500,
+      "before": 0.204,
+      "after": 0.182,
+      "p": 0.1351564508456707,
+      "claude before": 0.324,
+      "claude after": 0.32
+    },
+    {
+      "seed": 4,
+      "conversations": 500,
+      "before": 0.208,
+      "after": 0.182,
+      "p": 0.11116111910399691,
+      "claude before": 0.346,
+      "claude after": 0.35
+    },
+    {
+      "seed": 5,
+      "conversations": 500,
+      "before": 0.182,
+      "after": 0.148,
+      "p": 0.033143967787506404,
+      "claude before": 0.296,
+      "claude after": 0.294
+    }
+  ],
+  "mean before": 0.19766666666666666,
+  "mean after": 0.19433333333333333,
+  "gain": -0.003333333333333332,
+  "t_interval": [
+    -0.034341744412984904,
+    0.02767507774631824
+  ],
+  "seeds higher": 3,
+  "seeds significant (p < 0.05)": 1,
+  "claude on the same conversations": {
+    "mean before": 0.32266666666666666,
+    "mean after": 0.33066666666666666,
+    "gain": 0.007999999999999998,
+    "t_interval": [
+      -0.006419719228861535,
+      0.02241971922886153
+    ]
+  }
+}

@@ -1,0 +1,1976 @@
+{
+  "breadth": {
+    "Sonnet, guidelines only, complete": {
+      "types": 55,
+      "higher": 40,
+      "lower": 14,
+      "higher by 5 or more": 31,
+      "lower by 5 or more": 5,
+      "gain, conversations weighted equally": 11.23567513702043,
+      "gain, types weighted equally": {
+        "mean": 9.611718715448507,
+        "t_interval": [
+          7.308192592623858,
+          11.915244838273157
+        ],
+        "per_seed": [
+          12.397315995902629,
+          7.955807972934222,
+          8.889321541928924,
+          11.846661669785673,
+          6.777109838263751,
+          9.804095273875841
+        ]
+      },
+      "smallest gain without one type": [
+        "jeans",
+        10.321921308124681
+      ],
+      "per_type": {
+        "cost": -14.965986394557824,
+        "recover_password": -11.442786069651742,
+        "promo_code_out_of_date": -10.606060606060607,
+        "manage_upgrade": -7.971014492753623,
+        "status_active": -5.555555555555556,
+        "status_payment_method": -4.320987654320988,
+        "bad_price_yesterday": -4.166666666666667,
+        "recover_username": -2.7777777777777777,
+        "shopping_cart": -2.6666666666666665,
+        "out_of_stock_general": -2.380952380952381,
+        "promo_code_invalid": -1.8518518518518519,
+        "refund_status": -0.9259259259259259,
+        "manage_create": -0.6172839506172839,
+        "bad_price_competitor": -0.5555555555555555,
+        "manage_cancel": 0,
+        "status_quantity": 7.401486830834377e-17,
+        "out_of_stock_one_item": 0.6666666666666666,
+        "status_credit_missing": 1.4492753623188406,
+        "manage_extension": 1.5151515151515154,
+        "missing": 1.6025641025641024,
+        "manage_downgrade": 2,
+        "manage_payment_method": 2.380952380952381,
+        "mistimed_billing_never_bought": 2.9761904761904767,
+        "manage_change_address": 3.3333333333333335,
+        "manage_change_phone": 5,
+        "manage_dispute_bill": 7.456140350877193,
+        "reset_2fa": 7.857142857142857,
+        "manage_pay_bill": 9.375,
+        "refund_initiate": 9.523809523809524,
+        "timing": 10.377358490566039,
+        "search_results": 10.897435897435898,
+        "status_due_date": 11.111111111111112,
+        "status_shipping_question": 11.538461538461538,
+        "credit_card": 11.949685534591195,
+        "status_due_amount": 12.162162162162161,
+        "policy": 12.654320987654321,
+        "status_delivery_time": 13.095238095238095,
+        "status_mystery_fee": 14.102564102564102,
+        "mistimed_billing_already_returned": 15.4320987654321,
+        "status_service_removed": 17.204301075268816,
+        "refund_update": 17.61904761904762,
+        "return_size": 18.859649122807017,
+        "status": 19.1358024691358,
+        "manage_change_name": 21.666666666666668,
+        "manage": 22.333333333333332,
+        "status_service_added": 23.076923076923077,
+        "return_color": 23.14814814814815,
+        "slow_speed": 23.333333333333332,
+        "pricing": 23.93939393939394,
+        "boots": 30.05952380952381,
+        "return_stain": 31.313131313131315,
+        "jacket": 31.446540880503143,
+        "membership": 34.523809523809526,
+        "shirt": 36.333333333333336,
+        "jeans": 47
+      }
+    },
+    "Sonnet, guidelines only, exact": {
+      "types": 55,
+      "higher": 37,
+      "lower": 18,
+      "higher by 5 or more": 27,
+      "lower by 5 or more": 7,
+      "gain, conversations weighted equally": 8.395615346287991,
+      "gain, types weighted equally": {
+        "mean": 6.6341850966453,
+        "t_interval": [
+          4.443845981728572,
+          8.824524211562029
+        ],
+        "per_seed": [
+          5.89929647669114,
+          6.894224229324029,
+          6.45464026582623,
+          7.28887209433354,
+          3.4159157135545875,
+          9.852161800142275
+        ]
+      },
+      "smallest gain without one type": [
+        "membership",
+        7.7225354519050065
+      ],
+      "per_type": {
+        "refund_status": -25.925925925925927,
+        "recover_username": -19.675925925925927,
+        "status_active": -13.88888888888889,
+        "cost": -13.26530612244898,
+        "recover_password": -10.199004975124378,
+        "promo_code_out_of_date": -6.818181818181818,
+        "status_quantity": -6.790123456790123,
+        "manage_upgrade": -3.623188405797101,
+        "mistimed_billing_never_bought": -3.571428571428571,
+        "bad_price_competitor": -3.3333333333333335,
+        "status_payment_method": -3.08641975308642,
+        "bad_price_yesterday": -2.9761904761904763,
+        "manage_cancel": -2.6666666666666665,
+        "promo_code_invalid": -1.8518518518518519,
+        "status_due_date": -1.8518518518518519,
+        "out_of_stock_one_item": -1.3333333333333333,
+        "manage_create": -1.2345679012345678,
+        "out_of_stock_general": -1.1904761904761905,
+        "manage_downgrade": 1.3333333333333333,
+        "status_credit_missing": 1.4492753623188406,
+        "manage_change_address": 1.6666666666666667,
+        "manage_extension": 2.0202020202020203,
+        "missing": 2.2435897435897436,
+        "manage_payment_method": 2.380952380952381,
+        "mistimed_billing_already_returned": 2.469135802469136,
+        "refund_update": 3.333333333333333,
+        "status_due_amount": 4.504504504504505,
+        "refund_initiate": 4.761904761904763,
+        "manage_change_phone": 5,
+        "status_mystery_fee": 5.128205128205128,
+        "status_shipping_question": 6.410256410256411,
+        "manage_dispute_bill": 7.017543859649123,
+        "status_delivery_time": 7.142857142857142,
+        "manage_pay_bill": 7.291666666666667,
+        "reset_2fa": 7.619047619047619,
+        "policy": 8.333333333333334,
+        "shopping_cart": 10,
+        "timing": 11.949685534591195,
+        "return_size": 14.035087719298247,
+        "manage_change_name": 15,
+        "status": 16.97530864197531,
+        "return_color": 17.59259259259259,
+        "pricing": 19.393939393939394,
+        "jacket": 19.49685534591195,
+        "search_results": 19.871794871794872,
+        "status_service_added": 20.51282051282051,
+        "return_stain": 21.21212121212121,
+        "status_service_removed": 21.50537634408602,
+        "manage": 23.333333333333332,
+        "credit_card": 24.21383647798742,
+        "slow_speed": 26.666666666666668,
+        "boots": 26.785714285714285,
+        "membership": 31.845238095238095,
+        "shirt": 33,
+        "jeans": 34.666666666666664
+      }
+    },
+    "Sonnet, messages + guidelines, complete": {
+      "types": 55,
+      "higher": 45,
+      "lower": 8,
+      "higher by 5 or more": 28,
+      "lower by 5 or more": 0,
+      "gain, conversations weighted equally": 7.955489121408403,
+      "gain, types weighted equally": {
+        "mean": 7.556655439864905,
+        "t_interval": [
+          6.116026810808027,
+          8.997284068921783
+        ],
+        "per_seed": [
+          5.928383379572201,
+          7.613413325179874,
+          9.06443153045742,
+          9.29688777510109,
+          6.892785830152905,
+          6.544030798725939
+        ]
+      },
+      "smallest gain without one type": [
+        "membership",
+        6.740133264992312
+      ],
+      "per_type": {
+        "out_of_stock_one_item": -4.666666666666667,
+        "manage_upgrade": -3.623188405797101,
+        "manage_downgrade": -2,
+        "recover_username": -1.8518518518518519,
+        "shirt": -1.6666666666666667,
+        "promo_code_out_of_date": -1.5151515151515154,
+        "manage_create": -0.6172839506172839,
+        "refund_status": -0.46296296296296297,
+        "promo_code_invalid": 0,
+        "out_of_stock_general": 0.0,
+        "shopping_cart": 0.3333333333333333,
+        "jeans": 0.6666666666666666,
+        "manage_extension": 1.0101010101010102,
+        "recover_password": 1.243781094527363,
+        "manage_cancel": 1.3333333333333333,
+        "return_color": 1.3888888888888888,
+        "return_stain": 1.5151515151515154,
+        "mistimed_billing_never_bought": 1.7857142857142863,
+        "refund_initiate": 1.9047619047619047,
+        "return_size": 2.192982456140351,
+        "bad_price_yesterday": 2.380952380952381,
+        "reset_2fa": 3.333333333333333,
+        "jacket": 3.7735849056603774,
+        "timing": 4.40251572327044,
+        "boots": 4.761904761904762,
+        "status_service_removed": 4.838709677419355,
+        "status_quantity": 4.938271604938271,
+        "bad_price_competitor": 5.0,
+        "manage_change_phone": 5,
+        "manage_change_address": 5,
+        "status": 5.555555555555555,
+        "search_results": 5.769230769230769,
+        "mistimed_billing_already_returned": 6.172839506172839,
+        "credit_card": 6.289308176100629,
+        "missing": 6.410256410256411,
+        "status_service_added": 7.6923076923076925,
+        "status_delivery_time": 8.333333333333334,
+        "manage_change_name": 8.333333333333334,
+        "status_active": 8.333333333333334,
+        "status_payment_method": 9.876543209876543,
+        "manage_dispute_bill": 10.087719298245615,
+        "status_shipping_question": 12.179487179487179,
+        "manage_pay_bill": 13.541666666666666,
+        "status_mystery_fee": 16.025641025641026,
+        "refund_update": 16.19047619047619,
+        "cost": 16.3265306122449,
+        "manage": 17,
+        "policy": 18.51851851851852,
+        "status_due_amount": 19.81981981981982,
+        "manage_payment_method": 21.428571428571427,
+        "status_credit_missing": 21.73913043478261,
+        "slow_speed": 22.333333333333332,
+        "pricing": 22.424242424242426,
+        "status_due_date": 24.537037037037038,
+        "membership": 50.29761904761905
+      }
+    },
+    "Sonnet, messages + guidelines, exact": {
+      "types": 55,
+      "higher": 39,
+      "lower": 10,
+      "higher by 5 or more": 15,
+      "lower by 5 or more": 1,
+      "gain, conversations weighted equally": 5.032386646736422,
+      "gain, types weighted equally": {
+        "mean": 4.371291405733459,
+        "t_interval": [
+          2.8612519845862847,
+          5.881330826880633
+        ],
+        "per_seed": [
+          2.765109067887584,
+          4.385310829983827,
+          6.502158284761884,
+          2.790792367082931,
+          5.201217486566042,
+          4.583160398118484
+        ]
+      },
+      "smallest gain without one type": [
+        "membership",
+        3.9808645139244834
+      ],
+      "per_type": {
+        "refund_status": -13.425925925925926,
+        "out_of_stock_one_item": -4.666666666666667,
+        "recover_username": -4.62962962962963,
+        "mistimed_billing_never_bought": -4.166666666666666,
+        "manage_change_phone": -1.6666666666666667,
+        "shirt": -1.6666666666666667,
+        "manage_cancel": -1.3333333333333333,
+        "manage_downgrade": -1.3333333333333333,
+        "manage_upgrade": -0.7246376811594203,
+        "manage_create": -0.6172839506172839,
+        "status_delivery_time": 0,
+        "shopping_cart": 0,
+        "promo_code_invalid": 0,
+        "out_of_stock_general": 0.0,
+        "promo_code_out_of_date": 0,
+        "status_mystery_fee": 0,
+        "refund_update": 0.4761904761904762,
+        "status": 0.6172839506172841,
+        "missing": 0.6410256410256411,
+        "return_color": 0.9259259259259259,
+        "manage_extension": 1.0101010101010102,
+        "return_stain": 1.0101010101010102,
+        "status_service_removed": 1.075268817204301,
+        "status_payment_method": 1.2345679012345678,
+        "recover_password": 1.4925373134328357,
+        "jeans": 1.6666666666666667,
+        "manage_change_address": 1.6666666666666667,
+        "return_size": 1.7543859649122808,
+        "status_quantity": 1.8518518518518519,
+        "refund_initiate": 1.9047619047619049,
+        "bad_price_yesterday": 2.380952380952381,
+        "jacket": 2.515723270440252,
+        "boots": 2.678571428571429,
+        "bad_price_competitor": 3.3333333333333335,
+        "reset_2fa": 3.3333333333333335,
+        "mistimed_billing_already_returned": 3.7037037037037037,
+        "status_shipping_question": 3.8461538461538463,
+        "manage_dispute_bill": 3.947368421052632,
+        "timing": 4.40251572327044,
+        "status_service_added": 4.487179487179487,
+        "manage_change_name": 5,
+        "search_results": 6.410256410256411,
+        "status_active": 8.333333333333334,
+        "status_due_amount": 9.45945945945946,
+        "status_credit_missing": 10.144927536231883,
+        "credit_card": 10.377358490566039,
+        "manage_pay_bill": 10.416666666666666,
+        "cost": 10.884353741496598,
+        "status_due_date": 12.5,
+        "manage": 15.666666666666666,
+        "policy": 15.74074074074074,
+        "pricing": 20.0,
+        "manage_payment_method": 21.428571428571427,
+        "slow_speed": 24.666666666666668,
+        "membership": 41.66666666666667
+      }
+    },
+    "Sonnet, placement, complete": {
+      "types": 55,
+      "higher": 46,
+      "lower": 9,
+      "higher by 5 or more": 32,
+      "lower by 5 or more": 1,
+      "gain, conversations weighted equally": 10.172728782594254,
+      "gain, types weighted equally": {
+        "mean": 8.84250182902512,
+        "t_interval": [
+          6.129925640942007,
+          11.555078017108231
+        ],
+        "per_seed": [
+          12.092966120161496,
+          9.934810230354133,
+          9.861493544522704,
+          7.8076897408087484,
+          4.42328448212259,
+          8.934766856181042
+        ]
+      },
+      "smallest gain without one type": [
+        "membership",
+        9.482316760635571
+      ],
+      "per_type": {
+        "manage_upgrade": -5.0724637681159415,
+        "promo_code_out_of_date": -4.545454545454546,
+        "status_payment_method": -3.0864197530864197,
+        "status_active": -2.777777777777778,
+        "out_of_stock_general": -2.380952380952381,
+        "refund_status": -1.8518518518518519,
+        "manage_create": -1.8518518518518519,
+        "recover_password": -1.243781094527363,
+        "shopping_cart": -0.3333333333333333,
+        "recover_username": 0.2314814814814814,
+        "cost": 0.6802721088435374,
+        "promo_code_invalid": 1.2345679012345678,
+        "status_quantity": 1.2345679012345678,
+        "bad_price_yesterday": 2.380952380952381,
+        "manage_payment_method": 2.380952380952381,
+        "manage_cancel": 2.6666666666666665,
+        "manage_extension": 3.0303030303030303,
+        "out_of_stock_one_item": 3.3333333333333335,
+        "manage_change_address": 3.3333333333333335,
+        "manage_dispute_bill": 3.508771929824561,
+        "status_credit_missing": 3.623188405797101,
+        "manage_downgrade": 4.666666666666667,
+        "refund_initiate": 4.761904761904762,
+        "manage_change_phone": 5,
+        "mistimed_billing_never_bought": 6.5476190476190474,
+        "return_size": 7.894736842105263,
+        "status_service_removed": 8.602150537634408,
+        "missing": 8.653846153846153,
+        "reset_2fa": 8.809523809523808,
+        "search_results": 9.294871794871796,
+        "pricing": 9.393939393939394,
+        "timing": 9.433962264150944,
+        "policy": 10.185185185185185,
+        "status_shipping_question": 10.256410256410257,
+        "credit_card": 10.377358490566039,
+        "bad_price_competitor": 10.555555555555555,
+        "refund_update": 11.428571428571429,
+        "status_delivery_time": 12.5,
+        "manage_change_name": 13.333333333333334,
+        "manage_pay_bill": 13.541666666666666,
+        "status": 13.580246913580247,
+        "status_mystery_fee": 14.102564102564102,
+        "mistimed_billing_already_returned": 14.814814814814815,
+        "status_due_amount": 16.216216216216218,
+        "status_service_added": 16.666666666666668,
+        "return_stain": 17.67676767676768,
+        "status_due_date": 18.055555555555557,
+        "jacket": 18.238993710691823,
+        "return_color": 19.444444444444443,
+        "slow_speed": 22,
+        "manage": 22.333333333333332,
+        "boots": 22.916666666666668,
+        "jeans": 27.666666666666668,
+        "shirt": 28.666666666666668,
+        "membership": 34.226190476190474
+      }
+    },
+    "Sonnet, placement, exact": {
+      "types": 55,
+      "higher": 43,
+      "lower": 11,
+      "higher by 5 or more": 24,
+      "lower by 5 or more": 3,
+      "gain, conversations weighted equally": 6.958976914133864,
+      "gain, types weighted equally": {
+        "mean": 5.51493853160722,
+        "t_interval": [
+          2.728952781444699,
+          8.300924281769742
+        ],
+        "per_seed": [
+          6.153389137490715,
+          4.61215097256805,
+          7.440087044512651,
+          5.738315510887102,
+          0.7989485926429266,
+          8.346739931541878
+        ]
+      },
+      "smallest gain without one type": [
+        "membership",
+        6.244660857679822
+      ],
+      "per_type": {
+        "refund_status": -22.685185185185187,
+        "recover_username": -5.555555555555556,
+        "status_active": -5.555555555555556,
+        "status_quantity": -3.7037037037037037,
+        "recover_password": -2.9850746268656714,
+        "manage_upgrade": -2.898550724637681,
+        "out_of_stock_general": -1.7857142857142856,
+        "promo_code_out_of_date": -1.5151515151515154,
+        "mistimed_billing_already_returned": -1.2345679012345678,
+        "refund_update": -0.9523809523809522,
+        "manage_create": -0.6172839506172839,
+        "shopping_cart": 0,
+        "status_payment_method": 7.401486830834377e-17,
+        "cost": 0.3401360544217687,
+        "refund_initiate": 0.4761904761904762,
+        "mistimed_billing_never_bought": 0.595238095238095,
+        "manage_extension": 1.0101010101010102,
+        "status_delivery_time": 1.1904761904761905,
+        "promo_code_invalid": 1.2345679012345678,
+        "return_size": 1.3157894736842106,
+        "manage_dispute_bill": 1.3157894736842106,
+        "manage_change_address": 1.6666666666666667,
+        "manage_cancel": 2,
+        "return_color": 2.314814814814815,
+        "manage_payment_method": 2.380952380952381,
+        "out_of_stock_one_item": 2.6666666666666665,
+        "manage_downgrade": 2.6666666666666665,
+        "bad_price_yesterday": 2.9761904761904763,
+        "status_credit_missing": 3.623188405797101,
+        "return_stain": 4.040404040404041,
+        "status_due_amount": 4.054054054054054,
+        "manage_change_phone": 5,
+        "status_shipping_question": 5.769230769230769,
+        "status_due_date": 6.018518518518518,
+        "bad_price_competitor": 6.111111111111111,
+        "missing": 7.051282051282051,
+        "policy": 7.098765432098766,
+        "pricing": 7.575757575757576,
+        "reset_2fa": 7.857142857142858,
+        "search_results": 8.333333333333334,
+        "manage_change_name": 8.333333333333334,
+        "manage_pay_bill": 8.333333333333334,
+        "status_service_removed": 10.21505376344086,
+        "timing": 11.0062893081761,
+        "status": 11.11111111111111,
+        "jacket": 11.320754716981131,
+        "status_mystery_fee": 12.179487179487179,
+        "status_service_added": 14.102564102564102,
+        "jeans": 21,
+        "boots": 21.428571428571427,
+        "manage": 21.666666666666668,
+        "slow_speed": 23,
+        "credit_card": 23.58490566037736,
+        "shirt": 27,
+        "membership": 31.845238095238095
+      }
+    },
+    "Haiku, guidelines only, complete": {
+      "types": 55,
+      "higher": 47,
+      "lower": 5,
+      "higher by 5 or more": 42,
+      "lower by 5 or more": 2,
+      "gain, conversations weighted equally": 18.8506892542767,
+      "gain, types weighted equally": {
+        "mean": 17.61498109623631,
+        "t_interval": [
+          0.27401502290894086,
+          34.95594716956368
+        ],
+        "per_seed": [
+          24.891648209561623,
+          10.973739698353096,
+          16.979555380794206
+        ]
+      },
+      "smallest gain without one type": [
+        "jeans",
+        18.037812979049566
+      ],
+      "per_type": {
+        "status_active": -16.666666666666668,
+        "manage_change_address": -6.666666666666667,
+        "recover_password": -3.482587064676617,
+        "recover_username": -0.9259259259259259,
+        "shopping_cart": -0.6666666666666666,
+        "reset_2fa": 0,
+        "manage_change_phone": 0,
+        "manage_payment_method": 0,
+        "refund_status": 0.9259259259259259,
+        "missing": 2.5641025641025643,
+        "status_service_removed": 3.2258064516129035,
+        "manage_change_name": 3.3333333333333335,
+        "manage_upgrade": 4.3478260869565215,
+        "status_credit_missing": 5.797101449275362,
+        "search_results": 7.051282051282051,
+        "status_due_amount": 8.108108108108109,
+        "status_due_date": 8.333333333333334,
+        "cost": 8.843537414965986,
+        "promo_code_out_of_date": 10.606060606060606,
+        "manage": 10.666666666666666,
+        "manage_cancel": 10.666666666666666,
+        "manage_dispute_bill": 11.403508771929824,
+        "credit_card": 11.949685534591195,
+        "status_mystery_fee": 12.82051282051282,
+        "manage_extension": 13.131313131313131,
+        "manage_downgrade": 13.333333333333334,
+        "refund_initiate": 14.285714285714285,
+        "manage_create": 17.28395061728395,
+        "policy": 17.901234567901234,
+        "bad_price_competitor": 18.88888888888889,
+        "status_shipping_question": 19.23076923076923,
+        "pricing": 19.393939393939394,
+        "out_of_stock_general": 20.238095238095237,
+        "status_service_added": 20.51282051282051,
+        "mistimed_billing_already_returned": 20.987654320987655,
+        "refund_update": 21.904761904761905,
+        "status_quantity": 23.45679012345679,
+        "mistimed_billing_never_bought": 26.19047619047619,
+        "bad_price_yesterday": 28.57142857142857,
+        "status": 29.012345679012345,
+        "jacket": 29.559748427672957,
+        "status_payment_method": 29.62962962962963,
+        "timing": 30.81761006289308,
+        "promo_code_invalid": 32.098765432098766,
+        "slow_speed": 34,
+        "return_stain": 34.343434343434346,
+        "status_delivery_time": 35.714285714285715,
+        "return_color": 36.111111111111114,
+        "manage_pay_bill": 36.458333333333336,
+        "return_size": 36.8421052631579,
+        "out_of_stock_one_item": 38.666666666666664,
+        "shirt": 38.666666666666664,
+        "boots": 43.452380952380956,
+        "membership": 45.23809523809524,
+        "jeans": 50.666666666666664
+      }
+    },
+    "Haiku, guidelines only, exact": {
+      "types": 55,
+      "higher": 38,
+      "lower": 15,
+      "higher by 5 or more": 30,
+      "lower by 5 or more": 5,
+      "gain, conversations weighted equally": 9.84886231523003,
+      "gain, types weighted equally": {
+        "mean": 8.538079037068135,
+        "t_interval": [
+          1.3540313032755247,
+          15.722126770860745
+        ],
+        "per_seed": [
+          11.280905188907573,
+          5.5170721679025245,
+          8.816259754394308
+        ]
+      },
+      "smallest gain without one type": [
+        "boots",
+        9.106441141295061
+      ],
+      "per_type": {
+        "status_active": -16.666666666666668,
+        "manage_payment_method": -14.285714285714285,
+        "manage_upgrade": -8.695652173913043,
+        "promo_code_out_of_date": -7.575757575757577,
+        "manage_change_address": -6.666666666666667,
+        "refund_status": -3.7037037037037037,
+        "manage_dispute_bill": -3.508771929824561,
+        "recover_username": -3.240740740740741,
+        "recover_password": -2.4875621890547266,
+        "cost": -2.0408163265306123,
+        "status_due_date": -1.851851851851851,
+        "manage_cancel": -1.3333333333333333,
+        "manage": -0.6666666666666666,
+        "shopping_cart": -0.6666666666666666,
+        "reset_2fa": -0.4761904761904762,
+        "manage_create": 0.0,
+        "manage_change_name": 0,
+        "missing": 0.6410256410256406,
+        "status_shipping_question": 1.2820512820512822,
+        "manage_downgrade": 1.3333333333333333,
+        "status_due_amount": 2.702702702702703,
+        "manage_change_phone": 3.3333333333333335,
+        "refund_initiate": 3.8095238095238098,
+        "status_service_removed": 4.301075268817205,
+        "status_credit_missing": 4.3478260869565215,
+        "search_results": 5.128205128205128,
+        "credit_card": 6.289308176100629,
+        "status_service_added": 6.41025641025641,
+        "slow_speed": 6.666666666666667,
+        "refund_update": 6.666666666666667,
+        "manage_extension": 10.101010101010102,
+        "out_of_stock_general": 10.714285714285714,
+        "policy": 11.11111111111111,
+        "status_mystery_fee": 11.538461538461538,
+        "status_delivery_time": 13.095238095238097,
+        "return_stain": 13.131313131313131,
+        "manage_pay_bill": 14.583333333333334,
+        "mistimed_billing_never_bought": 16.666666666666664,
+        "membership": 16.666666666666668,
+        "pricing": 16.96969696969697,
+        "jacket": 16.9811320754717,
+        "mistimed_billing_already_returned": 17.28395061728395,
+        "status_quantity": 17.28395061728395,
+        "return_color": 17.59259259259259,
+        "bad_price_competitor": 17.77777777777778,
+        "return_size": 18.42105263157895,
+        "timing": 19.49685534591195,
+        "promo_code_invalid": 20.98765432098765,
+        "status_payment_method": 20.987654320987655,
+        "bad_price_yesterday": 25.0,
+        "status": 27.777777777777775,
+        "out_of_stock_one_item": 32,
+        "shirt": 33.333333333333336,
+        "jeans": 35.333333333333336,
+        "boots": 35.714285714285715
+      }
+    },
+    "Haiku, messages + guidelines, complete": {
+      "types": 55,
+      "higher": 48,
+      "lower": 5,
+      "higher by 5 or more": 36,
+      "lower by 5 or more": 0,
+      "gain, conversations weighted equally": 16.010629463544262,
+      "gain, types weighted equally": {
+        "mean": 16.07692211479669,
+        "t_interval": [
+          7.878963508433012,
+          24.274880721160372
+        ],
+        "per_seed": [
+          19.332967784717287,
+          16.163376770185494,
+          12.734421789487289
+        ]
+      },
+      "smallest gain without one type": [
+        "policy",
+        15.531660692951014
+      ],
+      "per_type": {
+        "manage_change_address": -3.3333333333333335,
+        "manage_downgrade": -2.6666666666666665,
+        "refund_status": -1.8518518518518519,
+        "promo_code_out_of_date": -1.5151515151515154,
+        "recover_username": -1.3888888888888888,
+        "manage_create": 0,
+        "manage_upgrade": 0.0,
+        "refund_initiate": 0.9523809523809524,
+        "manage_extension": 1.0101010101010102,
+        "promo_code_invalid": 1.2345679012345678,
+        "missing": 1.2820512820512822,
+        "manage_dispute_bill": 1.754385964912281,
+        "cost": 2.0408163265306123,
+        "credit_card": 2.5157232704402515,
+        "shopping_cart": 2.6666666666666665,
+        "reset_2fa": 3.333333333333333,
+        "manage_change_phone": 3.3333333333333335,
+        "manage_change_name": 3.3333333333333335,
+        "search_results": 3.8461538461538463,
+        "slow_speed": 7.333333333333333,
+        "mistimed_billing_already_returned": 8.641975308641976,
+        "status_quantity": 9.876543209876543,
+        "recover_password": 11.940298507462687,
+        "refund_update": 12.380952380952381,
+        "manage": 12.666666666666666,
+        "status_mystery_fee": 15.384615384615383,
+        "out_of_stock_general": 15.476190476190474,
+        "manage_cancel": 16,
+        "status_active": 16.666666666666668,
+        "pricing": 16.96969696969697,
+        "mistimed_billing_never_bought": 17.857142857142858,
+        "status_due_amount": 18.91891891891892,
+        "status_shipping_question": 20.512820512820515,
+        "status_due_date": 21.296296296296298,
+        "status_payment_method": 22.22222222222222,
+        "status_service_removed": 22.580645161290324,
+        "timing": 23.89937106918239,
+        "bad_price_yesterday": 25,
+        "membership": 26.19047619047619,
+        "jacket": 27.044025157232703,
+        "status": 28.39506172839506,
+        "manage_payment_method": 28.57142857142857,
+        "boots": 28.571428571428573,
+        "jeans": 28.666666666666668,
+        "return_color": 28.703703703703706,
+        "shirt": 29.333333333333332,
+        "status_delivery_time": 29.761904761904763,
+        "return_stain": 32.323232323232325,
+        "status_credit_missing": 33.33333333333333,
+        "bad_price_competitor": 33.333333333333336,
+        "policy": 33.333333333333336,
+        "return_size": 37.719298245614034,
+        "out_of_stock_one_item": 40,
+        "manage_pay_bill": 40.625,
+        "status_service_added": 46.15384615384615
+      }
+    },
+    "Haiku, messages + guidelines, exact": {
+      "types": 55,
+      "higher": 41,
+      "lower": 8,
+      "higher by 5 or more": 35,
+      "lower by 5 or more": 0,
+      "gain, conversations weighted equally": 11.360239162929746,
+      "gain, types weighted equally": {
+        "mean": 10.952297401052586,
+        "t_interval": [
+          6.511851192564455,
+          15.392743609540718
+        ],
+        "per_seed": [
+          12.517752366892056,
+          11.33457693079235,
+          9.004562905473353
+        ]
+      },
+      "smallest gain without one type": [
+        "shirt",
+        10.901039005280191
+      ],
+      "per_type": {
+        "manage_change_address": -3.3333333333333335,
+        "refund_status": -2.7777777777777777,
+        "search_results": -1.9230769230769231,
+        "recover_username": -1.8518518518518519,
+        "manage_dispute_bill": -1.7543859649122806,
+        "manage_upgrade": -1.4492753623188406,
+        "manage_downgrade": -1.3333333333333333,
+        "missing": -0.6410256410256411,
+        "manage_change_phone": 0,
+        "manage_extension": 0.0,
+        "manage_create": 0,
+        "mistimed_billing_never_bought": 0.0,
+        "shopping_cart": 0,
+        "promo_code_out_of_date": 0,
+        "cost": 0.6802721088435374,
+        "mistimed_billing_already_returned": 1.2345679012345678,
+        "promo_code_invalid": 1.2345679012345678,
+        "credit_card": 1.2578616352201257,
+        "refund_initiate": 1.9047619047619049,
+        "slow_speed": 2,
+        "status_delivery_time": 5.952380952380952,
+        "status_mystery_fee": 6.41025641025641,
+        "manage_change_name": 6.666666666666667,
+        "refund_update": 6.666666666666667,
+        "manage_pay_bill": 7.291666666666667,
+        "status_shipping_question": 10.256410256410255,
+        "manage": 10.666666666666666,
+        "recover_password": 11.44278606965174,
+        "status_due_amount": 11.711711711711711,
+        "out_of_stock_general": 11.904761904761905,
+        "manage_cancel": 12,
+        "status_quantity": 12.345679012345679,
+        "pricing": 14.545454545454545,
+        "policy": 14.814814814814815,
+        "status_service_removed": 16.129032258064516,
+        "status_due_date": 16.666666666666664,
+        "bad_price_yesterday": 16.666666666666668,
+        "status_active": 16.666666666666668,
+        "timing": 18.867924528301888,
+        "status": 19.135802469135804,
+        "return_color": 19.444444444444446,
+        "reset_2fa": 20.0,
+        "return_size": 20.175438596491226,
+        "return_stain": 20.202020202020204,
+        "membership": 20.238095238095237,
+        "status_payment_method": 20.98765432098765,
+        "status_credit_missing": 21.73913043478261,
+        "bad_price_competitor": 22.22222222222222,
+        "jacket": 26.41509433962264,
+        "boots": 26.78571428571429,
+        "status_service_added": 28.205128205128204,
+        "manage_payment_method": 28.57142857142857,
+        "jeans": 28.666666666666668,
+        "out_of_stock_one_item": 29.333333333333332,
+        "shirt": 29.333333333333332
+      }
+    },
+    "Haiku, placement, complete": {
+      "types": 55,
+      "higher": 44,
+      "lower": 6,
+      "higher by 5 or more": 39,
+      "lower by 5 or more": 4,
+      "gain, conversations weighted equally": 12.306925759840558,
+      "gain, types weighted equally": {
+        "mean": 13.326113692002854,
+        "t_interval": [
+          2.304476408825341,
+          24.347750975180368
+        ],
+        "per_seed": [
+          18.38396608528848,
+          10.090897897294708,
+          11.503477093425374
+        ]
+      },
+      "smallest gain without one type": [
+        "membership",
+        11.891337775499743
+      ],
+      "per_type": {
+        "boots": -12.5,
+        "reset_2fa": -9.523809523809524,
+        "jeans": -8.666666666666666,
+        "shirt": -6.666666666666667,
+        "manage_create": -2.4691358024691357,
+        "refund_initiate": -1.9047619047619049,
+        "manage_change_phone": 0,
+        "manage_change_name": 0,
+        "shopping_cart": 0,
+        "manage_payment_method": 0,
+        "status_active": 0,
+        "refund_status": 0.9259259259259259,
+        "recover_password": 1.4925373134328355,
+        "recover_username": 2.314814814814815,
+        "jacket": 2.5157232704402515,
+        "manage_change_address": 3.3333333333333335,
+        "status_mystery_fee": 5.128205128205129,
+        "manage": 5.333333333333333,
+        "search_results": 7.051282051282051,
+        "missing": 9.615384615384615,
+        "status_service_removed": 9.67741935483871,
+        "status_credit_missing": 10.144927536231885,
+        "promo_code_out_of_date": 10.606060606060606,
+        "credit_card": 11.320754716981131,
+        "slow_speed": 11.333333333333334,
+        "refund_update": 11.428571428571429,
+        "manage_upgrade": 11.594202898550725,
+        "manage_dispute_bill": 12.280701754385966,
+        "timing": 13.20754716981132,
+        "manage_cancel": 13.333333333333334,
+        "status_shipping_question": 14.102564102564102,
+        "manage_extension": 14.141414141414142,
+        "policy": 15.4320987654321,
+        "bad_price_competitor": 15.555555555555557,
+        "manage_downgrade": 16,
+        "bad_price_yesterday": 16.666666666666668,
+        "status_quantity": 17.28395061728395,
+        "cost": 19.727891156462583,
+        "status_due_amount": 19.81981981981982,
+        "status_due_date": 20.37037037037037,
+        "pricing": 20.606060606060606,
+        "status_payment_method": 23.45679012345679,
+        "status": 25.925925925925927,
+        "membership": 26.78571428571429,
+        "mistimed_billing_already_returned": 27.160493827160494,
+        "out_of_stock_general": 27.380952380952383,
+        "return_color": 29.62962962962963,
+        "mistimed_billing_never_bought": 30.952380952380953,
+        "return_size": 31.57894736842105,
+        "promo_code_invalid": 32.098765432098766,
+        "status_delivery_time": 32.142857142857146,
+        "return_stain": 32.323232323232325,
+        "manage_pay_bill": 34.375,
+        "status_service_added": 37.17948717948718,
+        "out_of_stock_one_item": 41.333333333333336
+      }
+    },
+    "Haiku, placement, exact": {
+      "types": 55,
+      "higher": 40,
+      "lower": 11,
+      "higher by 5 or more": 30,
+      "lower by 5 or more": 5,
+      "gain, conversations weighted equally": 6.4441122737086864,
+      "gain, types weighted equally": {
+        "mean": 7.013762310321642,
+        "t_interval": [
+          4.276725733551297,
+          9.750798887091987
+        ],
+        "per_seed": [
+          8.070096459195158,
+          7.099675010324548,
+          5.87151546144522
+        ]
+      },
+      "smallest gain without one type": [
+        "status",
+        5.973715651135006
+      ],
+      "per_type": {
+        "boots": -10.119047619047619,
+        "reset_2fa": -9.523809523809524,
+        "promo_code_out_of_date": -9.090909090909092,
+        "shirt": -6.666666666666667,
+        "jeans": -5.333333333333333,
+        "refund_initiate": -2.857142857142857,
+        "manage_create": -2.4691358024691357,
+        "status_shipping_question": -1.2820512820512822,
+        "membership": -1.1904761904761905,
+        "refund_status": -0.9259259259259259,
+        "slow_speed": -0.6666666666666666,
+        "manage_change_phone": 0,
+        "shopping_cart": 0,
+        "manage_payment_method": 0,
+        "status_active": 0,
+        "recover_username": 0.925925925925926,
+        "recover_password": 0.9950248756218903,
+        "manage_cancel": 1.3333333333333333,
+        "jacket": 1.886792452830189,
+        "manage_upgrade": 2.898550724637681,
+        "manage_change_name": 3.3333333333333335,
+        "manage_change_address": 3.3333333333333335,
+        "status_mystery_fee": 3.8461538461538463,
+        "manage": 4.666666666666667,
+        "status_payment_method": 4.938271604938271,
+        "refund_update": 5.714285714285714,
+        "search_results": 7.6923076923076925,
+        "missing": 8.333333333333334,
+        "status_credit_missing": 8.695652173913043,
+        "credit_card": 8.80503144654088,
+        "pricing": 9.09090909090909,
+        "manage_downgrade": 9.333333333333334,
+        "manage_dispute_bill": 9.649122807017543,
+        "cost": 10.204081632653061,
+        "out_of_stock_general": 10.714285714285715,
+        "status_due_amount": 10.81081081081081,
+        "manage_extension": 11.11111111111111,
+        "status_due_date": 11.11111111111111,
+        "status_service_removed": 11.827956989247312,
+        "status_delivery_time": 11.904761904761905,
+        "return_stain": 12.121212121212123,
+        "timing": 12.578616352201259,
+        "manage_pay_bill": 13.541666666666666,
+        "status_quantity": 13.580246913580247,
+        "return_color": 14.814814814814815,
+        "bad_price_competitor": 15.555555555555555,
+        "policy": 16.049382716049383,
+        "bad_price_yesterday": 16.666666666666668,
+        "return_size": 17.54385964912281,
+        "mistimed_billing_never_bought": 19.047619047619047,
+        "promo_code_invalid": 20.98765432098765,
+        "mistimed_billing_already_returned": 20.987654320987655,
+        "status_service_added": 21.794871794871796,
+        "status": 23.45679012345679,
+        "out_of_stock_one_item": 24
+      }
+    }
+  },
+  "unlogged": {
+    "dev": {
+      "conversations": 2007,
+      "unlogged_per_seed": [
+        398,
+        398,
+        410
+      ],
+      "rows": {
+        "all, mined, complete": {
+          "mean": 75.73492775286498,
+          "t_interval": [
+            73.37347648733751,
+            78.09637901839244
+          ],
+          "per_seed": [
+            76.3328350772297,
+            76.23318385650224,
+            74.63876432486299
+          ]
+        },
+        "all, mined, exact": {
+          "mean": 63.826606875934225,
+          "t_interval": [
+            60.915951007876565,
+            66.73726274399189
+          ],
+          "per_seed": [
+            65.17189835575485,
+            63.27852516193323,
+            63.0293971101146
+          ]
+        },
+        "all, unrepaired, complete": {
+          "mean": 51.73559209433649,
+          "t_interval": [
+            41.89551984526684,
+            61.57566434340614
+          ],
+          "per_seed": [
+            53.61235675137021,
+            54.40956651718983,
+            47.18485301444943
+          ]
+        },
+        "all, unrepaired, exact": {
+          "mean": 33.94784919448597,
+          "t_interval": [
+            31.69145357866134,
+            36.2042448103106
+          ],
+          "per_seed": [
+            33.78176382660688,
+            34.9277528649726,
+            33.134030891878425
+          ]
+        },
+        "all, repaired, complete": {
+          "mean": 59.42534462713835,
+          "t_interval": [
+            51.78906708485907,
+            67.06162216941763
+          ],
+          "per_seed": [
+            59.1429995017439,
+            62.63079222720478,
+            56.502242152466366
+          ]
+        },
+        "all, repaired, exact": {
+          "mean": 38.913801694070756,
+          "t_interval": [
+            33.4635419507706,
+            44.364061437370914
+          ],
+          "per_seed": [
+            36.422521175884405,
+            39.76083707025411,
+            40.55804683607374
+          ]
+        },
+        "all, repaired + extra-step, complete": {
+          "mean": 59.458561700714164,
+          "t_interval": [
+            51.88675480857642,
+            67.03036859285191
+          ],
+          "per_seed": [
+            59.19282511210763,
+            62.63079222720478,
+            56.55206776283009
+          ]
+        },
+        "all, repaired + extra-step, exact": {
+          "mean": 45.04235176880917,
+          "t_interval": [
+            35.19397959966061,
+            54.89072393795773
+          ],
+          "per_seed": [
+            40.55804683607374,
+            48.08171400099651,
+            46.48729446935725
+          ]
+        },
+        "unlogged, mined, complete": {
+          "mean": 18.00261469951383,
+          "t_interval": [
+            15.794746648326386,
+            20.210482750701274
+          ],
+          "per_seed": [
+            18.84422110552764,
+            18.090452261306535,
+            17.073170731707318
+          ]
+        },
+        "unlogged, mined, exact": {
+          "mean": 0,
+          "t_interval": [
+            0.0,
+            0.0
+          ],
+          "per_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "unlogged, unrepaired, complete": {
+          "mean": 11.481799240102953,
+          "t_interval": [
+            2.9037137488163864,
+            20.05988473138952
+          ],
+          "per_seed": [
+            14.07035175879397,
+            12.814070351758794,
+            7.560975609756097
+          ]
+        },
+        "unlogged, unrepaired, exact": {
+          "mean": 1.244025003064101,
+          "t_interval": [
+            0.6176459611686284,
+            1.8704040449595736
+          ],
+          "per_seed": [
+            1.507537688442211,
+            1.0050251256281406,
+            1.2195121951219512
+          ]
+        },
+        "unlogged, repaired, complete": {
+          "mean": 14.011929566531846,
+          "t_interval": [
+            11.808331420390967,
+            16.215527712672724
+          ],
+          "per_seed": [
+            13.06532663316583,
+            14.824120603015075,
+            14.146341463414632
+          ]
+        },
+        "unlogged, repaired, exact": {
+          "mean": 3.271642766678923,
+          "t_interval": [
+            -6.5007782810217485,
+            13.044063814379594
+          ],
+          "per_seed": [
+            1.256281407035176,
+            0.7537688442211055,
+            7.804878048780488
+          ]
+        },
+        "unlogged, repaired + extra-step, complete": {
+          "mean": 14.09568166033419,
+          "t_interval": [
+            11.596683181723828,
+            16.59468013894455
+          ],
+          "per_seed": [
+            13.06532663316583,
+            15.07537688442211,
+            14.146341463414632
+          ]
+        },
+        "unlogged, repaired + extra-step, exact": {
+          "mean": 3.439146954283613,
+          "t_interval": [
+            -5.97368179997569,
+            12.851975708542916
+          ],
+          "per_seed": [
+            1.507537688442211,
+            1.0050251256281406,
+            7.804878048780488
+          ]
+        },
+        "logged, mined, complete": {
+          "mean": 90.19536190124455,
+          "t_interval": [
+            88.52048731984274,
+            91.87023648264636
+          ],
+          "per_seed": [
+            90.55313859540087,
+            90.61528899937849,
+            89.41765810895429
+          ]
+        },
+        "logged, mined, exact": {
+          "mean": 79.81158737268798,
+          "t_interval": [
+            76.60624572649321,
+            83.01692901888275
+          ],
+          "per_seed": [
+            81.29272840273461,
+            78.93101305158483,
+            79.21102066374452
+          ]
+        },
+        "logged, unrepaired, complete": {
+          "mean": 61.8165093318358,
+          "t_interval": [
+            52.08780992716725,
+            71.54520873650436
+          ],
+          "per_seed": [
+            63.39341205717837,
+            64.69857054070852,
+            57.357545397620534
+          ]
+        },
+        "logged, unrepaired, exact": {
+          "mean": 42.13713069577449,
+          "t_interval": [
+            39.53745676301528,
+            44.7368046285337
+          ],
+          "per_seed": [
+            41.76507147296458,
+            43.31883157240522,
+            41.32748904195366
+          ]
+        },
+        "logged, repaired, complete": {
+          "mean": 70.79107436657115,
+          "t_interval": [
+            61.980929064295566,
+            79.60121966884674
+          ],
+          "per_seed": [
+            70.54070851460534,
+            74.45618396519578,
+            67.37633061991234
+          ]
+        },
+        "logged, repaired, exact": {
+          "mean": 47.832525741306696,
+          "t_interval": [
+            41.97369787433071,
+            53.69135360828268
+          ],
+          "per_seed": [
+            45.12119328775637,
+            49.40957116221256,
+            48.966812773951155
+          ]
+        },
+        "logged, repaired + extra-step, complete": {
+          "mean": 70.81194683578425,
+          "t_interval": [
+            62.16154867619065,
+            79.46234499537786
+          ],
+          "per_seed": [
+            70.60285891858297,
+            74.39403356121814,
+            67.43894802755166
+          ]
+        },
+        "logged, repaired + extra-step, exact": {
+          "mean": 55.454116306483606,
+          "t_interval": [
+            43.462511399312014,
+            67.4457212136552
+          ],
+          "per_seed": [
+            50.21752641392169,
+            59.72653822249845,
+            56.41828428303069
+          ]
+        },
+        "unlogged: repaired - mined, complete": {
+          "mean": -3.9906851329819855,
+          "t_interval": [
+            -7.8607492166688955,
+            -0.12062104929507544
+          ],
+          "per_seed": [
+            -5.778894472361811,
+            -3.2663316582914597,
+            -2.9268292682926855
+          ]
+        },
+        "unlogged: repaired - mined, exact": {
+          "mean": 3.271642766678923,
+          "t_interval": [
+            -6.5007782810217485,
+            13.044063814379594
+          ],
+          "per_seed": [
+            1.256281407035176,
+            0.7537688442211055,
+            7.804878048780488
+          ]
+        },
+        "unlogged: repaired + extra-step - mined, complete": {
+          "mean": -3.906933039179641,
+          "t_interval": [
+            -7.935624337656051,
+            0.12175825929677009
+          ],
+          "per_seed": [
+            -5.778894472361811,
+            -3.0150753768844254,
+            -2.9268292682926855
+          ]
+        },
+        "unlogged: repaired + extra-step - mined, exact": {
+          "mean": 3.439146954283613,
+          "t_interval": [
+            -5.97368179997569,
+            12.851975708542916
+          ],
+          "per_seed": [
+            1.507537688442211,
+            1.0050251256281406,
+            7.804878048780488
+          ]
+        },
+        "unlogged: repaired - unrepaired, complete": {
+          "mean": 2.530130326428892,
+          "t_interval": [
+            -6.96381738828353,
+            12.024078041141316
+          ],
+          "per_seed": [
+            -1.0050251256281406,
+            2.0100502512562812,
+            6.585365853658535
+          ]
+        },
+        "unlogged: repaired - unrepaired, exact": {
+          "mean": 2.0276177636148223,
+          "t_interval": [
+            -7.77758586695367,
+            11.832821394183314
+          ],
+          "per_seed": [
+            -0.25125628140703493,
+            -0.25125628140703515,
+            6.585365853658536
+          ]
+        },
+        "unlogged: repaired + extra-step - unrepaired, complete": {
+          "mean": 2.6138824202312367,
+          "t_interval": [
+            -6.844369116778433,
+            12.072133957240906
+          ],
+          "per_seed": [
+            -1.0050251256281406,
+            2.2613065326633155,
+            6.585365853658535
+          ]
+        },
+        "unlogged: repaired + extra-step - unrepaired, exact": {
+          "mean": 2.195121951219512,
+          "t_interval": [
+            -7.249725504328087,
+            11.639969406767111
+          ],
+          "per_seed": [
+            0.0,
+            0.0,
+            6.585365853658536
+          ]
+        },
+        "logged: repaired - mined, complete": {
+          "mean": -19.404287534673397,
+          "t_interval": [
+            -26.82662882707146,
+            -11.981946242275336
+          ],
+          "per_seed": [
+            -20.012430080795525,
+            -16.159105034182716,
+            -22.041327489041947
+          ]
+        },
+        "logged: repaired - mined, exact": {
+          "mean": -31.979061631381292,
+          "t_interval": [
+            -41.043006868887396,
+            -22.915116393875188
+          ],
+          "per_seed": [
+            -36.17153511497824,
+            -29.52144188937227,
+            -30.244207889793365
+          ]
+        },
+        "logged: repaired + extra-step - mined, complete": {
+          "mean": -19.383415065460294,
+          "t_interval": [
+            -26.637808619516015,
+            -12.129021511404574
+          ],
+          "per_seed": [
+            -19.9502796768179,
+            -16.221255438160355,
+            -21.978710081402625
+          ]
+        },
+        "logged: repaired + extra-step - mined, exact": {
+          "mean": -24.35747106620438,
+          "t_interval": [
+            -39.4811244063114,
+            -9.233817726097355
+          ],
+          "per_seed": [
+            -31.07520198881292,
+            -19.20447482908638,
+            -22.792736380713833
+          ]
+        },
+        "logged: repaired - unrepaired, complete": {
+          "mean": 8.974565034735347,
+          "t_interval": [
+            5.030152083036727,
+            12.918977986433967
+          ],
+          "per_seed": [
+            7.147296457426975,
+            9.75761342448726,
+            10.018785222291804
+          ]
+        },
+        "logged: repaired - unrepaired, exact": {
+          "mean": 5.695395045532206,
+          "t_interval": [
+            0.3078062206938448,
+            11.082983870370567
+          ],
+          "per_seed": [
+            3.3561218147917913,
+            6.090739589807335,
+            7.639323731997493
+          ]
+        },
+        "logged: repaired + extra-step - unrepaired, complete": {
+          "mean": 8.99543750394845,
+          "t_interval": [
+            5.123401225717171,
+            12.86747378217973
+          ],
+          "per_seed": [
+            7.209446861404601,
+            9.69546302050962,
+            10.081402629931127
+          ]
+        },
+        "logged: repaired + extra-step - unrepaired, exact": {
+          "mean": 13.31698561070912,
+          "t_interval": [
+            2.724735460992628,
+            23.90923576042561
+          ],
+          "per_seed": [
+            8.45245494095711,
+            16.407706650093225,
+            15.090795241077025
+          ]
+        }
+      }
+    },
+    "test": {
+      "conversations": 2007,
+      "unlogged_per_seed": [
+        426,
+        443,
+        404
+      ],
+      "rows": {
+        "all, mined, complete": {
+          "mean": 75.2366716492277,
+          "t_interval": [
+            73.93263503709987,
+            76.54070826135553
+          ],
+          "per_seed": [
+            75.7847533632287,
+            75.18684603886398,
+            74.73841554559043
+          ]
+        },
+        "all, mined, exact": {
+          "mean": 63.41139345623651,
+          "t_interval": [
+            59.70368825801565,
+            67.11909865445736
+          ],
+          "per_seed": [
+            65.07224713502741,
+            62.18236173393124,
+            62.979571499750875
+          ]
+        },
+        "all, unrepaired, complete": {
+          "mean": 50.506560372031224,
+          "t_interval": [
+            40.8932943319236,
+            60.11982641213885
+          ],
+          "per_seed": [
+            52.665670154459384,
+            52.81514698555058,
+            46.038863976083704
+          ]
+        },
+        "all, unrepaired, exact": {
+          "mean": 33.34994187012124,
+          "t_interval": [
+            29.813536343318535,
+            36.88634739692395
+          ],
+          "per_seed": [
+            34.82810164424514,
+            33.23368211260588,
+            31.988041853512705
+          ]
+        },
+        "all, repaired, complete": {
+          "mean": 57.94718485301445,
+          "t_interval": [
+            51.15991667290421,
+            64.7344530331247
+          ],
+          "per_seed": [
+            58.29596412556054,
+            60.48829098156452,
+            55.05729945191828
+          ]
+        },
+        "all, repaired, exact": {
+          "mean": 38.79754193655539,
+          "t_interval": [
+            35.86242634547317,
+            41.73265752763761
+          ],
+          "per_seed": [
+            37.81763826606876,
+            38.46537120079721,
+            40.109616342800194
+          ]
+        },
+        "all, repaired + extra-step, complete": {
+          "mean": 58.063444610529814,
+          "t_interval": [
+            51.315413884866025,
+            64.81147533619361
+          ],
+          "per_seed": [
+            58.49526656701545,
+            60.53811659192825,
+            55.15695067264574
+          ]
+        },
+        "all, repaired + extra-step, exact": {
+          "mean": 44.47766151802026,
+          "t_interval": [
+            38.15873544245562,
+            50.7965875935849
+          ],
+          "per_seed": [
+            41.554559043348284,
+            46.18834080717489,
+            45.69008470353762
+          ]
+        },
+        "unlogged, mined, complete": {
+          "mean": 17.743191274584806,
+          "t_interval": [
+            16.55173883066777,
+            18.934643718501842
+          ],
+          "per_seed": [
+            17.370892018779344,
+            18.284424379232505,
+            17.574257425742573
+          ]
+        },
+        "unlogged, mined, exact": {
+          "mean": 0,
+          "t_interval": [
+            0.0,
+            0.0
+          ],
+          "per_seed": [
+            0,
+            0,
+            0
+          ]
+        },
+        "unlogged, unrepaired, complete": {
+          "mean": 7.399373056562961,
+          "t_interval": [
+            1.841795038037425,
+            12.956951075088497
+          ],
+          "per_seed": [
+            6.572769953051644,
+            9.932279909706546,
+            5.693069306930694
+          ]
+        },
+        "unlogged, unrepaired, exact": {
+          "mean": 0.7122611603035482,
+          "t_interval": [
+            0.061236835072190354,
+            1.3632854855349061
+          ],
+          "per_seed": [
+            0.4694835680751174,
+            0.6772009029345373,
+            0.9900990099009901
+          ]
+        },
+        "unlogged, repaired, complete": {
+          "mean": 9.078683835699882,
+          "t_interval": [
+            4.5806854207363115,
+            13.576682250663453
+          ],
+          "per_seed": [
+            7.511737089201878,
+            11.060948081264108,
+            8.663366336633663
+          ]
+        },
+        "unlogged, repaired, exact": {
+          "mean": 1.5373436685543735,
+          "t_interval": [
+            -2.61843601818316,
+            5.693123355291907
+          ],
+          "per_seed": [
+            0.4694835680751174,
+            0.6772009029345373,
+            3.4653465346534658
+          ]
+        },
+        "unlogged, repaired + extra-step, complete": {
+          "mean": 9.153928380470388,
+          "t_interval": [
+            4.34788256890167,
+            13.959974192039105
+          ],
+          "per_seed": [
+            7.511737089201878,
+            11.286681715575622,
+            8.663366336633663
+          ]
+        },
+        "unlogged, repaired + extra-step, exact": {
+          "mean": 1.8413245642117388,
+          "t_interval": [
+            -1.7445932946542717,
+            5.427242423077749
+          ],
+          "per_seed": [
+            0.7042253521126761,
+            1.3544018058690745,
+            3.4653465346534658
+          ]
+        },
+        "logged, mined, complete": {
+          "mean": 90.65801732212368,
+          "t_interval": [
+            87.39232879320811,
+            93.92370585103926
+          ],
+          "per_seed": [
+            91.52435167615434,
+            91.30434782608695,
+            89.14535246412976
+          ]
+        },
+        "logged, mined, exact": {
+          "mean": 80.41783141269434,
+          "t_interval": [
+            75.56688211837563,
+            85.26878070701305
+          ],
+          "per_seed": [
+            82.60594560404807,
+            79.79539641943734,
+            78.85215221459762
+          ]
+        },
+        "logged, unrepaired, complete": {
+          "mean": 62.08471249619296,
+          "t_interval": [
+            49.4391406571395,
+            74.73028433524641
+          ],
+          "per_seed": [
+            65.08538899430741,
+            64.9616368286445,
+            56.207111665626954
+          ]
+        },
+        "logged, unrepaired, exact": {
+          "mean": 42.113879590106386,
+          "t_interval": [
+            36.74039071703087,
+            47.4873684631819
+          ],
+          "per_seed": [
+            44.086021505376344,
+            42.45524296675192,
+            39.800374298190896
+          ]
+        },
+        "logged, repaired, complete": {
+          "mean": 71.07269824560254,
+          "t_interval": [
+            61.26468372056461,
+            80.88071277064046
+          ],
+          "per_seed": [
+            71.9797596457938,
+            74.48849104859335,
+            66.74984404242046
+          ]
+        },
+        "logged, repaired, exact": {
+          "mean": 48.79828801298055,
+          "t_interval": [
+            46.81299431582245,
+            50.78358171013865
+          ],
+          "per_seed": [
+            47.881087919038585,
+            49.168797953964194,
+            49.34497816593886
+          ]
+        },
+        "logged, repaired + extra-step, complete": {
+          "mean": 71.19862174267193,
+          "t_interval": [
+            61.483488643470196,
+            80.91375484187367
+          ],
+          "per_seed": [
+            72.23276407337129,
+            74.48849104859335,
+            66.87461010605116
+          ]
+        },
+        "logged, repaired + extra-step, exact": {
+          "mean": 55.92700519639006,
+          "t_interval": [
+            48.02179669042194,
+            63.83221370235819
+          ],
+          "per_seed": [
+            52.56166982922201,
+            58.887468030690535,
+            56.33187772925764
+          ]
+        },
+        "unlogged: repaired - mined, complete": {
+          "mean": -8.664507438884923,
+          "t_interval": [
+            -11.980835135509455,
+            -5.348179742260392
+          ],
+          "per_seed": [
+            -9.859154929577466,
+            -7.223476297968396,
+            -8.91089108910891
+          ]
+        },
+        "unlogged: repaired - mined, exact": {
+          "mean": 1.5373436685543735,
+          "t_interval": [
+            -2.61843601818316,
+            5.693123355291907
+          ],
+          "per_seed": [
+            0.4694835680751174,
+            0.6772009029345373,
+            3.4653465346534658
+          ]
+        },
+        "unlogged: repaired + extra-step - mined, complete": {
+          "mean": -8.58926289411442,
+          "t_interval": [
+            -12.210061751597172,
+            -4.9684640366316675
+          ],
+          "per_seed": [
+            -9.859154929577466,
+            -6.997742663656883,
+            -8.91089108910891
+          ]
+        },
+        "unlogged: repaired + extra-step - mined, exact": {
+          "mean": 1.8413245642117388,
+          "t_interval": [
+            -1.7445932946542717,
+            5.427242423077749
+          ],
+          "per_seed": [
+            0.7042253521126761,
+            1.3544018058690745,
+            3.4653465346534658
+          ]
+        },
+        "unlogged: repaired - unrepaired, complete": {
+          "mean": 1.679310779136922,
+          "t_interval": [
+            -1.1079988294646148,
+            4.466620387738459
+          ],
+          "per_seed": [
+            0.9389671361502341,
+            1.1286681715575622,
+            2.9702970297029694
+          ]
+        },
+        "unlogged: repaired - unrepaired, exact": {
+          "mean": 0.8250825082508252,
+          "t_interval": [
+            -2.7249609981431213,
+            4.3751260146447715
+          ],
+          "per_seed": [
+            0.0,
+            0.0,
+            2.4752475247524757
+          ]
+        },
+        "unlogged: repaired + extra-step - unrepaired, complete": {
+          "mean": 1.7545553239074263,
+          "t_interval": [
+            -0.9113161471189197,
+            4.420426794933772
+          ],
+          "per_seed": [
+            0.9389671361502341,
+            1.3544018058690757,
+            2.9702970297029694
+          ]
+        },
+        "unlogged: repaired + extra-step - unrepaired, exact": {
+          "mean": 1.1290634039081906,
+          "t_interval": [
+            -1.8186999472421654,
+            4.076826755058547
+          ],
+          "per_seed": [
+            0.23474178403755874,
+            0.6772009029345373,
+            2.4752475247524757
+          ]
+        },
+        "logged: repaired - mined, complete": {
+          "mean": -19.585319076521145,
+          "t_interval": [
+            -26.516184442782773,
+            -12.654453710259517
+          ],
+          "per_seed": [
+            -19.544592030360533,
+            -16.815856777493607,
+            -22.395508421709295
+          ]
+        },
+        "logged: repaired - mined, exact": {
+          "mean": -31.6195433997138,
+          "t_interval": [
+            -38.443244229614294,
+            -24.795842569813303
+          ],
+          "per_seed": [
+            -34.72485768500949,
+            -30.626598465473144,
+            -29.50717404865876
+          ]
+        },
+        "logged: repaired + extra-step - mined, complete": {
+          "mean": -19.45939557945175,
+          "t_interval": [
+            -26.244350071253905,
+            -12.674441087649598
+          ],
+          "per_seed": [
+            -19.291587602783054,
+            -16.815856777493607,
+            -22.270742358078593
+          ]
+        },
+        "logged: repaired + extra-step - mined, exact": {
+          "mean": -24.49082621630428,
+          "t_interval": [
+            -36.60479106895135,
+            -12.376861363657211
+          ],
+          "per_seed": [
+            -30.044275774826062,
+            -20.907928388746804,
+            -22.520274485339982
+          ]
+        },
+        "logged: repaired - unrepaired, complete": {
+          "mean": 8.987985749409583,
+          "t_interval": [
+            4.310531720931134,
+            13.665439777888032
+          ],
+          "per_seed": [
+            6.894370651486398,
+            9.526854219948845,
+            10.54273237679351
+          ]
+        },
+        "logged: repaired - unrepaired, exact": {
+          "mean": 6.684408422874161,
+          "t_interval": [
+            -0.457188261828807,
+            13.826005107577128
+          ],
+          "per_seed": [
+            3.7950664136622407,
+            6.713554987212277,
+            9.544603867747966
+          ]
+        },
+        "logged: repaired + extra-step - unrepaired, complete": {
+          "mean": 9.113909246478977,
+          "t_interval": [
+            4.652333058567622,
+            13.575485434390332
+          ],
+          "per_seed": [
+            7.1473750790638775,
+            9.526854219948845,
+            10.667498440424211
+          ]
+        },
+        "logged: repaired + extra-step - unrepaired, exact": {
+          "mean": 13.813125606283677,
+          "t_interval": [
+            2.329807918618844,
+            25.29644329394851
+          ],
+          "per_seed": [
+            8.475648323845668,
+            16.432225063938617,
+            16.531503431066746
+          ]
+        }
+      }
+    }
+  }
+}

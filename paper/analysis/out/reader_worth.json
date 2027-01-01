@@ -1,0 +1,864 @@
+{
+  "means": {
+    "none: messages + guidelines, skills": {
+      "exact": 0.21233333333333332,
+      "listed": 0.32033333333333336,
+      "offered": 6.217666666666666,
+      "seeds": 6
+    },
+    "200: messages + guidelines, skills + log": {
+      "exact": 0.24666666666666667,
+      "listed": 0.48433333333333334,
+      "offered": 11.437666666666667,
+      "seeds": 6
+    },
+    "200: messages + guidelines, mined": {
+      "exact": 0.218,
+      "listed": 0.349,
+      "offered": 5.826333333333333,
+      "seeds": 6
+    },
+    "200: messages + guidelines, retrieved": {
+      "exact": 0.24833333333333335,
+      "listed": 0.42533333333333334,
+      "offered": 11.333333333333334,
+      "seeds": 6
+    },
+    "half: messages + guidelines, skills + log": {
+      "exact": 0.242,
+      "listed": 0.518,
+      "offered": 16.551666666666666,
+      "seeds": 6
+    },
+    "half: messages + guidelines, skills + log, logged types": {
+      "exact": 0.2664994504666408,
+      "listed": 0.642551678004445,
+      "offered": 18.0421324915476,
+      "seeds": 6
+    },
+    "half: messages + guidelines, skills + log, unlogged types": {
+      "exact": 0.2146173447790192,
+      "listed": 0.37519978509758983,
+      "offered": 14.902434581941566,
+      "seeds": 6
+    },
+    "half: messages + guidelines, mined": {
+      "exact": 0.207,
+      "listed": 0.4086666666666667,
+      "offered": 9.83,
+      "seeds": 6
+    },
+    "half: messages + guidelines, mined, logged types": {
+      "exact": 0.3270912490958771,
+      "listed": 0.6248217271197855,
+      "offered": 9.785950118328142,
+      "seeds": 6
+    },
+    "half: messages + guidelines, mined, unlogged types": {
+      "exact": 0.06857789092138689,
+      "listed": 0.16099252443204937,
+      "offered": 9.896160796705402,
+      "seeds": 6
+    },
+    "half: messages + guidelines, retrieved": {
+      "exact": 0.21133333333333335,
+      "listed": 0.436,
+      "offered": 16.5,
+      "seeds": 6
+    },
+    "half: messages + guidelines, retrieved, logged types": {
+      "exact": 0.31649511037418976,
+      "listed": 0.6536760210461297,
+      "offered": 16.5,
+      "seeds": 6
+    },
+    "half: messages + guidelines, retrieved, unlogged types": {
+      "exact": 0.09103645117393064,
+      "listed": 0.18683542949059745,
+      "offered": 16.5,
+      "seeds": 6
+    },
+    "1000: messages + guidelines, skills + log": {
+      "exact": 0.261,
+      "listed": 0.646,
+      "offered": 25.507666666666665,
+      "seeds": 6
+    },
+    "1000: messages + guidelines, mined": {
+      "exact": 0.2846666666666667,
+      "listed": 0.6376666666666667,
+      "offered": 17.524333333333335,
+      "seeds": 6
+    },
+    "1000: messages + guidelines, retrieved": {
+      "exact": 0.2853333333333333,
+      "listed": 0.661,
+      "offered": 25.5,
+      "seeds": 6
+    },
+    "1000: messages + guidelines, repaired": {
+      "exact": 0.22833333333333333,
+      "listed": 0.37066666666666664,
+      "offered": 8.825333333333333,
+      "seeds": 6
+    },
+    "1000: messages + guidelines, attached, equal size": {
+      "exact": 0.251,
+      "listed": 0.465,
+      "offered": 8.204333333333333,
+      "seeds": 6
+    },
+    "none: guidelines only": {
+      "exact": 0.22233333333333333,
+      "listed": 0.29200000000000004,
+      "offered": 4.6883333333333335,
+      "seeds": 6
+    },
+    "200: guidelines only + log": {
+      "exact": 0.249,
+      "listed": 0.4226666666666667,
+      "offered": 8.538,
+      "seeds": 6
+    },
+    "200: retrieved, as guidelines only": {
+      "exact": 0.25566666666666665,
+      "listed": 0.401,
+      "offered": 8.5,
+      "seeds": 6
+    },
+    "half: guidelines only + log": {
+      "exact": 0.24666666666666667,
+      "listed": 0.48,
+      "offered": 12.758333333333333,
+      "seeds": 6
+    },
+    "half: guidelines only + log, logged types": {
+      "exact": 0.2610320101817145,
+      "listed": 0.6009343135734293,
+      "offered": 14.871160520930294,
+      "seeds": 6
+    },
+    "half: guidelines only + log, unlogged types": {
+      "exact": 0.22938305456585606,
+      "listed": 0.3399473010375705,
+      "offered": 10.342122238751585,
+      "seeds": 6
+    },
+    "half: retrieved, as guidelines only": {
+      "exact": 0.20833333333333334,
+      "listed": 0.416,
+      "offered": 12.833333333333334,
+      "seeds": 6
+    },
+    "half: retrieved, as guidelines only, logged types": {
+      "exact": 0.31531221856595043,
+      "listed": 0.6310070047783896,
+      "offered": 12.833333333333334,
+      "seeds": 6
+    },
+    "half: retrieved, as guidelines only, unlogged types": {
+      "exact": 0.08536606332119855,
+      "listed": 0.16964533674552779,
+      "offered": 12.833333333333334,
+      "seeds": 6
+    },
+    "50: mined": {
+      "exact": 0.135,
+      "listed": 0.14933333333333335,
+      "offered": 1.463,
+      "seeds": 6
+    },
+    "50: retrieved (as messages + guidelines alone)": {
+      "exact": 0.16233333333333333,
+      "listed": 0.22566666666666668,
+      "offered": 6.333333333333333,
+      "seeds": 6
+    },
+    "100: mined": {
+      "exact": 0.18,
+      "listed": 0.23733333333333334,
+      "offered": 3.1853333333333333,
+      "seeds": 6
+    },
+    "100: retrieved (as messages + guidelines alone)": {
+      "exact": 0.212,
+      "listed": 0.3006666666666667,
+      "offered": 6.333333333333333,
+      "seeds": 6
+    },
+    "200: retrieved (as messages + guidelines alone)": {
+      "exact": 0.248,
+      "listed": 0.37166666666666665,
+      "offered": 6.333333333333333,
+      "seeds": 6
+    },
+    "200: retrieved by vote": {
+      "exact": 0.25266666666666665,
+      "listed": 0.42933333333333334,
+      "offered": 11.333333333333334,
+      "seeds": 6
+    },
+    "half: retrieved by vote": {
+      "exact": 0.21833333333333332,
+      "listed": 0.436,
+      "offered": 16.5,
+      "seeds": 6
+    },
+    "half: retrieved by vote, logged types": {
+      "exact": 0.3357709722314936,
+      "listed": 0.6536760210461297,
+      "offered": 16.5,
+      "seeds": 6
+    },
+    "half: retrieved by vote, unlogged types": {
+      "exact": 0.0838256151543841,
+      "listed": 0.18683542949059745,
+      "offered": 16.5,
+      "seeds": 6
+    },
+    "50: retrieved (as guidelines only alone)": {
+      "exact": 0.16133333333333333,
+      "listed": 0.213,
+      "offered": 4.833333333333333,
+      "seeds": 6
+    },
+    "100: retrieved (as guidelines only alone)": {
+      "exact": 0.20033333333333334,
+      "listed": 0.28,
+      "offered": 4.833333333333333,
+      "seeds": 6
+    },
+    "200: retrieved (as guidelines only alone)": {
+      "exact": 0.246,
+      "listed": 0.349,
+      "offered": 4.833333333333333,
+      "seeds": 6
+    },
+    "100: messages + guidelines + log": {
+      "exact": 0.23233333333333334,
+      "listed": 0.429,
+      "offered": 9.135666666666667,
+      "seeds": 6
+    },
+    "100: retrieved, as messages + guidelines": {
+      "exact": 0.21066666666666667,
+      "listed": 0.33033333333333337,
+      "offered": 9.166666666666666,
+      "seeds": 6
+    },
+    "100: guidelines only + log": {
+      "exact": 0.2356666666666667,
+      "listed": 0.3696666666666667,
+      "offered": 6.730333333333333,
+      "seeds": 6
+    },
+    "100: retrieved, as guidelines only": {
+      "exact": 0.20866666666666667,
+      "listed": 0.30566666666666664,
+      "offered": 6.666666666666667,
+      "seeds": 6
+    }
+  },
+  "leads": {
+    "200: guidelines only + log - 200: messages + guidelines, mined": {
+      "n": 6,
+      "mean": 0.031000000000000003,
+      "t_interval": [
+        -0.010252299193633737,
+        0.07225229919363374
+      ],
+      "p": 0.11124429272763148,
+      "per_seed": [
+        0.0040000000000000036,
+        0.003999999999999976,
+        0.048000000000000015,
+        0.014000000000000012,
+        0.10400000000000004,
+        0.011999999999999983
+      ],
+      "two_way": [
+        -0.005666666666666667,
+        0.072
+      ],
+      "p_holm": 0.22248858545526295
+    },
+    "200: guidelines only + log - 200: retrieved, as guidelines only": {
+      "n": 6,
+      "mean": -0.006666666666666668,
+      "t_interval": [
+        -0.04177913758045186,
+        0.028445804247118525
+      ],
+      "p": 0.6461520161032701,
+      "per_seed": [
+        -0.032,
+        -0.03600000000000003,
+        0.026000000000000023,
+        -0.025999999999999995,
+        0.04400000000000001,
+        -0.016000000000000014
+      ],
+      "two_way": [
+        -0.041666666666666664,
+        0.03
+      ],
+      "p_holm": 0.6461520161032701
+    },
+    "half: guidelines only + log - half: messages + guidelines, mined": {
+      "n": 6,
+      "mean": 0.03966666666666667,
+      "t_interval": [
+        0.014995627375852447,
+        0.0643377059574809
+      ],
+      "p": 0.009058134565190905,
+      "per_seed": [
+        0.04000000000000001,
+        0.064,
+        0.057999999999999996,
+        0.032,
+        0.04600000000000001,
+        -0.0020000000000000018
+      ],
+      "two_way": [
+        0.006666666666666667,
+        0.073
+      ],
+      "p_holm": 0.04055115003479151
+    },
+    "half: guidelines only + log - half: retrieved, as guidelines only": {
+      "n": 6,
+      "mean": 0.03833333333333334,
+      "t_interval": [
+        0.015134712484180902,
+        0.061531954182485776
+      ],
+      "p": 0.008110230006958302,
+      "per_seed": [
+        0.01999999999999999,
+        0.08000000000000002,
+        0.04200000000000001,
+        0.025999999999999995,
+        0.038000000000000006,
+        0.023999999999999994
+      ],
+      "two_way": [
+        0.006666666666666665,
+        0.07233333333333333
+      ],
+      "p_holm": 0.04055115003479151
+    },
+    "half: guidelines only + log, logged types - half: messages + guidelines, mined, logged types": {
+      "n": 6,
+      "mean": -0.06605923891416261,
+      "t_interval": [
+        -0.09638882206200995,
+        -0.035729655766315274
+      ],
+      "p": 0.002510486459041948,
+      "per_seed": [
+        -0.033333333333333326,
+        -0.07480314960629922,
+        -0.055335968379446654,
+        -0.11313868613138683,
+        -0.04225352112676056,
+        -0.07749077490774908
+      ],
+      "two_way": [
+        -0.1083146762972313,
+        -0.023987417912702695
+      ],
+      "p_holm": 0.015062918754251687
+    },
+    "half: guidelines only + log, logged types - half: retrieved, as guidelines only, logged types": {
+      "n": 6,
+      "mean": -0.054280208384235924,
+      "t_interval": [
+        -0.0982244342251599,
+        -0.010335982543311945
+      ],
+      "p": 0.02467059717450975,
+      "per_seed": [
+        -0.040740740740740744,
+        -0.023622047244094502,
+        -0.09090909090909094,
+        -0.12043795620437953,
+        -0.03521126760563381,
+        -0.014760147601476037
+      ],
+      "two_way": [
+        -0.10160324584452485,
+        -0.006630791918496925
+      ],
+      "p_holm": 0.07401179152352924
+    },
+    "half: guidelines only + log, unlogged types - half: messages + guidelines, mined, unlogged types": {
+      "n": 6,
+      "mean": 0.16080516364446917,
+      "t_interval": [
+        0.11120695239229608,
+        0.21040337489664226
+      ],
+      "p": 0.0004066449955206603,
+      "per_seed": [
+        0.12608695652173912,
+        0.2073170731707317,
+        0.17408906882591094,
+        0.20796460176991152,
+        0.16203703703703703,
+        0.08733624454148473
+      ],
+      "two_way": [
+        0.10841382737209719,
+        0.21295978576606348
+      ],
+      "p_holm": 0.0032531599641652826
+    },
+    "half: guidelines only + log, unlogged types - half: retrieved, as guidelines only, unlogged types": {
+      "n": 6,
+      "mean": 0.1440169912446575,
+      "t_interval": [
+        0.0866793993394264,
+        0.2013545831498886
+      ],
+      "p": 0.0013263809972839289,
+      "per_seed": [
+        0.09130434782608697,
+        0.18699186991869915,
+        0.17813765182186236,
+        0.20353982300884957,
+        0.13425925925925924,
+        0.06986899563318778
+      ],
+      "two_way": [
+        0.08681760008972927,
+        0.19981305539445776
+      ],
+      "p_holm": 0.009284666980987502
+    },
+    "100: guidelines only + log - 100: mined": {
+      "n": 6,
+      "mean": 0.05566666666666668,
+      "t_interval": [
+        0.008408648224394896,
+        0.10292468510893846
+      ],
+      "p": 0.02914917167358415,
+      "per_seed": [
+        0.038000000000000006,
+        0.018000000000000016,
+        0.08000000000000002,
+        0.06,
+        0.13,
+        0.008000000000000007
+      ],
+      "two_way": [
+        0.015666666666666666,
+        0.09899999999999999
+      ],
+      "p_holm": 0.08744751502075244
+    },
+    "100: guidelines only + log - 100: retrieved, as guidelines only": {
+      "n": 6,
+      "mean": 0.02700000000000002,
+      "t_interval": [
+        -0.008314717750114903,
+        0.06231471775011495
+      ],
+      "p": 0.10655626100470669,
+      "per_seed": [
+        0.014000000000000012,
+        -0.001999999999999974,
+        0.05400000000000002,
+        0.02200000000000002,
+        0.08000000000000002,
+        -0.005999999999999978
+      ],
+      "two_way": [
+        -0.007666666666666665,
+        0.06433333333333334
+      ],
+      "p_holm": 0.10655626100470669
+    },
+    "100: messages + guidelines + log - 100: mined": {
+      "n": 6,
+      "mean": 0.05233333333333333,
+      "t_interval": [
+        0.026888756830642385,
+        0.07777790983602427
+      ],
+      "p": 0.0032261486827331086,
+      "per_seed": [
+        0.057999999999999996,
+        0.032,
+        0.07800000000000001,
+        0.03999999999999998,
+        0.08199999999999999,
+        0.023999999999999994
+      ],
+      "two_way": [
+        0.021,
+        0.083
+      ],
+      "p_holm": 0.012904594730932435
+    },
+    "100: messages + guidelines + log - 100: retrieved, as messages + guidelines": {
+      "n": 6,
+      "mean": 0.021666666666666667,
+      "t_interval": [
+        0.00036889671675578717,
+        0.04296443661657755
+      ],
+      "p": 0.047376728867684265,
+      "per_seed": [
+        0.03,
+        0.017999999999999988,
+        0.05200000000000002,
+        -0.008000000000000007,
+        0.027999999999999997,
+        0.010000000000000009
+      ],
+      "two_way": [
+        -0.008,
+        0.05133333333333332
+      ],
+      "p_holm": 0.09475345773536853
+    },
+    "200: guidelines only + log - none: guidelines only": {
+      "n": 6,
+      "mean": 0.026666666666666672,
+      "t_interval": [
+        0.013348064557641643,
+        0.0399852687756917
+      ],
+      "p": 0.003624445575902922,
+      "per_seed": [
+        0.038000000000000006,
+        0.005999999999999978,
+        0.026000000000000023,
+        0.02400000000000002,
+        0.02400000000000002,
+        0.04199999999999998
+      ],
+      "two_way": [
+        0.008333333333333333,
+        0.04566666666666667
+      ]
+    },
+    "100: guidelines only + log - none: guidelines only": {
+      "n": 6,
+      "mean": 0.013333333333333341,
+      "t_interval": [
+        0.004072893784558895,
+        0.022593772882107788
+      ],
+      "p": 0.013982468949675999,
+      "per_seed": [
+        0.027999999999999997,
+        0.0040000000000000036,
+        0.010000000000000009,
+        0.018000000000000016,
+        0.014000000000000012,
+        0.006000000000000005
+      ],
+      "two_way": [
+        -0.001666666666666667,
+        0.028
+      ]
+    },
+    "100: messages + guidelines + log - none: messages + guidelines, skills": {
+      "n": 6,
+      "mean": 0.02,
+      "t_interval": [
+        0.00929781438782129,
+        0.03070218561217871
+      ],
+      "p": 0.004867135413664781,
+      "per_seed": [
+        0.015999999999999986,
+        0.032,
+        0.032,
+        0.017999999999999988,
+        0.016000000000000014,
+        0.006000000000000005
+      ],
+      "two_way": [
+        0.003999999999999999,
+        0.03666666666666666
+      ]
+    },
+    "200: messages + guidelines, skills + log - 200: retrieved by vote": {
+      "n": 6,
+      "mean": -0.00600000000000001,
+      "t_interval": [
+        -0.03234898628607498,
+        0.02034898628607496
+      ],
+      "p": 0.5837304246409836,
+      "per_seed": [
+        0.0040000000000000036,
+        -0.028000000000000025,
+        0.021999999999999964,
+        -0.04200000000000001,
+        0.015999999999999986,
+        -0.00799999999999998
+      ],
+      "two_way": [
+        -0.036333333333333336,
+        0.025666666666666667
+      ]
+    },
+    "200: retrieved by vote - 200: messages + guidelines, retrieved": {
+      "n": 6,
+      "mean": 0.004333333333333332,
+      "t_interval": [
+        -0.0015159564561727122,
+        0.010182623122839376
+      ],
+      "p": 0.11521603871778721,
+      "per_seed": [
+        0.0020000000000000018,
+        0.008000000000000007,
+        0.008000000000000007,
+        0.006000000000000005,
+        -0.006000000000000005,
+        0.00799999999999998
+      ],
+      "two_way": [
+        -0.010333333333333335,
+        0.018666666666666665
+      ]
+    },
+    "half: messages + guidelines, skills + log - half: retrieved by vote": {
+      "n": 6,
+      "mean": 0.023666666666666666,
+      "t_interval": [
+        -0.006905370683253802,
+        0.05423870401658713
+      ],
+      "p": 0.1032553988835245,
+      "per_seed": [
+        0.034,
+        0.07600000000000001,
+        0.01999999999999999,
+        0.008000000000000007,
+        0.011999999999999983,
+        -0.008000000000000007
+      ],
+      "two_way": [
+        -0.009333333333333332,
+        0.05833333333333334
+      ]
+    },
+    "half: retrieved by vote - half: messages + guidelines, retrieved": {
+      "n": 6,
+      "mean": 0.007000000000000002,
+      "t_interval": [
+        -0.009513195759194897,
+        0.023513195759194902
+      ],
+      "p": 0.32556350613221713,
+      "per_seed": [
+        0.0020000000000000018,
+        0.016000000000000014,
+        -0.008000000000000007,
+        -0.006000000000000005,
+        0.0040000000000000036,
+        0.034
+      ],
+      "two_way": [
+        -0.012333333333333333,
+        0.026999999999999996
+      ]
+    },
+    "half: messages + guidelines, skills + log, logged types - half: retrieved by vote, logged types": {
+      "n": 6,
+      "mean": -0.0692715217648528,
+      "t_interval": [
+        -0.08985790965502623,
+        -0.04868513387467936
+      ],
+      "p": 0.00034120037459540293,
+      "per_seed": [
+        -0.059259259259259234,
+        -0.07086614173228345,
+        -0.04347826086956519,
+        -0.05839416058394159,
+        -0.09507042253521128,
+        -0.08856088560885605
+      ],
+      "two_way": [
+        -0.10689688549006394,
+        -0.03247382342653455
+      ]
+    },
+    "half: retrieved by vote, logged types - half: messages + guidelines, retrieved, logged types": {
+      "n": 6,
+      "mean": 0.019275861857303827,
+      "t_interval": [
+        -0.012173572933793158,
+        0.05072529664840081
+      ],
+      "p": 0.17594931764661437,
+      "per_seed": [
+        0.01851851851851849,
+        0.04724409448818895,
+        -0.01185770750988141,
+        -0.018248175182481785,
+        0.024647887323943685,
+        0.05535055350553503
+      ],
+      "two_way": [
+        -0.015171736048589967,
+        0.05350253229045559
+      ]
+    },
+    "half: messages + guidelines, skills + log, unlogged types - half: retrieved by vote, unlogged types": {
+      "n": 6,
+      "mean": 0.1307917296246351,
+      "t_interval": [
+        0.07180497772688732,
+        0.18977848152238286
+      ],
+      "p": 0.002320010181858937,
+      "per_seed": [
+        0.14347826086956522,
+        0.22764227642276422,
+        0.08502024291497974,
+        0.08849557522123894,
+        0.1527777777777778,
+        0.0873362445414847
+      ],
+      "two_way": [
+        0.07898278987191361,
+        0.18730654733031035
+      ]
+    },
+    "half: retrieved by vote, unlogged types - half: messages + guidelines, retrieved, unlogged types": {
+      "n": 6,
+      "mean": -0.007210836019546551,
+      "t_interval": [
+        -0.021765052299692583,
+        0.007343380260599482
+      ],
+      "p": 0.2588024898078018,
+      "per_seed": [
+        -0.017391304347826098,
+        -0.016260162601626015,
+        -0.004048582995951414,
+        0.008849557522123894,
+        -0.023148148148148154,
+        0.008733624454148478
+      ],
+      "two_way": [
+        -0.027080921793614383,
+        0.010579641278060022
+      ]
+    }
+  },
+  "worth": {
+    "messages + guidelines, against mined": {
+      "per_seed": [
+        195.45454545454544,
+        100.0,
+        195.83333333333331,
+        142.3076923076923,
+        390.4761904761905,
+        156.24999999999997
+      ],
+      "of the mean curves": 185.0877192982456,
+      "n": 6,
+      "mean": 196.72029359529358,
+      "t_interval": [
+        90.21717885087865,
+        303.2234083397085
+      ],
+      "p": 0.005113219110214388
+    },
+    "messages + guidelines, against retrieved": {
+      "per_seed": [
+        112.50000000000001,
+        73.07692307692308,
+        151.72413793103448,
+        69.04761904761907,
+        149.99999999999991,
+        125.9259259259259
+      ],
+      "of the mean curves": 100.9259259259259,
+      "n": 6,
+      "mean": 113.7124343302504,
+      "t_interval": [
+        75.70458488465933,
+        151.7202837758415
+      ],
+      "p": 0.0005927252857374175
+    },
+    "guidelines only, against mined": {
+      "per_seed": [
+        122.72727272727275,
+        187.5,
+        475.0,
+        180.76923076923077,
+        707.9365079365081,
+        106.25
+      ],
+      "of the mean curves": 251.99999999999991,
+      "n": 6,
+      "mean": 296.6971685721686,
+      "t_interval": [
+        42.738665270884894,
+        550.6556718734523
+      ],
+      "p": 0.02998932148498305
+    },
+    "guidelines only, against retrieved": {
+      "per_seed": [
+        84.37500000000003,
+        113.04347826086958,
+        null,
+        100.0,
+        null,
+        124.24242424242426
+      ],
+      "of the mean curves": 148.17518248175182
+    }
+  },
+  "together": {
+    "comparisons": 33,
+    "p_holm": {
+      "attached_reader: 1000: skills without a log - retrieved, exact": 0.0003347020986551989,
+      "attached_reader: 1000: skills without a log - mined, exact": 0.010068715001079837,
+      "half: guidelines only + log, unlogged types - half: messages + guidelines, mined, unlogged types": 0.01260599486114047,
+      "attached_reader: 1000: skills + log - skills, exact": 0.01260599486114047,
+      "attached_reader: 1000: repaired - skills + log, exact": 0.017793408905552376,
+      "attached_reader: half: skills + log, unlogged types - mined, unlogged types, exact": 0.023977339266494927,
+      "attached_reader: 200: skills + log - skills, exact": 0.0261644668341321,
+      "half: guidelines only + log, unlogged types - half: retrieved, as guidelines only, unlogged types": 0.03448590592938215,
+      "attached_reader: half: skills + log, unlogged types - retrieved, unlogged types, exact": 0.03448590592938215,
+      "attached_reader: half: skills + log, logged types - retrieved, logged types, exact": 0.051009939801801185,
+      "half: guidelines only + log, logged types - half: messages + guidelines, mined, logged types": 0.0577411885579648,
+      "100: messages + guidelines + log - 100: mined": 0.07097527102012839,
+      "attached_reader: 200: skills without a log - retrieved, exact": 0.08022439618434561,
+      "attached_reader: half: skills + log - skills, exact": 0.10082509239057567,
+      "half: guidelines only + log - half: retrieved, as guidelines only": 0.15409437013220773,
+      "half: guidelines only + log - half: messages + guidelines, mined": 0.1630464221734363,
+      "attached_reader: half: skills + log, logged types - mined, logged types, exact": 0.34495522164891984,
+      "half: guidelines only + log, logged types - half: retrieved, as guidelines only, logged types": 0.394729554792156,
+      "100: guidelines only + log - 100: mined": 0.4372375751037622,
+      "attached_reader: 1000: repaired - attached, equal size, exact": 0.4715859556303277,
+      "attached_reader: 1000: skills + log - retrieved, exact": 0.5498151884077361,
+      "attached_reader: 200: skills + log - mined, exact": 0.5498151884077361,
+      "100: messages + guidelines + log - 100: retrieved, as messages + guidelines": 0.5498151884077361,
+      "attached_reader: 1000: skills + log - mined, exact": 0.5731137984770518,
+      "attached_reader: half: skills + log - retrieved, exact": 0.6049782431376696,
+      "attached_reader: half: skills + log - mined, exact": 0.7079947648117234,
+      "100: guidelines only + log - 100: retrieved, as guidelines only": 0.7458938270329468,
+      "200: guidelines only + log - 200: messages + guidelines, mined": 0.7458938270329468,
+      "attached_reader: 200: skills without a log - mined, exact": 1.0,
+      "200: guidelines only + log - 200: retrieved, as guidelines only": 1.0,
+      "attached_reader: half: skills without a log - mined, exact": 1.0,
+      "attached_reader: 200: skills + log - retrieved, exact": 1.0,
+      "attached_reader: half: skills without a log - retrieved, exact": 1.0
+    }
+  }
+}

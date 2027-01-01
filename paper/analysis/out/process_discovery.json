@@ -1,0 +1,92 @@
+{
+  "mined paths, all": {
+    "complete": 0.7573492775286498,
+    "exact": 0.6382660687593423,
+    "precision": 0.7864515764556828,
+    "allowed": 3.0397664255681276
+  },
+  "mined paths, 8 per group": {
+    "complete": 0.6753031057963793,
+    "exact": 0.5519016774622156,
+    "precision": 0.892558906369974,
+    "allowed": 2.0830628439566725
+  },
+  "DFG, all arcs": {
+    "complete": 0.8594917787742901,
+    "exact": 0.7382494602225544,
+    "precision": 0.6645012820178221,
+    "allowed": 3.7821785846389435
+  },
+  "DFG, arcs in 5% of conversations": {
+    "complete": 0.71350274040857,
+    "exact": 0.5979073243647235,
+    "precision": 0.8725062162796237,
+    "allowed": 2.209716141340764
+  },
+  "Inductive Miner, no noise filter": {
+    "complete": 0.8383989370536457,
+    "exact": 0.8144826440790567,
+    "precision": 0.361251831973469,
+    "allowed": 8.204712678335149
+  },
+  "Inductive Miner, noise 0.2": {
+    "complete": 0.8016940707523666,
+    "exact": 0.6535459226042185,
+    "precision": 0.49096802044543697,
+    "allowed": 4.891094608658167
+  },
+  "skills, guidelines only": {
+    "complete": 0.4600564690250789,
+    "exact": 0.3245308088357416,
+    "precision": 0.7843772602967539,
+    "allowed": 1.600516584087326
+  },
+  "repaired skills, guidelines only": {
+    "complete": 0.56751370204285,
+    "exact": 0.4007639926922438,
+    "precision": 0.779325934519554,
+    "allowed": 1.7437132703240374
+  },
+  "repaired skills + extra-step, guidelines only": {
+    "complete": 0.5683441288822455,
+    "exact": 0.4384653712007972,
+    "precision": 0.782327489005721,
+    "allowed": 1.7766506653286325
+  },
+  "skills, messages + guidelines": {
+    "complete": 0.5168576648397276,
+    "exact": 0.3391463212091015,
+    "precision": 0.7839807657835132,
+    "allowed": 1.713052153505855
+  },
+  "repaired skills, messages + guidelines": {
+    "complete": 0.5886065437634944,
+    "exact": 0.38382328516857667,
+    "precision": 0.7861737411266365,
+    "allowed": 1.794154883277064
+  },
+  "repaired skills + extra-step, messages + guidelines": {
+    "complete": 0.5889387144992526,
+    "exact": 0.4451087859159608,
+    "precision": 0.7946133262173608,
+    "allowed": 1.893522942449487
+  },
+  "skills, placement": {
+    "complete": 0.4480983225377844,
+    "exact": 0.32154127221391793,
+    "precision": 0.774214868409764,
+    "allowed": 1.5842054719626741
+  },
+  "repaired skills, placement": {
+    "complete": 0.56568676299618,
+    "exact": 0.3929579804019266,
+    "precision": 0.7756243087818538,
+    "allowed": 1.6986571487397817
+  },
+  "repaired skills + extra-step, placement": {
+    "complete": 0.5663511044676964,
+    "exact": 0.4333167247965454,
+    "precision": 0.7809898008165924,
+    "allowed": 1.7409259571638631
+  }
+}

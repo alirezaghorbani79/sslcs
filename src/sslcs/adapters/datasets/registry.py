@@ -5,6 +5,7 @@ protocol (``configs/splits/<name>.json``). A run records its dataset in ``config
 evaluation tools always load the corpus the run was induced from.
 """
 
+import random
 from pathlib import Path
 from types import ModuleType
 from typing import Final
@@ -26,6 +27,8 @@ that sets ``DATA`` reads another corpus's data directory, and one that provides 
 directory)`` brings its own splits instead of the frozen stratified ones."""
 NAMES: Final = tuple(sorted(MODULES))
 DEFAULT: Final = bitext.DATASET
+ORDER_SALT: Final = 9973
+"""``logging_order`` is drawn with ``seed + ORDER_SALT``."""
 
 
 def _load_items(module: ModuleType, directory: Path) -> list[LabeledTicket]:
@@ -111,3 +114,24 @@ def held_out_intents(name: str, settings: Settings, holdout: float, seed: int) -
         raise ValueError(f"{name} has no written guidelines")
     intents: frozenset[str] = module.held_out(data_dir(name, settings), holdout, seed)
     return intents
+
+
+def logging_order(name: str, settings: Settings, seed: int) -> tuple[list[str], int]:
+    """The request types in the seeded order in which they get logs, and how many come first at
+    half coverage. The second half is ``held_out_intents(0.5)``, so a type logged at one coverage
+    is logged at every larger one."""
+    withheld = held_out_intents(name, settings, 0.5, seed)
+    intents = sorted({item.intent for item in load(name, settings).items})
+    first = [i for i in intents if i not in withheld]
+    second = [i for i in intents if i in withheld]
+    random.Random(ORDER_SALT + seed).shuffle(first)
+    random.Random(ORDER_SALT + seed).shuffle(second)
+    return first + second, len(first)
+
+
+def unlogged_intents(name: str, settings: Settings, unlogged: float, seed: int) -> frozenset[str]:
+    """The request types without recorded conversations at a coverage of 1 - ``unlogged``."""
+    if not 0 < unlogged < 1:
+        raise ValueError("the unlogged share must be strictly between 0 and 1")
+    order, half = logging_order(name, settings, seed)
+    return frozenset(order[half if unlogged == 0.5 else round((1 - unlogged) * len(order)) :])

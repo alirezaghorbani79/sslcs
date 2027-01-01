@@ -1,0 +1,36 @@
+{
+  "official runs": [
+    "abcdo-guided-n200-s0",
+    "abcdo-guided-n200-s1",
+    "abcdo-guided-n200-s2",
+    "abcdo-guided-repair-n200-s0",
+    "abcdo-guided-repair-n200-s1",
+    "abcdo-guided-repair-n200-s2",
+    "abcdo-guided-repair-xrepair-n200-s0",
+    "abcdo-guided-repair-xrepair-n200-s1",
+    "abcdo-guided-repair-xrepair-n200-s2"
+  ],
+  "official part of our conversations": {
+    "build": {
+      "train": 4809,
+      "dev": 598,
+      "test": 621
+    },
+    "dev": {
+      "train": 1621,
+      "test": 191,
+      "dev": 195
+    },
+    "test": {
+      "train": 1604,
+      "test": 192,
+      "dev": 211
+    }
+  },
+  "read by the teacher of the official runs": {
+    "all": 586,
+    "build": 342,
+    "dev": 114,
+    "test": 130
+  }
+}

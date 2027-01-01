@@ -328,7 +328,8 @@ class RepairOutcome(Frozen):
     gained: tuple[TicketId, ...] = ()
     """Supporting traces the accepted revision reproduces and the old skill did not."""
     lost: tuple[TicketId, ...] = ()
-    """Traces the last revision no longer reproduced (why it was rejected)."""
+    """Traces the last revision no longer reproduced (why it was rejected; if accepted without the
+    check, what that cost)."""
     refused: tuple[str, ...] = ()
     """Deviations the teacher refused as contradicting the policy (with its reason)."""
     note: str = ""
@@ -382,11 +383,15 @@ def repair_skill(
     known_skills: frozenset[str],
     per_group: int = 3,
     max_shown: int = 8,
+    check: bool = True,
+    gate: bool = True,
 ) -> tuple[Skill, RepairOutcome]:
     """Revise ``skill`` against its supported deviation groups.
 
     Returns the accepted revision (or the old skill) and the outcome. ``assigned``: every trace
-    whose target is the skill (the regression set).
+    whose target is the skill (the regression set). Two ablations: without ``check`` the first
+    valid revision is accepted whatever it reproduces; without ``gate`` the teacher is told to
+    encode every deviation.
     """
     picked: list[tuple[DeviationGroup, list[Trace]]] = []
     budget = max_shown
@@ -428,6 +433,7 @@ def repair_skill(
             policy,
             feedback,
             instruction={"extra": EXTRA_STEP_INSTRUCTION, "path": PATH_INSTRUCTION}.get(kind),
+            gate=gate,
         )
         answer = _ask(
             teacher,
@@ -442,7 +448,7 @@ def repair_skill(
         new = _revised(skill, answer, [t.ticket.ticket_id for t in supporting])
         gained = gains(new, supporting) - before_support
         lost = tuple(sorted({ticket for _, ticket in before_all - kept(new)}))
-        if gained and not lost:
+        if not check or (gained and not lost):
             accepted = _revised(skill, answer, sorted(gained))
             return accepted, RepairOutcome(
                 skill_id=skill.skill_id,
@@ -450,6 +456,7 @@ def repair_skill(
                 attempts=attempt,
                 shown=shown_ids,
                 gained=tuple(sorted(gained)),
+                lost=lost,
                 refused=refused,
             )
         still = [t.ticket.ticket_id for t in supporting if t.ticket.ticket_id not in gained]

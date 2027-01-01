@@ -4,11 +4,13 @@ when they cancel an order, also look up the refund: a step the induced skill doe
 import json
 from collections.abc import Mapping
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 
 from sslcs import induce, procedures, trace_repair
-from sslcs.adapters.datasets import abcd
+from sslcs.adapters.datasets import abcd, registry
+from sslcs.application.induction import trace_repair as repair_rules
 from sslcs.application.induction.models import SkillDraft
 from sslcs.application.induction.steps import draft_to_skill
 from sslcs.application.induction.trace_repair import RepairOutcome
@@ -290,3 +292,48 @@ def test_the_guard_keeps_the_old_skill_when_a_revision_opens_an_unguarded_path(
     repairer._keep([(new, outcome)])  # pyright: ignore[reportPrivateUsage]
     assert repairer.skills["s"] is old
     assert repairer.guarded == {"s": ("y without x",)}
+
+
+@pytest.mark.usefixtures("world")
+def test_the_ablations_of_the_check_and_the_gate(
+    tmp_path: Path, backend: FunctionTeacherBackend, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    def nothing(skill: Skill, traces: object) -> frozenset[str]:
+        return frozenset()
+
+    with pytest.raises(ValueError, match="verified mode only"):
+        trace_repair.main([*REPAIR, "--mode", "extra", "--accept-all"])
+    assert trace_repair.main([*REPAIR, "--no-gate"]) == 0
+    assert not _report(tmp_path, "abcd-t-ngrepair-n9-s0").gate
+    ungated = [r.prompt for r in backend.requests if r.task == "trace_repair"]
+    assert "leave 'refused' empty" in ungated[-1]
+    monkeypatch.setattr(repair_rules, "reproduced", nothing)  # the check now rejects everything
+    assert trace_repair.main(REPAIR) == 0
+    assert trace_repair.main([*REPAIR, "--accept-all"]) == 0
+    checked = _report(tmp_path, "abcd-t-repair-n9-s0").outcomes
+    unchecked = _report(tmp_path, "abcd-t-arepair-n9-s0")
+    assert not unchecked.check
+    assert [(o.accepted, o.attempts) for o in checked] == [(False, 2)]
+    assert [(o.accepted, o.attempts) for o in unchecked.outcomes] == [(True, 1)]
+    assert [o.shown for o in checked] == [o.shown for o in unchecked.outcomes]
+
+
+def test_logged_request_types_are_nested(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
+    items = labeled_items()
+    types = sorted({i.intent for i in items})
+    half = frozenset(types[: len(types) // 2])
+
+    def load(name: str, settings: Settings) -> object:
+        return SimpleNamespace(items=items)
+
+    def held_out(name: str, settings: Settings, holdout: float, seed: int) -> frozenset[str]:
+        return half
+
+    monkeypatch.setattr(registry, "load", load)
+    monkeypatch.setattr(registry, "held_out_intents", held_out)
+    settings = Settings()
+    assert registry.unlogged_intents("abcd", settings, 0.5, 0) == half
+    few, many = (registry.unlogged_intents("abcd", settings, u, 0) for u in (0.25, 0.75))
+    assert few <= half <= many
+    with pytest.raises(ValueError, match="between 0 and 1"):
+        registry.unlogged_intents("abcd", settings, 1.0, 0)

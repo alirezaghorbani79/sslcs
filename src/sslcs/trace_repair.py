@@ -12,11 +12,14 @@ Modes (see ``sslcs.application.induction.trace_repair``):
   revision only if the check accepts it;
 * ``unverified`` - the skills a verified run (``--match``) revised, each revised from as many
   randomly chosen routed traces as it was shown there, with no check and no routing fix;
+  ``verified --accept-all`` is the ablation of the check alone (the same counterexamples and
+  prompt, the first valid revision kept), ``verified --no-gate`` that of the policy gate;
 * ``extra`` - repair steps the skills force but the agents did not take;
 * ``paths`` - integrate frequent agent paths a skill cannot follow exactly.
 
-The result is a new run (by default ``<family>-<repair|prepair|urepair|xrepair|mrepair>-n<N>-s<S>``)
-with ``repair.json``; check it with ``python -m sslcs.procedures``.
+The result is a new run (by default ``<family>-<repair|prepair|urepair|xrepair|mrepair>-n<N>-s<S>``,
+the ablations ``arepair`` or ``aprepair`` and ``ngrepair``) with ``repair.json``; check it with
+``python -m sslcs.procedures``.
 """
 
 import argparse
@@ -109,6 +112,10 @@ class RepairReport(Frozen):
     """Conversations shown to the teacher per deviation group."""
     guard: bool = False
     """Revisions that open an unguarded path to a consequential tool are rejected."""
+    check: bool = True
+    """Off: the first valid revision is kept, whatever it reproduces."""
+    gate: bool = True
+    """Off: the teacher is told to encode every deviation and refuse none."""
     guarded: dict[str, tuple[str, ...]] = Field(default_factory=dict)
     """Skills whose accepted revision the guard rejected, with the skipped actions."""
     kinds: dict[str, int]
@@ -120,18 +127,26 @@ class RepairReport(Frozen):
     teacher_cost_usd: float
 
 
-def suffix(mode: Mode, route_fix: bool) -> str:
+def suffix(mode: Mode, route_fix: bool, check: bool = True, gate: bool = True) -> str:
     if mode == "unverified":
         return "urepair"
     if mode == "extra":
         return "xrepair"
     if mode == "paths":
         return "mrepair"
-    return "repair" if route_fix else "prepair"
+    ablation = ("" if check else "a") + ("" if gate else "ng")
+    return ablation + ("repair" if route_fix else "prepair")
 
 
 def default_name(
-    run: str, mode: Mode, route_fix: bool, unlogged: float = 0.0, drift: float = 0.0
+    run: str,
+    mode: Mode,
+    route_fix: bool,
+    unlogged: float = 0.0,
+    drift: float = 0.0,
+    *,
+    check: bool = True,
+    gate: bool = True,
 ) -> str:
     match = TAIL.match(run)
     if match is None:
@@ -141,7 +156,7 @@ def default_name(
         tag = f"-{letter}{round(share * 100)}"
         if share and tag not in family:
             family += tag
-    return f"{family}-{suffix(mode, route_fix)}-{match['tail']}"
+    return f"{family}-{suffix(mode, route_fix, check, gate)}-{match['tail']}"
 
 
 def load_traces(corpus: Corpus, k: int, seed: int) -> list[Trace]:
@@ -217,7 +232,7 @@ class Repairer:
         self.traces = load_traces(corpus, traces, self.config.seed)
         # simulate request types with no recorded conversations (labels used only here)
         if unlogged:
-            withheld = registry.held_out_intents(corpus.name, settings, unlogged, self.config.seed)
+            withheld = registry.unlogged_intents(corpus.name, settings, unlogged, self.config.seed)
             intent = {item.ticket.ticket_id: item.intent for item in corpus.items}
             self.traces = [t for t in self.traces if intent[t.ticket.ticket_id] not in withheld]
         # simulate practice drift: in some request types every agent skips the same checks
@@ -275,6 +290,8 @@ class Repairer:
         min_share: float,
         workers: int,
         per_group: int = 3,
+        check: bool = True,
+        gate: bool = True,
     ) -> tuple[list[Verdict], dict[str, list[DeviationGroup]], list[RepairOutcome], int]:
         verdicts = classify(self.traces, self.routes, graphs_of(list(self.skills.values())))
         moved = 0
@@ -300,6 +317,8 @@ class Repairer:
                 policy=self.policy,
                 known_skills=known,
                 per_group=per_group,
+                check=check,
+                gate=gate,
             )
 
         results = _parallel([job(sid) for sid in sorted(groups)], workers)
@@ -473,6 +492,10 @@ def summary(config: RunConfig, report: RepairReport) -> str:
             f"- repairs accepted: {len(accepted)} of {len(report.outcomes)}; deviations refused "
             f"as contradicting the policy: {refused}",
         ]
+        if not report.check:
+            lines.append("- without the check: the first valid revision of each skill was kept")
+        if not report.gate:
+            lines.append("- without the policy gate: the teacher was told to refuse nothing")
     elif report.mode in ("extra", "paths"):
         groups = sum(len(g) for g in report.groups.values())
         what = "forced extra steps" if report.mode == "extra" else "mined paths to integrate"
@@ -515,9 +538,13 @@ def run_repair(
     drift: float = 0.0,
     per_group: int = 3,
     guard: bool = False,
+    check: bool = True,
+    gate: bool = True,
 ) -> RepairReport:
     if not is_run(run_dir):
         raise ValueError(f"{run_dir} is not an induction run")
+    if not (check and gate) and mode != "verified":
+        raise ValueError("the check and gate ablations are defined for the verified mode only")
     repairer = Repairer(
         run_dir, settings, setup, traces=traces, unlogged=unlogged, drift=drift, guard=guard
     )
@@ -528,6 +555,8 @@ def run_repair(
             min_share=min_share,
             workers=workers,
             per_group=per_group,
+            check=check,
+            gate=gate,
         )
         kinds = dict(Counter(str(v.kind) for v in verdicts))
         group_record = {sid: tuple(g) for sid, g in sorted(groups.items())}
@@ -563,6 +592,8 @@ def run_repair(
         drifted=repairer.drifted,
         per_group=per_group,
         guard=guard,
+        check=check,
+        gate=gate,
         guarded=dict(sorted(repairer.guarded.items())),
         kinds=kinds,
         moved=moved,
@@ -608,6 +639,16 @@ def main(argv: Sequence[str] | None = None) -> int:
         action="store_true",
         help="reject revisions that open an unguarded path to a consequential tool",
     )
+    parser.add_argument(
+        "--accept-all",
+        action="store_true",
+        help="ablation of the check: keep the first valid revision, whatever it reproduces",
+    )
+    parser.add_argument(
+        "--no-gate",
+        action="store_true",
+        help="ablation of the policy gate: the teacher must encode every deviation",
+    )
     parser.add_argument("--match", help="unverified mode: the verified run to match")
     parser.add_argument("--setup", default=V2_EMBED.name, choices=sorted(EMBEDDING_SETUPS))
     parser.add_argument("--workers", type=int, default=4)
@@ -617,7 +658,10 @@ def main(argv: Sequence[str] | None = None) -> int:
     settings = Settings()
     runs = settings.runs_dir / "induction"
     route_fix = not args.no_route_fix
-    name = args.name or default_name(args.run, args.mode, route_fix, args.unlogged, args.drift)
+    check, gate = not args.accept_all, not args.no_gate
+    name = args.name or default_name(
+        args.run, args.mode, route_fix, args.unlogged, args.drift, check=check, gate=gate
+    )
     out_dir = runs / name
     if (out_dir / "repair.json").exists() and not args.force:
         print(f"{name}: done already (--force to redo)")
@@ -642,6 +686,8 @@ def main(argv: Sequence[str] | None = None) -> int:
         drift=args.drift,
         per_group=args.per_group,
         guard=args.guard_checks,
+        check=check,
+        gate=gate,
     )
     print((out_dir / "summary.md").read_text("utf-8"), end="")
     print(f"run saved to {out_dir}")

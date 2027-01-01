@@ -31,9 +31,45 @@ from sslcs.domain.skill import Skill
 
 type Node = tuple[str, str]
 """(scene id, step id)."""
+type Cond = tuple[str, str]
+"""A branch condition as (key, text): equal keys mean the same condition. A written condition is
+its own key; a fallback ("otherwise") is keyed by its step, since it differs from step to step."""
 
 _END = ("", "")
 """Every end of a skill (END_SUCCESS, END_FAIL, a hand-over, a step without transitions)."""
+
+
+_NONE: Cond = ("", "")
+
+
+def _merge_branches(targets: Sequence[Node], whens: Sequence[Cond]) -> list[Cond]:
+    """Each target's condition, the branches that lead to the same step joined with "or"; none
+    when every branch leads to the same step, or when one of them is unconditional."""
+    if len(set(targets)) == 1:
+        return [_NONE] * len(targets)
+    by_target: dict[Node, list[Cond]] = {}
+    for target, when in zip(targets, whens, strict=True):
+        by_target.setdefault(target, []).append(when)
+    merged: list[Cond] = []
+    for target in targets:
+        conds = list(dict.fromkeys(by_target[target]))
+        if any(not key for key, _ in conds):
+            merged.append(_NONE)
+        else:
+            merged.append((" or ".join(k for k, _ in conds), " or ".join(x for _, x in conds)))
+    return merged
+
+
+def _minimal(alternatives: Sequence[tuple[Cond, ...]]) -> tuple[tuple[str, ...], ...]:
+    """The alternatives with repeats (as sets) and redundant ones dropped: one that contains every
+    condition of another adds nothing to an "or". An unconditional alternative absorbs the rest."""
+    if any(not a for a in alternatives):
+        return ((),)
+    keys = [frozenset(k for k, _ in a) for a in alternatives]
+    sets = list(dict.fromkeys(keys))
+    first = {k: a for k, a in zip(reversed(keys), reversed(alternatives), strict=True)}
+    kept = [first[s] for s in sets if not any(other < s for other in sets)]
+    return tuple(tuple(text for _, text in a) for a in kept)
 
 
 class SkillGraph:
@@ -48,7 +84,7 @@ class SkillGraph:
         }
         self._tool: dict[Node, str | None] = {}
         self._next: dict[Node, list[Node]] = {}
-        self._when: dict[Node, list[str]] = {}  # each target's condition ("" when unconditional)
+        self._when: dict[Node, list[Cond]] = {}  # each target's condition (empty: unconditional)
         self._handoff = handoff
 
         def enter(target: str) -> Node:
@@ -65,16 +101,18 @@ class SkillGraph:
                 self._tool[node] = self._produces(step)
                 if step.act is ActType.ESCALATE or not step.next:
                     self._next[node] = [_END]
-                    self._when[node] = [""]
+                    self._when[node] = [_NONE]
                     continue
                 targets: list[Node] = []
-                whens: list[str] = []
+                whens: list[Cond] = []
                 for transition in step.next:
                     if not isinstance(transition.when, Always):
-                        whens.append(render_condition(transition.when))
-                    else:  # a fallback holds when no earlier branch's condition does
-                        earlier = [w for w in whens if w]
-                        whens.append(f"not ({' or '.join(earlier)})" if earlier else "")
+                        text = render_condition(transition.when)
+                        whens.append((text, text))
+                    elif any(key for key, _ in whens):  # a fallback: no earlier branch applied
+                        whens.append((f"otherwise@{scene.scene_id}/{step.step_id}", "otherwise"))
+                    else:
+                        whens.append(_NONE)
                     target = str(transition.to)
                     if target == StepTerminal.YIELD_SUCCESS:
                         targets.append(enter(str(scene.on_success)))
@@ -85,7 +123,7 @@ class SkillGraph:
                     else:  # a step that ends the skill directly (END_SUCCESS / END_FAIL)
                         targets.append(_END)
                 self._next[node] = targets
-                self._when[node] = whens
+                self._when[node] = _merge_branches(targets, whens)
         self._start = enter(str(skill.structure.entry_scene))
 
     def _produces(self, step: Step) -> str | None:
@@ -170,13 +208,13 @@ class SkillGraph:
         it: the conditions of the transitions taken, in order (unconditional ones left out). A path
         is taken if any one of its sets holds."""
         found = self._explore(visits, limit)
-        return {w: tuple(found[w]) for w in self.walks(visits=visits, limit=limit)}
+        return {w: _minimal(found[w]) for w in self.walks(visits=visits, limit=limit)}
 
-    def _explore(self, visits: int, limit: int) -> dict[tuple[str, ...], list[tuple[str, ...]]]:
-        found: dict[tuple[str, ...], list[tuple[str, ...]]] = {}
+    def _explore(self, visits: int, limit: int) -> dict[tuple[str, ...], list[tuple[Cond, ...]]]:
+        found: dict[tuple[str, ...], list[tuple[Cond, ...]]] = {}
         count: dict[Node, int] = defaultdict(int)
         produced: list[str] = []
-        conditions: list[str] = []
+        conditions: list[Cond] = []
         budget = [limit * 50]  # walks explored, so that a skill with many loops still ends
 
         def go(node: Node) -> None:
@@ -194,15 +232,15 @@ class SkillGraph:
             tool = self._tool[node]
             if tool is not None:
                 produced.append(tool)
-            whens: dict[Node, str] = {}
+            whens: dict[Node, Cond] = {}
             for target, when in zip(self._next[node], self._when[node], strict=True):
                 whens.setdefault(target, when)  # the first transition to a target decides
             for target in dict.fromkeys(self._next[node]):
-                when = whens.get(target, "")
-                if when:
+                when = whens.get(target, _NONE)
+                if when[0]:
                     conditions.append(when)
                 go(target)
-                if when:
+                if when[0]:
                     conditions.pop()
             if tool is not None:
                 produced.pop()

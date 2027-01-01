@@ -1,6 +1,7 @@
 import pytest
 
 from sslcs.domain.skill import Skill
+from sslcs.eval import procedure_match
 from sslcs.eval.procedure_match import (
     FixedProcedure,
     GoldTask,
@@ -219,11 +220,12 @@ def test_walk_conditions_list_every_way_to_reach_a_path() -> None:
     conditions = graph.walk_conditions()
     assert tuple(conditions) == graph.walks()
     decline = conditions[("get_order",)]
-    assert len(decline) > 1  # declining is reached on several branches
+    # declining follows either fallback: no order found, or an order not eligible for a refund
+    assert decline == (
+        ("exists($order_id)", "exists($order)", "otherwise"),
+        ("exists($order_id)", "otherwise"),
+    )
     eligible = '$order.status == "delivered" and $order.days_since_delivery <= 30'
-    assert any(
-        f"not ({eligible})" in alternative for alternative in decline
-    )  # a spelled-out fallback
     assert all(eligible in alternative for alternative in conditions[("get_order", "refund_api")])
     chain = SkillGraph(_chain_skill("s", ["t1", "t2", "t3"]), handoff="hand-over")
     assert chain.walk_conditions() == {("t1", "t2", "t3"): ((),)}  # no branch, nothing to decide
@@ -231,6 +233,22 @@ def test_walk_conditions_list_every_way_to_reach_a_path() -> None:
         _chain_skill("b", ["t1", "t2"], skippable_second=True), handoff="hand-over"
     )
     assert branching.walk_conditions() == {
-        ("t1",): (("not (exists($record_0))",),),
+        ("t1",): (("otherwise",),),
         ("t1", "t2"): (("exists($record_0)",),),
     }
+
+
+def test_branches_to_one_step_merge_and_redundant_alternatives_drop() -> None:
+    a, b = ("s", "a"), ("s", "b")
+    merge = procedure_match._merge_branches  # pyright: ignore[reportPrivateUsage]
+    assert merge([a, a], [("x", "x"), ("o@s/1", "otherwise")]) == [("", ""), ("", "")]
+    assert merge([a, b, a], [("x", "x"), ("y", "y"), ("o@s/1", "otherwise")]) == [
+        ("x or o@s/1", "x or otherwise"),
+        ("y", "y"),
+        ("x or o@s/1", "x or otherwise"),
+    ]
+    minimal = procedure_match._minimal  # pyright: ignore[reportPrivateUsage]
+    x, y, o1, o2 = ("x", "x"), ("y", "y"), ("o@1", "otherwise"), ("o@2", "otherwise")
+    assert minimal([(x, y), (y, x), (x,)]) == (("x",),)  # repeats and supersets go
+    assert minimal([(x, o1), (x, o2)]) == (("x", "otherwise"), ("x", "otherwise"))  # two fallbacks
+    assert minimal([(x,), ()]) == ((),)  # an unconditional way absorbs the rest
