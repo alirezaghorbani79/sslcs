@@ -52,3 +52,12 @@ paper/access/*.out
 paper/access/*.fls
 paper/access/*.fdb_latexmk
 paper/access/*.spl
+# standalone version without the supplement: its sections, figures, and refs.bib are its own and tracked
+paper/access-standalone/*.aux
+paper/access-standalone/*.bbl
+paper/access-standalone/*.blg
+paper/access-standalone/*.log
+paper/access-standalone/*.out
+paper/access-standalone/*.fls
+paper/access-standalone/*.fdb_latexmk
+paper/access-standalone/*.spl
